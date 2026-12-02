@@ -3051,6 +3051,15 @@
     "license": "MIT"
   },
   {
+    "name": "group-trip-space",
+    "description": "Build a group trip Space for one specific trip: the event details, dates, bookings with their evidence state, and a planning checklist, refreshed daily from the event page, calendar, and mail. Use when the user is going on a group trip and wants one board for what is actually booked versus merely planned.",
+    "category": "muse",
+    "path": "skills/group-trip-space",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/group-trip-space",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "growth-hacker",
     "description": "Run growth experiments — acquisition loops, activation, retention, and referral systems driven by rapid testing.",
     "category": "business-marketing",
@@ -3479,6 +3488,15 @@
     "category": "development",
     "path": "skills/jira-pro",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/jira-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "job-hunt-tracker-space",
+    "description": "Build a job hunt tracker Space that mirrors a job search pipeline: counts for applied, seen, skipped, and voided roles, recruiter and connection outreach, digests, and open questions awaiting the searcher. Use when the user (or someone they are supporting) is running an active job search and wants a status board over it.",
+    "category": "muse",
+    "path": "skills/job-hunt-tracker-space",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/job-hunt-tracker-space",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -7376,6 +7394,15 @@
     "category": "enterprise-communication",
     "path": "skills/translation-pro",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/translation-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "transportation-space",
+    "description": "Build a transportation Space: a daily snapshot of measured travel times from home to your saved destinations, plus a next-trip snapshot from your calendar. Use when the user wants travel times to their regular places visible at a glance, without a live routing engine.",
+    "category": "muse",
+    "path": "skills/transportation-space",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/transportation-space",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
