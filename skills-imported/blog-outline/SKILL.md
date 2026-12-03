@@ -1,22 +1,21 @@
 ---
 name: blog-outline
-description: >
-  SERP-informed outline generation with H2/H3 heading hierarchy, competitive
-  content gap analysis, section-by-section word count targets, chart and image
-  placement markers, optional FAQ question planning, and internal linking zones.
-  Skeleton only: structure, H2/H3 hierarchy, word counts, optional FAQ slots. Use
-  blog-brief instead if you need full competitive analysis, statistics
-  research, and image suggestions. Lighter than a full content brief,
-  generates article skeleton and structure only, ready for /blog write to
-  consume. Use when user says "outline", "blog outline", "content outline",
-  "structure blog", "plan sections", "article skeleton", "heading structure",
-  "SERP analysis", "competitive outline", "plan article".
+description: SERP-informed outline generation with H2/H3 heading hierarchy, competitive content gap analysis, section-by-section word count targets, chart and image placement markers, optional FAQ question planning, and internal linking zones. Skeleton only: structure, H2/H3 hierarchy, word counts, optional FAQ slots. Use blog-brief instead if you need full competitive analysis, statistics research, and image suggestions. Lighter than a full content brief, generates article skeleton and structure only, ready for /blog write to consume. Use when user says "outline", "blog outline", "content outline", "structure blog", "plan sections", "article skeleton", "heading structure", "SERP analysis", "competitive outline", "plan article".
+license: MIT
 user-invokable: true
 argument-hint: "<topic>"
-license: MIT
 ---
 
+<!-- Provenance: adapted from AgriciDaniel/claude-blog (MIT, (c) AgriciDaniel), v2.3.2, commit 4f9c2cb8fd17f594e868d6c2ce0e8fb2c971f987.
+Source: https://github.com/AgriciDaniel/claude-blog
+Original skill: blog-outline. Docs-only port for Muse: no scripts, agents, or slash-command routing; paths rewritten to this repo's layout (sibling skills are blog-<name>/, shared refs under blog/). -->
+
 # Blog Outline Generator: SERP-Informed Structure Planning
+
+> Local layout: shared references live in `../blog/references/`, templates in `../blog/templates/`; sibling skills are `../blog-<name>/`.
+
+Read the main reference `../blog/references/orchestration-details.md` before loading project
+context; pass only its helper-fenced output to downstream agents.
 
 Generates skeletal blog post outlines informed by SERP analysis. A lighter
 alternative to a full content brief - produces heading hierarchy, section
@@ -70,7 +69,7 @@ Create a structured outline with the following format:
 # Outline: [Topic]
 
 ## Title Suggestions
-1. [Primary title - 40-60 chars, front-loaded keyword, power word]
+1. [Primary title - clear, accurate, specific to the page]
 2. [Alternative title - different angle]
 3. [Alternative title - question format]
 
@@ -79,14 +78,14 @@ Create a structured outline with the following format:
 - **Search intent**: [Informational/Commercial/Transactional]
 - **Optional planning estimate**: [X,XXX] words, adjusted to intent and never
   used as a score or gate
-- **H2 sections**: [6-8]
-- **Target reading level**: Flesch 60-70
+- **H2 sections**: [as many as the subject needs; no fixed count]
+- **Target reading level**: [audience-matched; the active persona's band, else the `../blog/references/quality-scoring.md` range]
 
 ---
 
 ## Outline
 
-### H2: [Section Title - Question Format] (~300-400 words)
+### H2: [Section Title - question form only when it fits the intent]
 - **Answer-first opener**: [What stat or fact should open this section?]
 - **Key points to cover**:
   - [Point 1]
@@ -98,16 +97,16 @@ Create a structured outline with the following format:
 - **Chart suggestion**: [Bar/Line/Donut/None] - [What data to visualize]
 - **Image placement**: [Yes/No] - [Description of recommended image]
 
-### H2: [Section Title] (~300-400 words)
-[... repeat for 6-8 sections ...]
+### H2: [Section Title]
+[... repeat for each section the subject needs ...]
 
-### Optional FAQ Section (3-5 items)
+### Optional FAQ Section (only when real reader questions warrant it)
 1. [Question from People Also Ask] - [Brief answer direction]
 2. [Question from People Also Ask] - [Brief answer direction]
 3. [Question from People Also Ask] - [Brief answer direction]
 4. [Question from SERP analysis] - [Brief answer direction]
 
-### Conclusion (~100-150 words)
+### Conclusion
 - Key takeaways to summarize
 - Call to action direction
 
@@ -146,3 +145,8 @@ Save the outline to `outlines/[slug]-outline.md` or to a user-specified path.
 Confirm the outline is ready for `/blog write` to consume.
 
 If the `outlines/` directory does not exist, create it.
+
+## Available connectors
+
+Use `muse.connector_search` to find the current connector docs before following
+recovered instructions.

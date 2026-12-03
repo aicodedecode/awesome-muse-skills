@@ -31,7 +31,7 @@ In 2026 a query reaches a buyer through 5 parallel surfaces, often without a sit
 | 2. SERP + AI Overviews | Google SERP including AIO panels | `blog-geo`, `blog-schema`, `blog-seo-check` |
 | 3. AI assistant citations | ChatGPT, Perplexity, Claude, Gemini, Copilot, You.com | `blog-geo` (citation readiness), `blog-flow optimize` (visibility prompts) |
 | 4. Local pack | Map listings, Google Business Profile | Out of scope for blog content. Use `claude-seo` (`/seo local`, `/seo maps`) for local SEO. |
-| 5. Communities + video | Reddit, YouTube, LinkedIn, Quora, niche forums | `blog-repurpose` (multi-platform), `skills/blog/references/distribution-playbook.md`, `blog-cluster` (interlinked content) |
+| 5. Communities + video | Reddit, YouTube, LinkedIn, Quora, niche forums | `blog-repurpose` (multi-platform), `distribution-playbook.md`, `blog-cluster` (interlinked content) |
 
 claude-blog operationalizes surfaces 1, 2, 3, and 5 directly. Surface 4 is delegated to claude-seo. When a blog post targets a query that also surfaces in a community (Reddit thread, YouTube comment), the writer should consider dual-surface thinking: optimize the post for extraction AND consider whether the same answer should also live in the community where the query is asked.
 
@@ -49,14 +49,14 @@ The Leverage stage (off-site authority, 1 prompt) and Local stage (11 GBP/citati
 
 ## 5. What claude-blog adds beyond FLOW
 
-- Visual media pipeline: AI image generation via Gemini (`blog-image`), inline SVG charts (`blog-chart`), Pixabay/Unsplash/Pexels integration. FLOW does not prescribe asset generation.
+- Visual media pipeline: AI image generation via Gemini, inline SVG charts, Pixabay/Unsplash/Pexels integration (image and chart skills not imported in this docs-only set). FLOW does not prescribe asset generation.
 - Writing-persona system (`blog-persona`) for voice/tone profiles. FLOW is voice-agnostic.
 - 5-category 100-point scoring (`blog-analyze`). FLOW provides quality bars but no numeric scoring.
 - Topic-cluster execution engine (`blog-cluster`). FLOW prescribes content planning; claude-blog also executes clusters end-to-end with auto-interlinks.
-- Multilingual publishing (`blog-multilingual`, `blog-translate`, `blog-localize`, `blog-locale-audit`). FLOW is single-locale by default.
-- Audio narration (`blog-audio`). Not in FLOW scope.
-- Google API integration (`blog-google`: PSI, CrUX, GSC, GA4, NLP, YouTube, Keywords). FLOW references measurement; claude-blog provides API tooling.
-- Source-grounded research via NotebookLM (`blog-notebooklm`). Adjacent to FLOW's evidence discipline; provides the research side.
+- Multilingual publishing (not imported in this docs-only set). FLOW is single-locale by default.
+- Audio narration (not imported in this docs-only set). Not in FLOW scope.
+- Google API integration (not imported in this docs-only set). FLOW references measurement; claude-blog provides API tooling.
+- Source-grounded research via NotebookLM (not imported in this docs-only set). Adjacent to FLOW's evidence discipline; provides the research side.
 - CMS taxonomy sync (`blog-taxonomy`). Operational layer FLOW does not address.
 
 These additions implement the FLOW principles in production tooling; they do not modify the principles.
@@ -64,7 +64,7 @@ These additions implement the FLOW principles in production tooling; they do not
 ## 6. When to consult this doc vs. the synced FLOW source
 
 - This doc (`flow-alignment.md`): the orchestrator and any sub-skill loads this when the user asks "what does claude-blog do for AI citations / evidence / surfaces", to give a claude-blog-specific answer with skill names and routing.
-- The synced FLOW source (`skills/blog-flow/references/flow-framework.md` plus 30 prompts): load when applying a specific FLOW prompt or quoting the framework verbatim. CC BY 4.0 attribution is required for any quote.
-- The bibliography (`skills/blog-flow/references/bibliography.md`): load when verifying sources for a statistic.
+- The synced FLOW source (`../../blog-flow/references/flow-framework.md` plus 30 prompts): load when applying a specific FLOW prompt or quoting the framework verbatim. CC BY 4.0 attribution is required for any quote.
+- The bibliography (`../../blog-flow/references/bibliography.md`): load when verifying sources for a statistic.
 
 Last updated 2026-07-23 for claude-blog v2.1.0.

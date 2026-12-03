@@ -1,6 +1,6 @@
 # Content Type Template Reference
 
-Index and guide to the 12 content templates in `templates/`. These
+Index and guide to the 12 content templates in `../templates/`. These
 templates are structural blueprints that `/blog write` uses to generate
 consistently optimized content. This reference explains when to use each
 template, how the template system works, and how to customize it.
@@ -33,7 +33,7 @@ optimization elements get forgotten, and writing takes longer.
 | Reduced revision cycles | Fewer review rounds needed | Structure issues caught at outline stage, not in review |
 
 A well-followed template naturally produces content that scores 75+ on the
-quality scoring checklist (see `skills/blog/references/quality-scoring.md`). Templates
+quality scoring checklist (see `quality-scoring.md`). Templates
 do not constrain creativity: they ensure the structural foundations are
 in place so the writer can focus on delivering unique value.
 
@@ -422,9 +422,9 @@ Conclusion (summary of findings + data access)
 **Visual plan**: 3-4 charts (data visualizations are central to this type).
 Charts ARE the content: they should be the primary focus of each finding section.
 
-**Differentiator**: Original data is the entire value proposition. B2B SaaS
-websites conducting original research saw 25.1% average increase in top-10
-rankings (Stratabeat study). AI cannot create proprietary data.
+**Differentiator**: Original data is the entire value proposition. Proprietary
+data is something a model cannot generate from public text, and it gives other
+writers a primary source to cite. No ranking uplift is claimed here.
 
 ---
 
@@ -522,7 +522,7 @@ rubric. Final scoring still depends on evidence quality, originality, and execut
 ### Modifying an Existing Template
 
 Templates are editable markdown files in the installed skill at
-`~/.claude/skills/blog/templates/` or in this repo at `skills/blog/templates/`.
+`~/workspace/custom-skills/blog/templates/` or in this repo at `../templates/`.
 Changes take effect immediately: no restart needed.
 
 1. Open the template file you want to modify
@@ -533,8 +533,8 @@ Changes take effect immediately: no restart needed.
 
 1. Copy an existing template as a starting point:
    ```bash
-   cp skills/blog/templates/how-to-guide.md \
-      skills/blog/templates/my-custom-type.md
+   cp ../templates/how-to-guide.md \
+      ../templates/my-custom-type.md
    ```
 
 2. Define the section structure for your content type:

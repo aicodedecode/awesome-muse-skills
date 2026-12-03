@@ -64,6 +64,12 @@ KW_PROVENANCE = "anthropics/knowledge-work-plugins"
 KW_ATTRIB = ("anthropics/knowledge-work-plugins",
              "https://github.com/anthropics/knowledge-work-plugins", "Apache-2.0")
 
+# claude-blog port (2026-12-03): identified by the provenance marker
+# stamped into every ported SKILL.md.
+BLOG_PROVENANCE = "AgriciDaniel/claude-blog"
+BLOG_ATTRIB = ("AgriciDaniel/claude-blog",
+               "https://github.com/AgriciDaniel/claude-blog", "MIT")
+
 GH_RE = re.compile(r"github\.com/([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)")
 SKIP_REPOS = {"aicodedecode/awesome-muse-skills", "user/repo", "org/repo",
               "github/github"}
@@ -114,6 +120,15 @@ CAT_OVERRIDES = {
     "twenty-create-app": "web-dev", "twenty-develop-app": "web-dev", "twenty-manage-app": "web-dev",
     "twenty-publish-app": "web-dev", "twenty-use-twenty-mcp": "ai-agents",
 }
+
+# claude-blog Tier-1 set (2026-12-03): all blog-writing skills.
+CAT_OVERRIDES.update({n: "writing" for n in [
+    "blog", "blog-analyze", "blog-audit", "blog-brand", "blog-brief",
+    "blog-calendar", "blog-cannibalization", "blog-cluster", "blog-decay",
+    "blog-discourse", "blog-factcheck", "blog-flow", "blog-geo",
+    "blog-outline", "blog-persona", "blog-repurpose", "blog-rewrite",
+    "blog-schema", "blog-seo-check", "blog-strategy", "blog-style",
+    "blog-taxonomy", "blog-write"]})
 
 
 def classify_category(dirname, name, description):
@@ -221,6 +236,8 @@ def main():
             source, source_url, lic = VERIFIED[dirname]
         elif KW_PROVENANCE in body:
             source, source_url, lic = KW_ATTRIB
+        elif BLOG_PROVENANCE in body:
+            source, source_url, lic = BLOG_ATTRIB
         else:
             source, source_url = detect_source(body)
         if not lic:
