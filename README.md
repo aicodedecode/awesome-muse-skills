@@ -5,12 +5,12 @@
 [![Skills](https://img.shields.io/badge/skills-2648-blue.svg)](skills/)
 [![Originals](https://img.shields.io/badge/originals-899-green.svg)](skills/)
 [![Curated imports](https://img.shields.io/badge/curated_imports-1749-orange.svg)](skills-imported/)
-[![Website](https://img.shields.io/badge/website-live-success.svg)](https://aimuse-rho.vercel.app/)
+[![Website](https://img.shields.io/badge/website-live-success.svg)](https://aicodedecode.github.io/awesome-muse-skills/)
 [![GitHub stars](https://img.shields.io/github/stars/aicodedecode/awesome-muse-skills?style=social)](https://github.com/aicodedecode/awesome-muse-skills/stargazers)
 
 A community catalog of **agent skills for Meta's Muse** personal assistant — **899 original skills** written from scratch, plus **1,749 curated imports**: the best open-source skills from across GitHub, safety-reviewed and republished here with attribution. Free to use.
 
-🌐 **Browse it live: [aimuse-rho.vercel.app](https://aimuse-rho.vercel.app/)** — search all 2,648 skills, read any `SKILL.md` in full, and copy it with one tap.
+🌐 **Browse it live: [aicodedecode.github.io/awesome-muse-skills](https://aicodedecode.github.io/awesome-muse-skills/)** — search all 2,648 skills, read any `SKILL.md` in full, and copy it with one tap.
 
 > ⭐ **If this project helps you, please star it** — stars are the simplest way to support the project and help others discover it.
 
@@ -28,7 +28,7 @@ A skill is a portable markdown file (`SKILL.md`) that teaches an AI assistant a 
 
 No installers, no packages. Meta's Muse doesn't have an official skill-install flow yet, so using a skill takes seconds right in chat:
 
-1. **Open the skill** — on the [website catalog](https://aimuse-rho.vercel.app/) or on GitHub at `skills/<name>/SKILL.md`.
+1. **Open the skill** — on the [website catalog](https://aicodedecode.github.io/awesome-muse-skills/) or on GitHub at `skills/<name>/SKILL.md`.
 2. **Paste the `SKILL.md` content into a chat with Muse**, and add: *"Please use this skill whenever I ask about \<topic\>. Remember it for our future conversations."*
 3. **That's it.** A skill is just text instructions — Muse follows them for relevant tasks, and you approve anything it does.
 
@@ -36,7 +36,7 @@ New to skills? Start with [`getting-started-with-muse-skills`](skills/getting-st
 
 ## Catalog
 
-**899 original skills across 31 categories.** Browse and search them all on the [website catalog](https://aimuse-rho.vercel.app/) — the table below is a category-level summary.
+**899 original skills across 31 categories.** Browse and search them all on the [website catalog](https://aicodedecode.github.io/awesome-muse-skills/) — the table below is a category-level summary.
 
 | Category | Skills | Scope |
 |---|---|---|
@@ -99,7 +99,7 @@ Collections worth knowing that are **not** copied here (linked for reference):
 
 - [x] Complete original catalog — 899 skills across 31 categories (done 2026-09-26)
 - [x] Curated imports — 1,749 third-party skills, safety-reviewed, republished with attribution (1,485 done 2026-09-27; +264 from `anthropics/knowledge-work-plugins` done 2026-10-10)
-- The [website catalog](https://aimuse-rho.vercel.app/) — browse, search, and preview skills online (live)
+- The [website catalog](https://aicodedecode.github.io/awesome-muse-skills/) — browse, search, and preview skills online (live)
 - Community submissions — see [CONTRIBUTING.md](CONTRIBUTING.md)
 
 ## Contributing
