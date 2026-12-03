@@ -1,3 +1,4 @@
+import { BP } from '../../../../lib/basePath';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
@@ -52,7 +53,7 @@ export default async function ImportedSkillPage({
       <article className="detail">
         <div className="detail-inner">
           <Reveal>
-            <Link href="/skills?set=imports" className="back">
+            <Link href={`${BP}/skills?set=imports`} className="back">
               <span aria-hidden="true">←</span> All curated imports
             </Link>
             <div

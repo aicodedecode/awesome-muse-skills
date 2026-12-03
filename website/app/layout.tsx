@@ -1,3 +1,4 @@
+import { BP } from '../lib/basePath';
 import type { Metadata } from 'next';
 import { Inter, Fraunces } from 'next/font/google';
 import './globals.css';
@@ -43,16 +44,16 @@ export default function RootLayout({
         </div>
         <header className="nav">
           <div className="container nav-inner">
-            <a href="/" className="brand">
+            <a href={BP || "/"} className="brand">
               <span className="brand-mark" aria-hidden="true">
                 ✦
               </span>
               Awesome Muse Skills
             </a>
             <nav className="nav-links" aria-label="Primary">
-              <a href="/skills">Catalog</a>
-              <a href="/#how">How it works</a>
-              <a href="/#faq">FAQ</a>
+              <a href={`${BP}/skills`}>Catalog</a>
+              <a href={`${BP}/#how`}>How it works</a>
+              <a href={`${BP}/#faq`}>FAQ</a>
               <a
                 href={REPO}
                 target="_blank"
@@ -69,7 +70,7 @@ export default function RootLayout({
           <div className="container">
             <div className="foot-inner">
               <div className="foot-brand">
-                <a href="/" className="brand">
+                <a href={BP || "/"} className="brand">
                   <span className="brand-mark" aria-hidden="true">
                     ✦
                   </span>
@@ -83,9 +84,9 @@ export default function RootLayout({
                 </p>
               </div>
               <nav className="foot-links" aria-label="Footer">
-                <a href="/skills">Catalog</a>
-                <a href="/#how">How it works</a>
-                <a href="/#faq">FAQ</a>
+                <a href={`${BP}/skills`}>Catalog</a>
+                <a href={`${BP}/#how`}>How it works</a>
+                <a href={`${BP}/#faq`}>FAQ</a>
                 <a href={REPO} target="_blank" rel="noreferrer">
                   GitHub
                 </a>

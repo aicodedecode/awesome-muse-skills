@@ -1,3 +1,4 @@
+import { BP } from '../lib/basePath';
 import Hero from './components/Hero';
 import Stats from './components/Stats';
 import HowItWorks from './components/HowItWorks';
@@ -39,7 +40,7 @@ export default function Home() {
                   Hand-written playbooks for Meta&rsquo;s Muse — safety
                   reviewed, no installers, ready to paste into chat.
                 </p>
-                <a href="/skills" className="section-link">
+                <a href={`${BP}/skills`} className="section-link">
                   Browse originals <span aria-hidden="true">→</span>
                 </a>
               </div>
@@ -54,7 +55,7 @@ export default function Home() {
                   Safety-reviewed, republished with attribution — the finest
                   community skills, collected in one searchable place.
                 </p>
-                <a href="/skills?set=imports" className="section-link">
+                <a href={`${BP}/skills?set=imports`} className="section-link">
                   Browse curated imports <span aria-hidden="true">→</span>
                 </a>
               </div>
@@ -79,7 +80,7 @@ export default function Home() {
                 2,648 skills, free forever. Read one in full, copy it, and
                 paste it into chat with Muse.
               </p>
-              <a href="/skills" className="btn btn-paper">
+              <a href={`${BP}/skills`} className="btn btn-paper">
                 Explore the catalog →
               </a>
             </div>

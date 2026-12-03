@@ -1,5 +1,7 @@
 'use client';
 
+import { BP } from '../../lib/basePath';
+
 import { useState, type FormEvent } from 'react';
 import { useRouter } from 'next/navigation';
 import Reveal from './Reveal';
@@ -71,7 +73,7 @@ export default function Hero({
           </Reveal>
           <Reveal delay={260}>
             <div className="hero-ctas">
-              <a href="/skills" className="btn btn-primary">
+              <a href={`${BP}/skills`} className="btn btn-primary">
                 Browse the catalog →
               </a>
               <a href="#how" className="btn btn-ghost">
@@ -94,7 +96,7 @@ export default function Hero({
             <div className="hero-chips">
               <span>Popular:</span>
               {QUICK.map((c) => (
-                <a key={c} href={`/skills?category=${encodeURIComponent(c)}`}>
+                <a key={c} href={`${BP}/skills?category=${encodeURIComponent(c)}`}>
                   {c}
                 </a>
               ))}
