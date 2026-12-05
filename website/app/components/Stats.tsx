@@ -72,7 +72,7 @@ export default function Stats() {
       <Reveal>
         <div className="stats" ref={ref}>
           <Stat num={2648} label="total skills" start={start} accent />
-          <Stat num={899} label="original skills" start={start} />
+          <Stat num={901} label="original skills" start={start} />
           <Stat num={1749} label="curated imports" start={start} />
           <Stat num={31} label="original categories" start={start} />
         </div>

@@ -1,71 +1,67 @@
 ---
-name: Sprint Planner
-description: 'Capacity-gated sprint planning — runs capacity math, carry-over check,
-  and a definition-of-ready gate before committing scope. Usage: /sprint-plan <goal>
-  [capacity]'
-argument-hint: <goal> [capacity-in-points-or-person-days]
+name: sprint-plan
+description: "Plan a sprint with capacity estimation, story selection, dependency mapping, and risk identification. Use when preparing for sprint planning, estimating team capacity, selecting stories, or balancing sprint scope against velocity."
 ---
 
-# sprint-plan
+## Sprint Planning
 
-Create a sprint plan for `$ARGUMENTS` with explicit capacity math, a carry-over check, and a definition-of-ready gate. The first token(s) of `$ARGUMENTS` are the sprint goal; a trailing number is treated as team capacity (story points or person-days). If no capacity is given, compute it in Phase 1 — never invent it.
+Plan a sprint by estimating team capacity, selecting and sequencing stories, and identifying risks.
 
-## Usage
+### Context
 
-```bash
-/sprint-plan <goal> [capacity]
-# e.g. /sprint-plan "Checkout v2 ready for beta" 34
-```
+You are helping plan a sprint for **$ARGUMENTS**.
 
-## Phase 1 — Capacity Math (do the arithmetic, show it)
+If the user provides files (backlogs, velocity data, team rosters, or previous sprint reports), read them first.
 
-1. **Raw capacity** = team size × working days in sprint × focus factor (default 0.7; ask if unknown)
-2. **Deductions** — subtract, explicitly and line by line: holidays/PTO, on-call/support rotation, ceremonies (~10%), known interrupts
-3. **Velocity cross-check** — compare against the rolling average of the last 3 sprints' *completed* (not committed) points. If computed capacity exceeds trailing velocity by >15%, plan to trailing velocity and say so.
+### Instructions
 
-Output a small table: raw → deductions → net capacity → trailing velocity → planning number.
+1. **Estimate team capacity**:
+   - Number of team members and their availability (PTO, meetings, on-call)
+   - Historical velocity (average story points per sprint from last 3 sprints)
+   - Capacity buffer: reserve 15-20% for unexpected work, bugs, and tech debt
+   - Calculate available capacity in story points or ideal hours
 
-## Phase 2 — Carry-Over Check (before adding anything new)
+2. **Review and select stories**:
+   - Pull from the prioritized backlog (highest priority first)
+   - Verify each story meets the Definition of Ready (clear AC, estimated, no blockers)
+   - Flag stories that need refinement before committing
+   - Stop adding stories when capacity is reached
 
-1. List every item carried over from the last sprint (not Done at sprint close)
-2. Re-estimate *remaining* effort — never carry the original estimate
-3. Carry-over consumes capacity **first**; new scope only gets what is left
-4. If carry-over exceeds ~30% of capacity, flag it as a systemic over-commitment signal and recommend a smaller commitment this sprint, not a bigger push
+3. **Map dependencies**:
+   - Identify stories that depend on other stories or external teams
+   - Sequence dependent stories appropriately
+   - Flag external dependencies and owners
+   - Identify the critical path
 
-## Phase 3 — Definition-of-Ready Gate (per story)
+4. **Identify risks and mitigations**:
+   - Stories with high uncertainty or complexity
+   - External dependencies that could slip
+   - Knowledge concentration (only one person can do it)
+   - Suggest mitigations for each risk
 
-A story may enter the committed scope only if **all** of these hold — otherwise it goes to "needs refinement", not the sprint:
+5. **Create the sprint plan summary**:
 
-- [ ] User story has a clear actor, action, and outcome (INVEST-compliant)
-- [ ] Acceptance criteria written and testable
-- [ ] Estimated by the team (not by the planner alone)
-- [ ] Dependencies identified and either resolved or scheduled
-- [ ] Small enough to finish within the sprint (split if not)
+   ```
+   Sprint Goal: [One sentence describing what success looks like]
+   Duration: [2 weeks / 1 week / etc.]
+   Team Capacity: [X story points]
+   Committed Stories: [Y story points across Z stories]
+   Buffer: [remaining capacity]
 
-Generate INVEST-checked stories from an epic with:
+   Stories:
+   1. [Story title] — [points] — [owner] — [dependencies]
+   ...
 
-```bash
-python3 product-team/agile-product-owner/skills/agile-product-owner/scripts/user_story_generator.py
-```
+   Risks:
+   - [Risk] → [Mitigation]
+   ```
 
-## Phase 4 — Output Structure
+6. **Define the sprint goal**: A single, clear sentence that captures the sprint's primary value delivery.
 
-- **Sprint goal** — one sentence; everything committed must serve it
-- **Capacity table** — from Phase 1
-- **Carry-over** — from Phase 2, listed first in committed scope
-- **Committed scope** — stories that passed the DoR gate, summing to ≤ planning number
-- **Stretch scope** — clearly separated; pulled only if committed scope finishes
-- **Risks and dependencies** — with named owners
-- **DoR exceptions** — empty if the gate was honored; otherwise justify each
+Think step by step. Save as markdown.
 
-## Repo Assets (verified paths)
+---
 
-- Skill: `product-team/agile-product-owner/skills/agile-product-owner/SKILL.md`
-- Sprint planning template: `product-team/agile-product-owner/skills/agile-product-owner/assets/sprint_planning_template.md`
-- Sprint planning guide: `product-team/agile-product-owner/skills/agile-product-owner/references/sprint-planning-guide.md`
-- Story generator: `product-team/agile-product-owner/skills/agile-product-owner/scripts/user_story_generator.py`
+### Further Reading
 
-## Related
-
-- `/sprint-health` — mid-sprint health check
-- `/user-story` — single-story generation with INVEST checks
+- [Product Owner vs Product Manager: What's the difference?](https://www.productcompass.pm/p/product-manager-vs-product-owner)
