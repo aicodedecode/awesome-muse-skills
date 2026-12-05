@@ -279,6 +279,15 @@
     "license": "MIT"
   },
   {
+    "name": "ai-model-news-spaces",
+    "description": "在 Muse 里搭建两个配套的资讯型 Space——「全球 AI 模型数据库」（模型库+最新动态+免费渠道三档索引）和「资讯聚合存档」（多源 RSS 聚合、中文翻译、质量评分、每日精选/重要必看/周刊存档）。当用户想建 AI 模型库、免费 API 渠道索引、RSS 资讯聚合、每日精选或周刊时使用。含完整构建规范、72 个已实测信源清单（OPML 可直接导入）与全部定时任务定义；不含任何个人数据。",
+    "category": "ai-research",
+    "path": "skills/ai-model-news-spaces",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/ai-model-news-spaces",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "ai-safety",
     "description": "Practice AI safety across the lifecycle — risk assessment, alignment concepts, evaluation, deployment safeguards, and governance. Use when building or deploying AI systems responsibly.",
     "category": "ai-research",
