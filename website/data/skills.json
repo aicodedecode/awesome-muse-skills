@@ -279,6 +279,15 @@
     "license": "MIT"
   },
   {
+    "name": "ai-model-database",
+    "description": "在 Muse 里搭建「全球 AI 模型数据库」Space——模型库（按家族/机构/国家组织，带能力筛选）、最新动态（官方/网传分栏，未核实不入库）、免费渠道索引（官方免费层/平台限时免费/公益站风险区三档，带推荐分与人工备注星级）。当用户想建 AI 模型库、查模型、找可免费用模型的官方渠道或公益站时使用。含完整构建规范、核实标准与定时任务定义；不含任何个人数据。",
+    "category": "ai-research",
+    "path": "skills/ai-model-database",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/ai-model-database",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "ai-safety",
     "description": "Practice AI safety across the lifecycle — risk assessment, alignment concepts, evaluation, deployment safeguards, and governance. Use when building or deploying AI systems responsibly.",
     "category": "ai-research",
@@ -293,6 +302,15 @@
     "category": "ai-research",
     "path": "skills/ai-sdk-ui",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/ai-sdk-ui",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "ai-tech-news-aggregation",
+    "description": "在 Muse 里搭建「资讯聚合存档」Space——主打 AI 与科技资讯的多源聚合：72 个以 AI/科技为核心（科学、财经为辅）的 RSS/Telegram 公开频道信源，自动去重折叠、外文译中文、质量评分，为一周只看两三次的节奏产出每日精选、重要必看清单与每周周刊存档。当用户想建 AI 科技资讯聚合、新闻精选、周刊或个人情报站时使用。含完整构建规范与信源清单（OPML 可直接导入）；不含任何个人数据。",
+    "category": "ai-research",
+    "path": "skills/ai-tech-news-aggregation",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/ai-tech-news-aggregation",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
