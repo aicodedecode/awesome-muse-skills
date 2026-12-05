@@ -279,11 +279,11 @@
     "license": "MIT"
   },
   {
-    "name": "ai-model-news-spaces",
-    "description": "在 Muse 里搭建两个配套的资讯型 Space——「全球 AI 模型数据库」（模型库+最新动态+免费渠道三档索引）和「资讯聚合存档」（多源 RSS 聚合、中文翻译、质量评分、每日精选/重要必看/周刊存档）。当用户想建 AI 模型库、免费 API 渠道索引、RSS 资讯聚合、每日精选或周刊时使用。含完整构建规范、72 个已实测信源清单（OPML 可直接导入）与全部定时任务定义；不含任何个人数据。",
+    "name": "ai-model-database",
+    "description": "在 Muse 里搭建「全球 AI 模型数据库」Space——模型库（按家族/机构/国家组织，带能力筛选）、最新动态（官方/网传分栏，未核实不入库）、免费渠道索引（官方免费层/平台限时免费/公益站风险区三档，带推荐分与人工备注星级）。当用户想建 AI 模型库、查模型、找可免费用模型的官方渠道或公益站时使用。含完整构建规范、核实标准与定时任务定义；不含任何个人数据。",
     "category": "ai-research",
-    "path": "skills/ai-model-news-spaces",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/ai-model-news-spaces",
+    "path": "skills/ai-model-database",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/ai-model-database",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -4487,6 +4487,15 @@
     "category": "ai-research",
     "path": "skills/neuroscience-lab-assistant",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/neuroscience-lab-assistant",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "news-aggregation-archive",
+    "description": "在 Muse 里搭建「资讯聚合存档」Space——多源 RSS/Telegram 公开频道聚合，自动去重折叠、外文译中文、质量评分，为一周只看两三次的节奏产出每日精选、重要必看清单与每周周刊存档。当用户想建 RSS 资讯聚合、新闻精选、周刊或个人情报站时使用。含完整构建规范与 72 个已实测信源清单（OPML 可直接导入）；不含任何个人数据。",
+    "category": "ai-research",
+    "path": "skills/news-aggregation-archive",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/news-aggregation-archive",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
