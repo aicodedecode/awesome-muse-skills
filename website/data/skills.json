@@ -306,6 +306,15 @@
     "license": "MIT"
   },
   {
+    "name": "ai-tech-news-aggregation",
+    "description": "在 Muse 里搭建「资讯聚合存档」Space——主打 AI 与科技资讯的多源聚合：72 个以 AI/科技为核心（科学、财经为辅）的 RSS/Telegram 公开频道信源，自动去重折叠、外文译中文、质量评分，为一周只看两三次的节奏产出每日精选、重要必看清单与每周周刊存档。当用户想建 AI 科技资讯聚合、新闻精选、周刊或个人情报站时使用。含完整构建规范与信源清单（OPML 可直接导入）；不含任何个人数据。",
+    "category": "ai-research",
+    "path": "skills/ai-tech-news-aggregation",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/ai-tech-news-aggregation",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "ai-ui-generation",
     "description": "Generate UI with AI tools effectively: prompt structure, design-system grounding, iteration technique, and evaluating output quality. Use when using AI to create interfaces.",
     "category": "web-development",
@@ -4487,15 +4496,6 @@
     "category": "ai-research",
     "path": "skills/neuroscience-lab-assistant",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/neuroscience-lab-assistant",
-    "author": "awesome-muse-skills",
-    "license": "MIT"
-  },
-  {
-    "name": "news-aggregation-archive",
-    "description": "在 Muse 里搭建「资讯聚合存档」Space——多源 RSS/Telegram 公开频道聚合，自动去重折叠、外文译中文、质量评分，为一周只看两三次的节奏产出每日精选、重要必看清单与每周周刊存档。当用户想建 RSS 资讯聚合、新闻精选、周刊或个人情报站时使用。含完整构建规范与 72 个已实测信源清单（OPML 可直接导入）；不含任何个人数据。",
-    "category": "ai-research",
-    "path": "skills/news-aggregation-archive",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/news-aggregation-archive",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
