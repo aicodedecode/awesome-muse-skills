@@ -31,4 +31,4 @@ description: 在 Muse 里搭建「全球 AI 模型数据库」Space——模型�
 - references/model-db-spec.md — 完整规范（页面结构、数据规则、核实标准、数据源）
 - references/free-channels-and-schedules.md — 免费渠道规则、爬取关键词、定时任务定义
 
-配套技能：`news-aggregation-archive`（资讯聚合存档），可独立安装。
+配套技能：`ai-tech-news-aggregation`（资讯聚合存档），可独立安装。
