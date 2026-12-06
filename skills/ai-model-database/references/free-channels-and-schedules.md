@@ -3,7 +3,7 @@
 ## 免费渠道（第三页签）
 
 ### 三档
-- **A 档 官方免费层**：厂商官方长期免费层（Groq、Cerebras、NVIDIA NIM、OpenRouter :free、Google AI Studio、Cloudflare Workers AI、Cohere、智谱、硅基流动等），含多模态官方产品（Rime、HeyGen、ElevenLabs、Suno、Ideogram、Runway、可灵、ListenHub 等）。
+- **A 档 官方免费层**：厂商官方长期免费层（Groq、Cerebras、NVIDIA NIM、OpenRouter :free、Google AI Studio、Cloudflare Workers AI、Cohere、智谱、硅基流动等），含多模态官方产品（Rime、HeyGen、ElevenLabs、Suno、Ideogram、Runway、可灵、ListenHub 等）与产品内嵌免费模型（如腾讯 WorkBuddy 体验版免费 500 积分/月，官网定价页核实）。
 - **B 档 平台限时免费**：如 OpenCode 限时免费模型，带快照日期，逐条目标注数据条款（是否可能用提交数据改进模型）。
 - **C 档 公益站/中转站**：单独红色风险区，全标「页面宣称，未核实」。
 
@@ -24,14 +24,19 @@
 ### 去重
 按归一化域名判同站（去协议、www、路径、aff 参数；GitHub 按域名+仓库）。合并保留信息最全条目：模型取并集、来源全保留、星级取最高、备注合并注明来源；被合并条目进回收区。
 
-### C 档爬取关键词（中英文组合，主动搜博客/社区公开帖/GitHub 汇总）
-免费 API Key、AI 公益站、免费 LLM API、free LLM API、白嫖 模型 API、签到送额度 API、免费额度 中转站、awesome free llm apis。免登录路线；抓不到的源如实标记不可达，不登录、不绕防护。
+### 爬取发现路线（中英文组合，主动搜博客/社区公开帖/GitHub 汇总）
+- 基础词：免费 API Key、AI 公益站、免费 LLM API、free LLM API、白嫖 模型 API、签到送额度 API、免费额度 中转站、awesome free llm apis。
+- 模态关键词包：语音 TTS、视频、图片、音乐四组中英文词逐组必搜，媒体类线索带正确模态标签。
+- 目录驱动：维护各品类头部产品名单，逐个去官网定价/权益页核免费层，核实进 A/B、只有社区宣称进 C。
+- 产品内嵌免费模型品类：国产 AI 编程/智能体关键词包（WorkBuddy 免费 DeepSeek、Claude Code 国产替代 免费、Trae/通义灵码/CodeBuddy 免费等）+ 目录名单（WorkBuddy、CodeBuddy、Trae、通义灵码、Qoder、文心快码、CodeGeeX、Cursor、Windsurf、Kiro、GitHub Copilot、Replit）逐个核官网。
+- C 档社区站点定向搜索：掘金、V2EX、NodeSeek、腾讯云/阿里云开发者社区、CSDN、SegmentFault、开源中国、少数派。
+免登录路线；微信公众号与需登录/防爬站点明确不抓；抓不到的源如实标记不可达，不登录、不绕防护。
 
-## 定时任务（在目标 Muse 环境按此重建）
+## 定时任务（在目标 Muse 环境按此重建，Asia/Shanghai）
 | 节奏 | 内容 |
 |---|---|
-| 每天约 08:25 | 官方扫描 + Models.dev 目录同步（2 天回看，≤20 条）+ A/B 档核查 |
-| 每周三、周六约 10:17 | 社区网传扫描（4 天回看，≤15 条，不同步目录） |
-| 每 5 天一次 | C 档关键词全量爬取 + 存活检查 |
+| 每天 07:10 | 官方扫描 + Models.dev 目录同步（2 天回看，≤20 条）+ A/B 档核查 |
+| 每周三、周六 07:30 | 社区网传扫描（4 天回看，≤15 条，不同步目录） |
+| 每 5 天一次，锚定 07:00 | C 档关键词全量爬取 + 存活检查 |
 页面内保留手动「立即扫描」按钮（全量双通道）。
 配套技能：`ai-tech-news-aggregation`（资讯聚合存档），可独立安装使用。
