@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <opml version="2.0">
-<head><title>资讯聚合存档 · 信源清单（70 个可用源）</title></head>
+<head><title>资讯聚合存档 · 信源清单（84 个可用源）</title></head>
 <body>
 <outline text="IT科技" title="IT科技">
 <outline type="rss" text="Hacker News" title="Hacker News" xmlUrl="https://news.ycombinator.com/rss"/>
@@ -11,9 +11,10 @@
 <outline type="rss" text="阮一峰的网络日志" title="阮一峰的网络日志" xmlUrl="https://www.ruanyifeng.com/blog/atom.xml"/>
 <outline type="rss" text="The Verge" title="The Verge" xmlUrl="https://www.theverge.com/rss/index.xml"/>
 <outline type="rss" text="Ars Technica" title="Ars Technica" xmlUrl="https://feeds.arstechnica.com/arstechnica/index"/>
+<outline type="rss" text="GitHub Blog" title="GitHub Blog" xmlUrl="https://github.blog/feed/"/>
 <outline type="telegram" text="Telegram News" title="Telegram News" xmlUrl="https://t.me/s/telegram"/>
 </outline>
-<outline text="杂谈见闻" title="杂谈见闻">
+<outline text="杂谈" title="杂谈">
 <outline type="rss" text="V2EX" title="V2EX" xmlUrl="https://www.v2ex.com/index.xml"/>
 <outline type="telegram" text="Pavel Durov" title="Pavel Durov" xmlUrl="https://t.me/s/durov"/>
 <outline type="rss" text="DeepMind 博客" title="DeepMind 博客" xmlUrl="https://deepmind.google/blog/rss.xml"/>
@@ -67,8 +68,22 @@
 <outline type="rss" text="Meituan Tech" title="Meituan Tech" xmlUrl="https://tech.meituan.com/feed/"/>
 <outline type="rss" text="ByteByteGo" title="ByteByteGo" xmlUrl="https://blog.bytebytego.com/feed"/>
 <outline type="rss" text="Netflix TechBlog" title="Netflix TechBlog" xmlUrl="https://netflixtechblog.com/feed"/>
+<outline type="rss" text="Ahead of AI (Raschka)" title="Ahead of AI (Raschka)" xmlUrl="https://magazine.sebastianraschka.com/feed"/>
+<outline type="rss" text="Chip Huyen" title="Chip Huyen" xmlUrl="https://huyenchip.com/feed.xml"/>
+<outline type="rss" text="Dwarkesh" title="Dwarkesh" xmlUrl="https://www.dwarkesh.com/feed"/>
+<outline type="rss" text="AI Snake Oil" title="AI Snake Oil" xmlUrl="https://www.aisnakeoil.com/feed"/>
+<outline type="rss" text="Platformer" title="Platformer" xmlUrl="https://www.platformer.news/feed"/>
+<outline type="rss" text="Exponential View" title="Exponential View" xmlUrl="https://www.exponentialview.co/feed"/>
+<outline type="rss" text="Understanding AI" title="Understanding AI" xmlUrl="https://www.understandingai.org/feed"/>
+<outline type="rss" text="The Algorithmic Bridge" title="The Algorithmic Bridge" xmlUrl="https://www.thealgorithmicbridge.com/feed"/>
+<outline type="rss" text="Last Week in AI" title="Last Week in AI" xmlUrl="https://lastweekin.ai/feed"/>
+<outline type="rss" text="Astral Codex Ten" title="Astral Codex Ten" xmlUrl="https://www.astralcodexten.com/feed"/>
+<outline type="rss" text="Dan Luu" title="Dan Luu" xmlUrl="https://danluu.com/atom.xml"/>
+<outline type="rss" text="Julia Evans" title="Julia Evans" xmlUrl="https://jvns.ca/atom.xml"/>
+<outline type="rss" text="SemiAnalysis" title="SemiAnalysis" xmlUrl="https://newsletter.semianalysis.com/feed"/>
+<outline type="rss" text="Benedict Evans" title="Benedict Evans" xmlUrl="https://www.ben-evans.com/benedictevans?format=rss"/>
 </outline>
-<outline text="软件资源" title="软件资源">
+<outline text="项目推荐" title="项目推荐">
 <outline type="rss" text="少数派" title="少数派" xmlUrl="https://sspai.com/feed"/>
 </outline>
 <outline text="国际新闻" title="国际新闻">
@@ -79,9 +94,6 @@
 <outline text="AI" title="AI">
 <outline type="rss" text="OpenAI News" title="OpenAI News" xmlUrl="https://openai.com/news/rss.xml"/>
 <outline type="rss" text="Google Blog" title="Google Blog" xmlUrl="https://blog.google/rss/"/>
-</outline>
-<outline text="GitHub项目" title="GitHub项目">
-<outline type="rss" text="GitHub Blog" title="GitHub Blog" xmlUrl="https://github.blog/feed/"/>
 </outline>
 <outline text="科学" title="科学">
 <outline type="rss" text="arXiv cs.AI" title="arXiv cs.AI" xmlUrl="https://rss.arxiv.org/rss/cs.AI"/>
