@@ -5526,6 +5526,15 @@
     "license": "MIT"
   },
   {
+    "name": "promptforge",
+    "description": "Builds AI short-video storyboards, five-stage cinematic prompts, compositor shot-card prompts, character consistency sheets and HTML preview/share-card pages from one-line ideas, validates prompts against Seedance/Kling model limits, and safety-checks other Agent Skills before installation. Use when the user wants a video storyboard or shot list, a film-grade video prompt, a shot that must look photographed not rendered, a prompt scored or fixed, a character sheet, or a safety report on a skill folder.",
+    "category": "video",
+    "path": "skills/promptforge",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/promptforge",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "proposal-figures",
     "description": "Designing grant proposal figures — conceptual models, preliminary-data displays, and schematics that sell the science.",
     "category": "scientific",
