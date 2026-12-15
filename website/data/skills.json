@@ -414,6 +414,15 @@
     "license": "MIT"
   },
   {
+    "name": "app-ad-video-creator",
+    "description": "Turn an app's screenshots and logo into a portrait 9:16 animated story video ad with voiceover, music and sound effects, in the app's own brand. Use whenever someone asks for a video ad, promo video, reel or short for an app or product, even before they have uploaded any files.",
+    "category": "general",
+    "path": "skills/app-ad-video-creator",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/app-ad-video-creator",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "app-performance-monitoring",
     "description": "Application performance monitoring — transactions, profiling, and finding slow code — works with any APM platform.",
     "category": "sentry",
