@@ -7875,6 +7875,15 @@
     "license": "MIT"
   },
   {
+    "name": "wechat-clawbot-bridge",
+    "description": "Connect Muse to WeChat through Tencent's official iLink / ClawBot protocol so the owner can chat with Muse in WeChat and receive proactive briefings or reminders. Use when the user asks to connect WeChat, set up a WeChat bridge or ClawBot, reply in WeChat, or fix a WeChat bridge that stopped replying.",
+    "category": "enterprise-communication",
+    "path": "skills/wechat-clawbot-bridge",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/wechat-clawbot-bridge",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "weekly-review",
     "description": "Run a weekly review that keeps your whole system trusted: capture, clarify, calendar, and project check-ins. Use when tasks slip, the system goes stale, or weeks feel reactive.",
     "category": "productivity",
