@@ -414,6 +414,15 @@
     "license": "MIT"
   },
   {
+    "name": "aplai-job-applications",
+    "description": "Run end-to-end job applications with APLAI (https://apl.ai) - searches live direct company career pages and ATS boards, tailors resumes and cover letters strictly from confirmed facts, pauses for explicit human approval before submitting, and sends Gmail receipts. Use when the user wants to find jobs, tailor application PDFs, or apply to jobs.",
+    "category": "general",
+    "path": "skills/aplai-job-applications",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/aplai-job-applications",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "app-performance-monitoring",
     "description": "Application performance monitoring — transactions, profiling, and finding slow code — works with any APM platform.",
     "category": "sentry",
