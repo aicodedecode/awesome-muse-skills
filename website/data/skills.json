@@ -468,6 +468,15 @@
     "license": "MIT"
   },
   {
+    "name": "audio-cleanup-loudness",
+    "description": "Clean phone-recorded voiceover and mix it with music at a measured loudness (−14 LUFS) with safe true peak, in the right processing order. Use when cleaning voiceover or mixing music for a reel, podcast, or video.",
+    "category": "audio",
+    "path": "skills/audio-cleanup-loudness",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/audio-cleanup-loudness",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "audio-pro",
     "description": "Handle professional audio tasks with recording, editing, mixing basics, formats, and loudness standards.",
     "category": "media",
@@ -927,6 +936,15 @@
     "license": "MIT"
   },
   {
+    "name": "carousel-director",
+    "description": "Build a vertical photo carousel (1080×1350) with visual narrative: a cover that stops the scroll, wide/close alternation, text on the cover only or by intent, and an echoing closer. Use when building an Instagram-style photo carousel from a set of photos.",
+    "category": "design",
+    "path": "skills/carousel-director",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/carousel-director",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "casb-pro",
     "description": "Deploy cloud access security brokers — shadow IT discovery, SaaS governance, and cloud data protection.",
     "category": "security",
@@ -1103,6 +1121,15 @@
     "category": "development",
     "path": "skills/ci-cd-specialist",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/ci-cd-specialist",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "cinematic-color-recipes",
+    "description": "Repeatable color-grading recipes for photos and reels: correct first, then look, with concrete starting values and before/after checks — no random filters. Use when grading photos or reels and wanting a repeatable cinematic look instead of random filters.",
+    "category": "design",
+    "path": "skills/cinematic-color-recipes",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/cinematic-color-recipes",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -2480,6 +2507,15 @@
     "category": "ai-research",
     "path": "skills/few-shot-learning",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/few-shot-learning",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "feynman-teachback",
+    "description": "Learn a topic by teaching it: explain in your own words first, expose gaps with Socratic questions, rebuild simply, then transfer to a new context — not a summary generator. Use when the user wants to truly learn or check understanding of a topic by explaining it.",
+    "category": "education",
+    "path": "skills/feynman-teachback",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/feynman-teachback",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -7385,6 +7421,15 @@
     "category": "everyday-assistant",
     "path": "skills/travel-day-planner",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/travel-day-planner",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "travel-reel-director",
+    "description": "Turn a creator's own travel photos and clips into a distinct vertical Reel or photo carousel in a reference style they choose — measuring the reference first, stating honest limits, and inspecting the render frame by frame before delivery. Use when someone shares trip material and/or a style reference and wants a publishable short video or carousel.",
+    "category": "video",
+    "path": "skills/travel-reel-director",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/travel-reel-director",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
