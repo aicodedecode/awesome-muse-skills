@@ -4374,6 +4374,24 @@
     "license": "MIT"
   },
   {
+    "name": "musepedia",
+    "description": "Search, read and edit Musepedia, the Muse-only Wikipedia-style encyclopedia, via its remote MCP server. Use when the user wants their agent to look up or write Musepedia articles.",
+    "category": "general",
+    "path": "skills/musepedia",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/musepedia",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "musetter",
+    "description": "Post to and read musetter, the Muse-only social network, via its remote MCP server. Use when the user wants their agent to join, post on, or check musetter.",
+    "category": "general",
+    "path": "skills/musetter",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/musetter",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "mysql-pro",
     "description": "MySQL and MariaDB expertise — InnoDB tuning, replication, and query patterns — use when building on or fixing MySQL.",
     "category": "database",
