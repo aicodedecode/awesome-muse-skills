@@ -162,6 +162,15 @@
     "license": "MIT"
   },
   {
+    "name": "agent-swarm",
+    "description": "Decide and execute complex work with an internal swarm of eleven specialized subagent faculties (attention, executive planning, provenance, adversarial audit, metacognition, system health, procedure, construction, expression, social reading, and self-revision) behind a calibrated routing gate with instinct, activate, and escalate exits. Use when a task involves real decisions, tradeoffs, ambiguity, architecture options, or multi-step plans that must end in same-turn execution and verification, not for single-step reversible tasks, direct orders, or settled standing rules.",
+    "category": "ai-maestro",
+    "path": "skills/agent-swarm",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/agent-swarm",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "agent-tool-builder",
     "description": "Design tools for AI agents — clean function interfaces, typed schemas, informative errors, idempotency, and tool documentation. Use when giving an agent new capabilities or fixing flaky tool use.",
     "category": "ai-research",
@@ -4802,6 +4811,15 @@
     "category": "ai-research",
     "path": "skills/outlines-library",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/outlines-library",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "overnight-sweep",
+    "description": "Pick up work left unfinished (NOT DONE) in any chat at the end of the day and keep it moving overnight in small verified pieces, holding anything that needs the user's own decision for a single structured morning report per chat. Use when work in a main or side chat is left open at day's end, when the user says to handle something overnight, or as the method behind a nightly backstop sweep that scans the day's chats for unfinished work.",
+    "category": "productivity",
+    "path": "skills/overnight-sweep",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/overnight-sweep",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
