@@ -5049,6 +5049,15 @@
     "license": "MIT"
   },
   {
+    "name": "pet-import-guide",
+    "description": "Answer pet international travel rules (which documents, vaccines, waiting periods, quarantine and costs for one route), airline pet  policies, and the latest official rule changes — always from Pet Import Guide's live verified data, never from memory. Use when someone asks how to take a dog, cat, ferret or bird from one country to another, whether an airline takes pets in the cabin, or what changed recently.",
+    "category": "everyday-assistant",
+    "path": "skills/pet-import-guide",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/pet-import-guide",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "pharmacogenomics-basics",
     "description": "Pharmacogenomics in practice — key gene-drug pairs, phenotype translation, and clinical implementation.",
     "category": "scientific",
