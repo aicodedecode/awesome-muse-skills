@@ -58,6 +58,12 @@ for n in EMIL_13:
 VERIFIED["motion-design"] = ("LottieFiles/motion-design-skill",
                              "https://github.com/LottieFiles/motion-design-skill", "MIT")
 
+VERIFIED["akii-seo-ai-search-optimizer-schema-markup"] = (
+    "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+    "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/v3.0.4/skills/schema-markup",
+    "MIT",
+)
+
 # anthropics/knowledge-work-plugins port (2026-10-10): identified by the
 # provenance marker stamped into every ported SKILL.md.
 KW_PROVENANCE = "anthropics/knowledge-work-plugins"
