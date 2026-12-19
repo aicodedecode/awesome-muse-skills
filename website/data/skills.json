@@ -4986,6 +4986,15 @@
     "license": "MIT"
   },
   {
+    "name": "pdu-tracker-space",
+    "description": "Build a professional development units Space that tracks certification continuing-education credits: activities with their stage (logged, submitted, approved), the approved total against the requirement, and evidence links. Use when the user must earn and document PDUs or CEUs for a certification renewal.",
+    "category": "muse",
+    "path": "skills/pdu-tracker-space",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/pdu-tracker-space",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "peer-review-checklist",
     "description": "Conducting rigorous peer review — structured evaluation, major vs minor issues, and writing reviews authors can act on.",
     "category": "scientific",
