@@ -855,6 +855,15 @@
     "license": "MIT"
   },
   {
+    "name": "cagepixel-puzzles",
+    "description": "Fetch verified daily and practice logic puzzles (killer sudoku, nonogram, jigsaw sudoku), killer sudoku cage combinations, and technique explanations from the free CagePixel MCP server when a user asks for a puzzle, a cage combination, or how a solving technique works.",
+    "category": "general",
+    "path": "skills/cagepixel-puzzles",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/cagepixel-puzzles",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "calendar-guardian",
     "description": "Protect your time with Muse as calendar guardian: time-blocking, buffer time, declining gracefully, weekly calendar audits, and defending focus and personal time.",
     "category": "everyday-assistant",
