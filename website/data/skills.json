@@ -7389,6 +7389,15 @@
     "license": "MIT"
   },
   {
+    "name": "travel-rules-hub",
+    "description": "Answers verified travel permit, visa and entry-rule questions for Nepal trekking, Sri Lanka ETA and gorilla trekking, and calculates Nepal permit costs, always from Travel Rules Hub live data and never from memory. Use when someone asks what permits or visa they need, what they cost, or what changed recently.",
+    "category": "everyday-assistant",
+    "path": "skills/travel-rules-hub",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/travel-rules-hub",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "treatment-guideline-appraisal",
     "description": "Critically appraising clinical practice guidelines — AGREE II, evidence grading, and detecting bias.",
     "category": "scientific",
