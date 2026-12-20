@@ -774,6 +774,15 @@
     "license": "MIT"
   },
   {
+    "name": "browser-game-prototype",
+    "description": "Build a playable single-file HTML5 browser game prototype from an idea. Use when the user wants to prototype a game mechanic, make a mini game, turn a UI mockup into something playable, or test whether a game idea is fun. Produces a local file first; publishing is optional and only on request.",
+    "category": "general",
+    "path": "skills/browser-game-prototype",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/browser-game-prototype",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "budget-checkin",
     "description": "Run a monthly money check-in with an AI assistant: categorize spending, spot leaks, set one savings target, and view it through the 50/30/20 lens — judgment-free. Use once a month to stay aware of where your money goes. General educational information, not financial advice.",
     "category": "everyday-assistant",
@@ -2687,6 +2696,15 @@
     "category": "web-development",
     "path": "skills/frontend-testing",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/frontend-testing",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "game-feel-qa",
+    "description": "Playtest and QA a browser game for game feel, mobile playability, and first-screen clarity. Use when the user asks whether a game is fun, wants a game reviewed or polished, reports a game feeling wrong or too hard, or before publishing a mini game. Works on any HTML5 game file or URL.",
+    "category": "general",
+    "path": "skills/game-feel-qa",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/game-feel-qa",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },

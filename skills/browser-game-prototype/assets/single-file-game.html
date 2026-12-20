@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Prototype — tap the can</title>
+<style>
+  *{box-sizing:border-box;margin:0}
+  body{font-family:system-ui,sans-serif;background:#1b1b22;color:#fff;
+       display:flex;flex-direction:column;align-items:center;min-height:100dvh}
+  header{width:100%;max-width:480px;display:flex;justify-content:space-between;
+         align-items:center;padding:12px 16px;font-size:18px}
+  button{font:inherit;background:#ffb84d;border:0;border-radius:999px;
+         padding:10px 18px;cursor:pointer}
+  #wrap{position:relative;width:min(94vw,480px);aspect-ratio:3/4}
+  canvas{width:100%;height:100%;display:block;background:#26262f;border-radius:16px;
+         touch-action:none}
+  #msg{position:absolute;inset:0;display:flex;flex-direction:column;gap:12px;
+       align-items:center;justify-content:center;text-align:center;padding:20px}
+  #msg[hidden]{display:none}
+</style>
+</head>
+<body>
+<header>
+  <span>Score <b id="score">0</b></span>
+  <span id="beat"></span>
+  <button id="mute" aria-label="toggle sound">🔊</button>
+</header>
+<div id="wrap">
+  <canvas id="c" width="480" height="640"></canvas>
+  <div id="msg">
+    <h1>Tap the can!</h1>
+    <p>It falls faster every catch. Miss 3 and it's over.</p>
+    <button id="start">Play</button>
+  </div>
+</div>
+<script>
+"use strict";
+// --- Template plumbing: loop, input, sound, score, restart. Replace the
+// --- mechanic (spawn/update/draw/hit) with yours; keep the rest.
+const cv=document.getElementById('c'),ctx=cv.getContext('2d');
+const scoreEl=document.getElementById('score'),msg=document.getElementById('msg');
+const params=new URLSearchParams(location.search);
+const beat=+params.get('beat')||0, by=(params.get('by')||'').slice(0,20);
+if(beat)document.getElementById('beat').textContent=`Beat ${beat}${by?' by '+by:''}`;
+
+let audio=null,muted=false;
+function beep(f=660,d=.08){ if(muted)return;
+  audio??=new (window.AudioContext||window.webkitAudioContext)();
+  const o=audio.createOscillator(),g=audio.createGain();
+  o.frequency.value=f;g.gain.setValueAtTime(.15,audio.currentTime);
+  g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+d);
+  o.connect(g).connect(audio.destination);o.start();o.stop(audio.currentTime+d);
+}
+document.getElementById('mute').onclick=e=>{muted=!muted;e.target.textContent=muted?'🔇':'🔊';};
+
+let state='menu',score=0,misses=0,can=null,last=0,shake=0;
+function spawn(){ const speed=140+score*14; // px/s, ramps with score
+  can={x:40+Math.random()*(cv.width-80),y:-30,r:26,vy:speed}; }
+function start(){ score=0;misses=0;scoreEl.textContent=0;state='play';
+  msg.hidden=true;spawn();beep(880); }
+function gameOver(){ state='over';beep(180,.25);
+  msg.innerHTML=`<h1>${score}${beat&&score>beat?' — you beat '+beat+'!':''}</h1>
+    <p>${misses} misses. One more?</p>
+    <button id="again">Play again</button>
+    <button id="share">Copy challenge link</button>`;
+  msg.hidden=false;
+  document.getElementById('again').onclick=start;
+  document.getElementById('share').onclick=async e=>{
+    const url=`${location.origin}${location.pathname}?beat=${score}`;
+    try{await navigator.clipboard.writeText(url);e.target.textContent='Copied!';}
+    catch{prompt('Copy your challenge link:',url);} };
+}
+document.getElementById('start').onclick=start;
+
+function tap(px,py){ if(state!=='play'||!can)return;
+  const r=cv.getBoundingClientRect();
+  const x=(px-r.left)*cv.width/r.width, y=(py-r.top)*cv.height/r.height;
+  if(Math.hypot(x-can.x,y-can.y)<=can.r+14){ score++;scoreEl.textContent=score;
+    beep(520+score*20);spawn(); }
+  else beep(220,.05);
+}
+cv.addEventListener('pointerdown',e=>tap(e.clientX,e.clientY));
+addEventListener('keydown',e=>{ if(e.code==='Space'){e.preventDefault();
+  state==='play'?tap(...(()=>{const r=cv.getBoundingClientRect();
+    return [r.left+can.x*r.width/cv.width,r.top+can.y*r.height/cv.height];})()):start();}});
+
+function frame(t){ const dt=Math.min(.05,(t-last)/1000||0);last=t;
+  ctx.save();
+  if(shake>0){shake-=dt;ctx.translate((Math.random()-.5)*8,(Math.random()-.5)*8);}
+  ctx.clearRect(-10,-10,cv.width+20,cv.height+20);
+  if(state==='play'&&can){ can.y+=can.vy*dt;
+    if(can.y-can.r>cv.height){ misses++;shake=.2;beep(160,.15);
+      misses>=3?gameOver():spawn(); } }
+  if(can&&(state==='play')){ ctx.font='44px serif';ctx.textAlign='center';
+    ctx.textBaseline='middle';ctx.fillText('🥫',can.x,can.y); }
+  ctx.font='20px system-ui';ctx.textAlign='left';ctx.fillStyle='#fff';
+  ctx.fillText('✖'.repeat(misses),12,26);
+  ctx.restore();requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>
