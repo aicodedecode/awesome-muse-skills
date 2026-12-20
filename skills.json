@@ -8107,5 +8107,14 @@
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/zustand-pro",
     "author": "awesome-muse-skills",
     "license": "MIT"
-  }
+  },
+    {
+    "name": "openslotkids-child-care-search",
+    "description": "Search OpenSlotKids for Texas child care centers and family homes and provider-confirmed openings by city or ZIP code and child age. Use when the user asks in English or Spanish to find child care, daycare, preschool, guardería, cuidado infantil, an opening, vacancy, or cupo in a covered Texas area.",
+    "category": "everyday-assistant",
+    "path": "skills/openslotkids-child-care-search",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/openslotkids-child-care-search",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+    }
 ]
