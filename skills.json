@@ -5922,6 +5922,15 @@
     "license": "MIT"
   },
   {
+    "name": "reelforge",
+    "description": "Turn a topic into a finished short video (MP4) locally with ReelForge, an open-source deterministic pipeline (script, storyboard, assets, voiceover, captions, render). Runs fully offline with zero API keys and zero cost by default; same topic and seed reproduce the same video. Use when the user asks to make, generate, or batch-produce a short video, explainer video, or vertical 9:16 clip from a topic, or wants a reproducible local alternative to cloud AI video generators. 适用于：用一个主题生成短视频、批量做口播/讲解视频、竖屏视频、离线零成本出片。",
+    "category": "general",
+    "path": "skills/reelforge",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/reelforge",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "refactoring-pro",
     "description": "Systematic refactoring: safe transformations, strangler patterns, characterization tests, and large-scale change management. Use when improving code structure without changing behavior.",
     "category": "development",
