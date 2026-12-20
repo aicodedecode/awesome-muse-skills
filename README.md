@@ -14,7 +14,9 @@ A community catalog of **agent skills for Meta's Muse** personal assistant — *
 
 > ⭐ **If this project helps you, please star it** — stars are the simplest way to support the project and help others discover it.
 
-> 🤝 **Sister project: [museaicodes.com](https://museaicodes.com)** — the guide hub for Meta's Muse AI (guides, comparisons, tools). New users can redeem a referral code toward a promotional token offer (up to 1 billion tokens; eligibility and amounts vary — confirm current terms in the app): `3C77QC` · `N8DCUB`.
+> 🤝 **Sister project: [museaicodes.com](https://museaicodes.com)** — the guide hub for Meta's Muse AI (guides, comparisons, tools). New users can redeem a referral code toward a promotional token offer (up to 1 billion tokens; eligibility and amounts vary — confirm current terms in the app).
+profitai.in 
+editpdf.profitai.in
 
 ![Awesome Muse Skills website — browse, search, and copy any skill](assets/screenshot.png)
 
