@@ -7587,6 +7587,15 @@
     "license": "MIT"
   },
   {
+    "name": "video-render-receipt",
+    "description": "Check a pasted video render receipt against a production handoff. Use when a render is pending, failed, or reported complete and someone needs to decide what to review before delivery.",
+    "category": "video",
+    "path": "skills/video-render-receipt",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/video-render-receipt",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "vim-motions",
     "description": "Vim motions mastery — operators, text objects, macros, marks, registers, and efficient editing patterns.",
     "category": "development",
