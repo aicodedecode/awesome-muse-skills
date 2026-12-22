@@ -2871,6 +2871,15 @@
     "license": "MIT"
   },
   {
+    "name": "github-profile-diy",
+    "description": "Maximally DIY a GitHub profile in Muse — animated blinking avatar GIF, twinkling banner, typing SVG, badges, visitor counter, stats/streak cards, contribution snake and 3D contribution calendar workflows, pins, status and social preview, with every third-party widget verified live before embedding. 触发词「帮我 DIY GitHub 主页」。Use when the user wants a personalized/beautiful GitHub profile README, animated avatar, contribution snake, or profile widgets.",
+    "category": "creative-design",
+    "path": "skills/github-profile-diy",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/github-profile-diy",
+    "author": "oaze-aigc",
+    "license": "MIT"
+  },
+  {
     "name": "github-workflow-automation",
     "description": "Automate GitHub with Actions and the native API: CI/CD, issue/PR automation, and repository management. Use when streamlining GitHub-centered development workflows.",
     "category": "workflow-automation",
