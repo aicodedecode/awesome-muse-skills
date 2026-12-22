@@ -1,6 +1,6 @@
 ---
 name: genealogy-research-method
-description: A working method for evidence-grade genealogy research with an AI agent: check holdings and earlier researchers' catalogs first, use free catalogs before spending, capture originals with full citations and stable links, read handwriting blind and then with a comparison, and report honest negatives, including exactly where each claim and its source came from.
+description: A working method for evidence-grade genealogy research with an AI agent - check holdings and earlier researchers catalogs first, use free catalogs before spending, capture originals with full citations and stable links, read handwriting blind and then with a comparison, and report honest negatives, including exactly where each claim and its source came from.
 category: genealogy
 license: MIT
 ---
@@ -169,7 +169,7 @@ Report in the user's own terms, with coverage counts before findings.
 Keep originals untouched, transcriptions separate, and names as people signed them.
 
 - **File by type; tag; transcriptions apart from originals; originals never modified.** Keep original images in one place, transcriptions in another, and never change an original file.
-- **Use tags exactly as defined in §10 of the source skill for file types: 'ORIGINAL', 'TRANSCRIPTION', 'ABSTRACT', 'INDEX', 'CERTIFIED-COPY', '-ANNOTATED-COPY', '-PHOTO'.** Use those tags, and no others, so anyone handed a folder can tell at a glance what each file is.
+- **Use tags exactly as defined in section 10 of the source skill for file types: 'ORIGINAL', 'TRANSCRIPTION', 'ABSTRACT', 'INDEX', 'CERTIFIED-COPY', '-ANNOTATED-COPY', '-PHOTO'.** Use those tags, and no others, so anyone handed a folder can tell at a glance what each file is.
 - **Transcriptions live in a 'transcriptions/' subfolder of each family folder.** Keep transcriptions together, under the family they belong to.
 - **A transcription's first line names the original it was made from.** Every transcription starts by naming the original record it was made from, beside the originals.
 - **The master tracker's type column uses exactly those tags. A transcription is a derivative and is never filed, named, or described as an original; a transcription whose original is not held is flagged as an open gap.**
@@ -179,10 +179,10 @@ Keep originals untouched, transcriptions separate, and names as people signed th
 
 ## 11. Trackers and per-person checklists
 
-- **Keep one master source tracker at the root of the records folder listing every record image: what it is, its type (using the §10 tags), and its full source (repository, collection, film/catalog/permalink). A capture without a tracker row is unfinished work. The tracker also carries the running index only — original still needed list.**
+- **Keep one master source tracker at the root of the records folder listing every record image: what it is, its type (using the section 10 tags), and its full source (repository, collection, film/catalog/permalink). A capture without a tracker row is unfinished work. The tracker also carries the running index only — original still needed list.**
 - **Every family records folder carries a folder index listing every file in it (including subfolders), so anyone handed just that folder can see what is inside and where each item came from. Regenerate it whenever files are added or moved.**
 - **Enslaved-people notation:** where a record names enslaved people, notate it at the find — the enslaver, and the enslaved people's names, ages, and family groupings exactly as written, not only the owner and count — in a dedicated tracker section. Keep that history unsoftened.
-- **Maintain a per-person checklist for each key figure: records held, and searches tried with their verdicts and coverage. Check it before any new search on that person, exactly as you check the family-held catalogs (§1).**
+- **Maintain a per-person checklist for each key figure: records held, and searches tried with their verdicts and coverage. Check it before any new search on that person, exactly as you check the family-held catalogs (section 1).**
 - **Work searches in payoff order — the holes most likely to fill first — and report progress in honest counts: what is running, what is blocked and why, and what is next, with coverage counts before findings.**
 
 ---
