@@ -297,6 +297,15 @@
     "license": "MIT"
   },
   {
+    "name": "ai-street-photography",
+    "description": "Generate realistic AI street portraits and photos in Muse — iPhone raw-camera look, makeup-on-skin flaw texture, natural light and lived-in scenes, with an anti-AI-look checklist and a cosplay-preview variant that keeps face, features and pose unchanged. 触发词「帮我生成街拍」。Use when the user wants realistic street photography, portraits, 小红书-style photos, or cosplay outfit previews from a reference photo.",
+    "category": "creative-design",
+    "path": "skills/ai-street-photography",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/ai-street-photography",
+    "author": "oaze-aigc",
+    "license": "MIT"
+  },
+  {
     "name": "ai-ui-generation",
     "description": "Generate UI with AI tools effectively: prompt structure, design-system grounding, iteration technique, and evaluating output quality. Use when using AI to create interfaces.",
     "category": "web-development",
