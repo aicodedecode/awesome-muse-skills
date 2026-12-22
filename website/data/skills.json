@@ -7875,6 +7875,15 @@
     "license": "MIT"
   },
   {
+    "name": "wechat-clawbot-bridge",
+    "description": "Connect Muse to a personal WeChat account via the official ClawBot plugin / iLink protocol — bridge daemon plus inbox hook, owner-only allowlist, text/image/video/file both ways, scheduled pushes with fallback, and honest handling of voice-bubble and context-token limits. 触发词「帮我接微信 ClawBot」。Use when the user wants to chat with Muse inside WeChat or receive scheduled Muse pushes in WeChat.",
+    "category": "productivity",
+    "path": "skills/wechat-clawbot-bridge",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/wechat-clawbot-bridge",
+    "author": "oaze-aigc",
+    "license": "MIT"
+  },
+  {
     "name": "weekly-review",
     "description": "Run a weekly review that keeps your whole system trusted: capture, clarify, calendar, and project check-ins. Use when tasks slip, the system goes stale, or weeks feel reactive.",
     "category": "productivity",
