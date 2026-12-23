@@ -1449,6 +1449,15 @@
     "license": "MIT"
   },
   {
+    "name": "context-diet",
+    "description": "Analyze repository token budgets, rank context-hog directories and files, compute context-window fill percentages, and generate clean .claudeignore or .cursorignore files. Use when an AI coding agent hits context limits, burns excessive tokens on build artifacts/lockfiles, or slows down on a large repo.",
+    "category": "development",
+    "path": "skills/context-diet",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/context-diet",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "context-engineering",
     "description": "Engineer the full context a model sees — system prompts, retrieved knowledge, tool definitions, state, and history as one designed artifact. Use when moving beyond prompt tweaks to systematic context design.",
     "category": "ai-research",
@@ -3843,6 +3852,15 @@
     "license": "MIT"
   },
   {
+    "name": "llm-budget-guard",
+    "description": "Estimate LLM token and USD costs across major models plus free-tier or local alternatives, track spend in a local SQLite ledger, and enforce a fail-closed daily USD cap before running expensive agent tasks. Use before large batch agent runs, when comparing cheaper or local models, or when a user sets a strict daily budget.",
+    "category": "development",
+    "path": "skills/llm-budget-guard",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/llm-budget-guard",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "llm-pro",
     "description": "Integrate LLMs into apps: prompting, structured output, streaming, function calling, RAG, evals, cost and latency control. Use when adding language-model features to software.",
     "category": "development",
@@ -4046,6 +4064,15 @@
     "category": "development",
     "path": "skills/mcp-builder",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/mcp-builder",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "mcp-doctor",
+    "description": "Audit local stdio MCP servers and agent skill repositories for JSON-RPC 2.0 handshake latency, tool inputSchema validity, plugin manifest completeness, and accidental secret leaks. Use when debugging an MCP server, benchmarking tool startup latency, or auditing an MCP/skill repo before publishing.",
+    "category": "development",
+    "path": "skills/mcp-doctor",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/mcp-doctor",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -5463,6 +5490,15 @@
     "license": "MIT"
   },
   {
+    "name": "prompt-diff",
+    "description": "Run deterministic prompt regression tests, compare baseline vs candidate prompt token counts and projected monthly USD cost deltas across major LLMs, and enforce must-contain or forbid assertions in CI. Use when editing system prompts, reducing prompt token bloat, or gating prompt changes in pull requests.",
+    "category": "ai-research",
+    "path": "skills/prompt-diff",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/prompt-diff",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "prompt-engineer",
     "description": "Act as a dedicated prompt engineer — audit existing prompts, diagnose failure modes, rewrite for reliability, and build prompt test suites. Use when you need a systematic review of prompts already in production.",
     "category": "ai-research",
@@ -6647,6 +6683,15 @@
     "category": "workflow-automation",
     "path": "skills/skill-curator",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/skill-curator",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "skill-lint",
+    "description": "Validate SKILL.md YAML frontmatter, trigger descriptions, runnable examples, prompt-injection safety patterns, and multi-agent plugin manifests (Claude, Cursor, MCP). Use when authoring, reviewing, or auditing agent skills before publishing to a skill catalog or repository.",
+    "category": "security",
+    "path": "skills/skill-lint",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/skill-lint",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
