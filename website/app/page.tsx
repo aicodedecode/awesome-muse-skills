@@ -17,7 +17,7 @@ export default function Home() {
 
   return (
     <>
-      <Hero tickerNames={tickerNames} originalCount={901} importCount={2560} />
+      <Hero tickerNames={tickerNames} originalCount={907} importCount={2560} />
       <Stats />
       <section className="section" style={{ paddingTop: '2rem' }}>
         <div className="container">
@@ -34,7 +34,7 @@ export default function Home() {
           <div className="steps steps-2">
             <Reveal>
               <div className="step">
-                <span className="skill-tag">901 originals</span>
+                <span className="skill-tag">907 originals</span>
                 <h3>Written from scratch for Muse</h3>
                 <p>
                   Hand-written playbooks for Meta&rsquo;s Muse — safety
@@ -77,7 +77,7 @@ export default function Home() {
                 Find the skill your <em>next question</em> needs
               </h2>
               <p>
-                3,461 skills, free forever. Read one in full, copy it, and
+                3,467 skills, free forever. Read one in full, copy it, and
                 paste it into chat with Muse.
               </p>
               <a href={`${BP}/skills`} className="btn btn-paper">

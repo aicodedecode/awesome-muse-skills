@@ -3,14 +3,14 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Skills](https://img.shields.io/badge/skills-2648-blue.svg)](skills/)
-[![Originals](https://img.shields.io/badge/originals-901-green.svg)](skills/)
+[![Originals](https://img.shields.io/badge/originals-907-green.svg)](skills/)
 [![Curated imports](https://img.shields.io/badge/curated_imports-1749-orange.svg)](skills-imported/)
 [![Website](https://img.shields.io/badge/website-live-success.svg)](https://aicodedecode.github.io/awesome-muse-skills/)
 [![GitHub stars](https://img.shields.io/github/stars/aicodedecode/awesome-muse-skills?style=social)](https://github.com/aicodedecode/awesome-muse-skills/stargazers)
 
-A community catalog of **agent skills for Meta's Muse** personal assistant — **901 original skills** written from scratch, plus **2,560 curated imports**: the best open-source skills from across GitHub, safety-reviewed and republished here with attribution. Free to use.
+A community catalog of **agent skills for Meta's Muse** personal assistant — **907 original skills** written from scratch, plus **2,560 curated imports**: the best open-source skills from across GitHub, safety-reviewed and republished here with attribution. Free to use.
 
-🌐 **Browse it live: [aicodedecode.github.io/awesome-muse-skills](https://aicodedecode.github.io/awesome-muse-skills/)** — search all 3,461 skills, read any `SKILL.md` in full, and copy it with one tap.
+🌐 **Browse it live: [aicodedecode.github.io/awesome-muse-skills](https://aicodedecode.github.io/awesome-muse-skills/)** — search all 3,467 skills, read any `SKILL.md` in full, and copy it with one tap.
 
 > ⭐ **If this project helps you, please star it** — stars are the simplest way to support the project and help others discover it.
 
@@ -36,21 +36,38 @@ No installers, no packages. Meta's Muse doesn't have an official skill-install f
 
 New to skills? Start with [`getting-started-with-muse-skills`](skills/getting-started-with-muse-skills/SKILL.md), which explains the format and the workflow in full. When Meta ships native skill support, these `SKILL.md` files are already in the right format.
 
+
+## Install with skills.sh
+
+Every original skill in `skills/` follows the open Agent Skills format, so the catalog is installable with the [skills.sh](https://skills.sh) CLI into Claude Code, Cursor, Codex and other supported agents:
+
+```bash
+# Pick skills interactively
+npx skills add aicodedecode/awesome-muse-skills
+
+# Install one skill by name
+npx skills add aicodedecode/awesome-muse-skills --skill gsc-performance-report
+```
+
+Featured originals: `getting-started-with-muse-skills`, `gsc-performance-report`, `referral-code-batch-intake`, `news-batch-publish`, `reusable-checkout-setup`, `scheduled-approval-gate`, `watermark-row-ingest`.
+
+Browse the curated directory with copy-ready install commands at [museaicodes.com/agent-skills](https://www.museaicodes.com/agent-skills). Always read a skill before installing it — a skill is instructions your agent will follow.
+
 ## Catalog
 
-**901 original skills across 31 categories.** Browse and search them all on the [website catalog](https://aicodedecode.github.io/awesome-muse-skills/) — the table below is a category-level summary.
+**907 original skills across 31 categories.** Browse and search them all on the [website catalog](https://aicodedecode.github.io/awesome-muse-skills/) — the table below is a category-level summary.
 
 | Category | Skills | Scope |
 |---|---|---|
 | ai-maestro | 6 | Agent fleet management — planning, memory search, agent messaging, docs search, code-graph query |
 | ai-research | 145 | LLM & agent R&D — frameworks, RAG, evals, alignment, model and inference-provider guides |
 | analytics | 1 | Product analytics with Google Analytics 4 |
-| business-marketing | 48 | Marketing & business playbooks — SEO, content, growth, sales, PR, finance |
+| business-marketing | 50 | Marketing & business playbooks — SEO, content, growth, sales, PR, finance |
 | career | 21 | Career tooling — resumes, interviews, negotiation, leadership |
 | creative-design | 33 | Design practice — UI/UX, brand, typography, illustration, handoff |
 | curviate | 9 | SaaS platform operations — onboarding, APIs, automations, analytics (vendor-neutral) |
 | database | 13 | Databases — SQL/NoSQL modeling, tuning, ORMs, MCP access patterns |
-| development | 205 | Software engineering — languages, frontend, backend, DevOps, data/AI, practices |
+| development | 206 | Software engineering — languages, frontend, backend, DevOps, data/AI, practices |
 | document-processing | 18 | Document workflows — PDF, Office formats, OCR, parsing, translation |
 | doordash | 5 | On-demand delivery & ordering platform patterns (vendor-neutral) |
 | enterprise-communication | 33 | Team communication — chat, email, SMS, meetings, webinars, incident comms |
@@ -72,7 +89,7 @@ New to skills? Start with [`getting-started-with-muse-skills`](skills/getting-st
 | video | 4 | Video workflows — editing, screen recording, subtitles, thumbnails |
 | web-data | 5 | Web data extraction — scraping, browser automation, SERP APIs |
 | web-development | 30 | Modern web development — frameworks, UI, auth, performance, accessibility |
-| workflow-automation | 17 | Automation — n8n, GitHub Actions, GitOps, platform APIs, skill curation |
+| workflow-automation | 20 | Automation — n8n, GitHub Actions, GitOps, platform APIs, skill curation |
 
 Every skill is an original work: `skills/<name>/SKILL.md` with `name`, `description`, and `category` frontmatter, validated by `scripts/validate.py`. The machine-readable index is [`skills.json`](skills.json).
 
@@ -99,7 +116,7 @@ Collections worth knowing that are **not** copied here (linked for reference):
 
 ## Roadmap
 
-- [x] Complete original catalog — 901 skills across 31 categories (done 2026-09-26)
+- [x] Complete original catalog — 907 skills across 31 categories (done 2026-09-26)
 - [x] Curated imports — 2,560 third-party skills, safety-reviewed, republished with attribution (1,485 done 2026-09-27; +264 from `anthropics/knowledge-work-plugins` done 2026-10-10; +825 from VoltAgent/awesome-agent-skills sources done 2026-12-05)
 - The [website catalog](https://aicodedecode.github.io/awesome-muse-skills/) — browse, search, and preview skills online (live)
 - Community submissions — see [CONTRIBUTING.md](CONTRIBUTING.md)

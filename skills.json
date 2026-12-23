@@ -3069,6 +3069,15 @@
     "license": "MIT"
   },
   {
+    "name": "gsc-performance-report",
+    "description": "Turn a Google Search Console export into a prioritized fix plan — striking-distance queries, intent clusters with copy-paste regex, cannibalization, and CTR-vs-ranking diagnosis. Use when analysing GSC data or planning SEO fixes.",
+    "category": "business-marketing",
+    "path": "skills/gsc-performance-report",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/gsc-performance-report",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "habit-tracker",
     "description": "Design habit systems that stick: habit selection, tracking methods, streaks, environment design, and recovery from slips. Use when building new routines or fixing ones that keep failing.",
     "category": "productivity",
@@ -4478,6 +4487,15 @@
     "category": "ai-research",
     "path": "skills/neuroscience-lab-assistant",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/neuroscience-lab-assistant",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "news-batch-publish",
+    "description": "Publish a daily news batch cleanly — chronological timeline ordering you re-sort yourself, entry schema checks, site-wide fact sweeps, build exit-code honesty, and pushed-vs-live verification. Use when shipping dated news/timeline updates to a website.",
+    "category": "workflow-automation",
+    "path": "skills/news-batch-publish",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/news-batch-publish",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -5931,6 +5949,15 @@
     "license": "MIT"
   },
   {
+    "name": "referral-code-batch-intake",
+    "description": "Safely intake a batch of community referral/invite codes — parse, dedupe against the live board and held drafts, one code per contributor, never publish sender emails, verify limits before claiming them. Use when adding user-submitted codes to a public board or list.",
+    "category": "workflow-automation",
+    "path": "skills/referral-code-batch-intake",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/referral-code-batch-intake",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "regex-pro",
     "description": "Write, test, and debug regular expressions with pattern recipes, engine quirks, and performance safety.",
     "category": "utilities",
@@ -6129,6 +6156,15 @@
     "license": "MIT"
   },
   {
+    "name": "reusable-checkout-setup",
+    "description": "Set up hosted checkout that many buyers can reuse — match the provider product to the buying shape, verify single-customer limits in docs before instructing, keep buttons hidden until real URLs prove the second buyer can pay. Use when wiring pay buttons, payment links or hosted payment pages.",
+    "category": "business-marketing",
+    "path": "skills/reusable-checkout-setup",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/reusable-checkout-setup",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "reverse-engineer",
     "description": "Reverse-engineer binaries and protocols for defensive purposes — vulnerability research, malware understanding, and interoperability.",
     "category": "security",
@@ -6323,6 +6359,15 @@
     "category": "development",
     "path": "skills/scala-pro",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/scala-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "scheduled-approval-gate",
+    "description": "Handle scheduled publishing that parks on per-post approval — detect approval-gated slots, report pending approval instead of silent failure, and refire only after checking the first attempt did not already publish. Use for scheduled social posts, newsletters or any background publish job.",
+    "category": "workflow-automation",
+    "path": "skills/scheduled-approval-gate",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/scheduled-approval-gate",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -7700,6 +7745,15 @@
     "category": "development",
     "path": "skills/wasm-pro",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/wasm-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "watermark-row-ingest",
+    "description": "Ingest rows into an idempotent store without corrupting the watermark — generate payloads from query output instead of retyping identifiers, treat idempotency as insert-only, reconcile counts before advancing the watermark. Use for incremental syncs, ETL jobs and append-only ingest pipelines.",
+    "category": "development",
+    "path": "skills/watermark-row-ingest",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/watermark-row-ingest",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
