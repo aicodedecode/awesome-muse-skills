@@ -49,8 +49,8 @@ def main():
             "category": fm.get("category", "general"),
             "path": f"skills/{dirname}",
             "github_url": f"{GITHUB_PLACEHOLDER}/tree/main/skills/{dirname}",
-            "author": "awesome-muse-skills",
-            "license": "MIT",
+            "author": fm.get("author", "awesome-muse-skills"),
+            "license": fm.get("license", "MIT"),
         })
     payload = json.dumps(entries, indent=2, ensure_ascii=False) + "\n"
     with open(OUT_ROOT, "w", encoding="utf-8") as f:

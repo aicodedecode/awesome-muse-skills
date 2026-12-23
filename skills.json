@@ -1404,6 +1404,15 @@
     "license": "MIT"
   },
   {
+    "name": "connectonion-cli",
+    "description": "Check an existing ConnectOnion CLI installation. Use when asked to troubleshoot co or check its setup.",
+    "category": "general",
+    "path": "skills/connectonion-cli",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/connectonion-cli",
+    "author": "OpenOnion",
+    "license": "Apache-2.0"
+  },
+  {
     "name": "constitutional-ai",
     "description": "Train safer, more steerable AI by having the model critique and revise itself against an explicit written constitution.",
     "category": "ai-research",
@@ -6010,6 +6019,15 @@
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/reliability-validity-testing",
     "author": "awesome-muse-skills",
     "license": "MIT"
+  },
+  {
+    "name": "rem-memory",
+    "description": "Search a local REM notebook and cite evidence. Use for “what did we decide?” or “look this up in REM”.",
+    "category": "general",
+    "path": "skills/rem-memory",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/rem-memory",
+    "author": "OpenOnion",
+    "license": "Apache-2.0"
   },
   {
     "name": "reminder-system",
