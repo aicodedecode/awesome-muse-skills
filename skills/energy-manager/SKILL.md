@@ -1,6 +1,6 @@
 ---
 name: energy-manager
-description: Manage energy, not just time: map your ultradian rhythms, align tasks to energy states, and design recovery. Use when time management alone isn't fixing fatigue or afternoon slumps.
+description: "Manage energy, not just time: map your ultradian rhythms, align tasks to energy states, and design recovery. Use when time management alone isn't fixing fatigue or afternoon slumps."
 category: productivity
 ---
 

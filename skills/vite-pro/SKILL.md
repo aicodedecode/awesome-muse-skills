@@ -1,6 +1,6 @@
 ---
 name: vite-pro
-description: Build and optimize with Vite: dev server, plugins, library mode, env handling, code splitting, and production tuning. Use when developing or deploying Vite-based apps.
+description: "Build and optimize with Vite: dev server, plugins, library mode, env handling, code splitting, and production tuning. Use when developing or deploying Vite-based apps."
 category: development
 ---
 

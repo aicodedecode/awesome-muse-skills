@@ -1,6 +1,6 @@
 ---
 name: grammar-checker
-description: Use grammar checkers effectively: tool setup, understanding suggestions, style settings, and knowing their limits. Use when polishing writing or helping others write more cleanly.
+description: "Use grammar checkers effectively: tool setup, understanding suggestions, style settings, and knowing their limits. Use when polishing writing or helping others write more cleanly."
 category: productivity
 ---
 

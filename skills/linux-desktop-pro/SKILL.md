@@ -1,6 +1,6 @@
 ---
 name: linux-desktop-pro
-description: Master the Linux desktop as a daily driver: distro choice, desktop environments, tiling WMs, package management, and dotfiles. Use when setting up or optimizing Linux for productive desktop work.
+description: "Master the Linux desktop as a daily driver: distro choice, desktop environments, tiling WMs, package management, and dotfiles. Use when setting up or optimizing Linux for productive desktop work."
 category: productivity
 ---
 

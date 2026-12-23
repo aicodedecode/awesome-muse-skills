@@ -1,6 +1,6 @@
 ---
 name: llm-pro
-description: Integrate LLMs into apps: prompting, structured output, streaming, function calling, RAG, evals, cost and latency control. Use when adding language-model features to software.
+description: "Integrate LLMs into apps: prompting, structured output, streaming, function calling, RAG, evals, cost and latency control. Use when adding language-model features to software."
 category: development
 ---
 

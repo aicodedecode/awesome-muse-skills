@@ -1,6 +1,6 @@
 ---
 name: ddd-architecture
-description: Domain-Driven Design: bounded contexts, ubiquitous language, aggregates, and tactical patterns. Use when modeling complex domains or structuring domain logic.
+description: "Domain-Driven Design: bounded contexts, ubiquitous language, aggregates, and tactical patterns. Use when modeling complex domains or structuring domain logic."
 category: development
 ---
 

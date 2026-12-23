@@ -1,6 +1,6 @@
 ---
 name: auth-pro
-description: Implement web authentication: sessions, OAuth/OIDC, MFA, passwordless, and session security. Use when adding login and access control to apps.
+description: "Implement web authentication: sessions, OAuth/OIDC, MFA, passwordless, and session security. Use when adding login and access control to apps."
 category: web-development
 ---
 

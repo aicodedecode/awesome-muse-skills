@@ -1,6 +1,6 @@
 ---
 name: clean-code
-description: Write readable, maintainable code: naming, small functions, clear control flow, and honest abstractions. Use when writing new code, refactoring, or reviewing for readability.
+description: "Write readable, maintainable code: naming, small functions, clear control flow, and honest abstractions. Use when writing new code, refactoring, or reviewing for readability."
 category: development
 ---
 

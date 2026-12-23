@@ -1,6 +1,6 @@
 ---
 name: devils-advocate
-description: Apply the devil's advocate technique: structured critical thinking that stress-tests ideas, plans, and decisions. Use when you need honest critique before committing to something important.
+description: "Apply the devil's advocate technique: structured critical thinking that stress-tests ideas, plans, and decisions. Use when you need honest critique before committing to something important."
 category: productivity
 ---
 

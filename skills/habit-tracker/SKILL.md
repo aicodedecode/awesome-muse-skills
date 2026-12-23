@@ -1,6 +1,6 @@
 ---
 name: habit-tracker
-description: Design habit systems that stick: habit selection, tracking methods, streaks, environment design, and recovery from slips. Use when building new routines or fixing ones that keep failing.
+description: "Design habit systems that stick: habit selection, tracking methods, streaks, environment design, and recovery from slips. Use when building new routines or fixing ones that keep failing."
 category: productivity
 ---
 

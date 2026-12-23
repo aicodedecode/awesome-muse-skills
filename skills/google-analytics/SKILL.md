@@ -1,6 +1,6 @@
 ---
 name: google-analytics
-description: Use Google Analytics 4 effectively: setup, events, conversions, reports, and privacy-compliant tracking. Use when measuring website or app performance with GA4.
+description: "Use Google Analytics 4 effectively: setup, events, conversions, reports, and privacy-compliant tracking. Use when measuring website or app performance with GA4."
 category: analytics
 ---
 

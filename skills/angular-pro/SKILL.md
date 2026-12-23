@@ -1,6 +1,6 @@
 ---
 name: angular-pro
-description: Idiomatic Angular: standalone components, signals, RxJS patterns, DI, and enterprise structure. Use when writing, reviewing, or structuring Angular applications.
+description: "Idiomatic Angular: standalone components, signals, RxJS patterns, DI, and enterprise structure. Use when writing, reviewing, or structuring Angular applications."
 category: development
 ---
 

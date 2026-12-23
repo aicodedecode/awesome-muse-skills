@@ -1,6 +1,6 @@
 ---
 name: electron-pro
-description: Professional Electron: main/renderer architecture, IPC, security hardening, packaging, and auto-updates. Use when writing, reviewing, or structuring Electron apps.
+description: "Professional Electron: main/renderer architecture, IPC, security hardening, packaging, and auto-updates. Use when writing, reviewing, or structuring Electron apps."
 category: development
 ---
 

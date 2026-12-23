@@ -1,6 +1,6 @@
 ---
 name: home-task-manager
-description: Run your household like a calm system: capture every home task into a master list, pick a weekly room/zone focus, track maintenance schedules (filters, servicing, seasonal jobs), and split chores fairly with family or roommates. Use when the house feels chaotic, chores are unevenly split, or maintenance keeps getting forgotten.
+description: "Run your household like a calm system: capture every home task into a master list, pick a weekly room/zone focus, track maintenance schedules (filters, servicing, seasonal jobs), and split chores fairly with family or roommates. Use when the house feels chaotic, chores are unevenly split, or maintenance keeps getting forgotten."
 category: everyday-assistant
 ---
 

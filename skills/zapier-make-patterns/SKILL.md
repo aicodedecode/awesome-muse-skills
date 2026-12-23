@@ -1,6 +1,6 @@
 ---
 name: zapier-make-patterns
-description: Design reliable automations on Zapier and Make: trigger/action patterns, error handling, filters, and scaling. Use when building no-code integrations or choosing between the two platforms.
+description: "Design reliable automations on Zapier and Make: trigger/action patterns, error handling, filters, and scaling. Use when building no-code integrations or choosing between the two platforms."
 category: workflow-automation
 ---
 

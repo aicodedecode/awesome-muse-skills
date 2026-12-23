@@ -1,6 +1,6 @@
 ---
 name: daily-briefing
-description: Build a morning briefing ritual with Muse: overnight priorities, today's calendar, weather-aware planning, and top 3 focus items as a concise chat summary.
+description: "Build a morning briefing ritual with Muse: overnight priorities, today's calendar, weather-aware planning, and top 3 focus items as a concise chat summary."
 category: everyday-assistant
 ---
 

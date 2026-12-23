@@ -1,6 +1,6 @@
 ---
 name: academy-guide
-description: Learn effectively from courses and academies: choosing programs, studying actively, and converting courses into skills. Use when investing time/money in structured learning.
+description: "Learn effectively from courses and academies: choosing programs, studying actively, and converting courses into skills. Use when investing time/money in structured learning."
 category: productivity
 ---
 

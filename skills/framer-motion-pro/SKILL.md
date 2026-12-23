@@ -1,6 +1,6 @@
 ---
 name: framer-motion-pro
-description: Animate React with Framer Motion (Motion): gestures, layout animations, variants, scroll-linked motion, and exit transitions. Use when adding production-grade UI animation.
+description: "Animate React with Framer Motion (Motion): gestures, layout animations, variants, scroll-linked motion, and exit transitions. Use when adding production-grade UI animation."
 category: development
 ---
 

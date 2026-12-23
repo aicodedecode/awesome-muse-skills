@@ -1,6 +1,6 @@
 ---
 name: web-accessibility
-description: Build accessible websites: semantic HTML, ARIA, keyboard support, focus management, and WCAG testing. Use for inclusive, compliant web development.
+description: "Build accessible websites: semantic HTML, ARIA, keyboard support, focus management, and WCAG testing. Use for inclusive, compliant web development."
 category: web-development
 ---
 

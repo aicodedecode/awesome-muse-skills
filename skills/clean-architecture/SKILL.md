@@ -1,6 +1,6 @@
 ---
 name: clean-architecture
-description: Clean/hexagonal architecture: dependency rules, ports and adapters, layering, and testable boundaries. Use when structuring applications for maintainability and testability.
+description: "Clean/hexagonal architecture: dependency rules, ports and adapters, layering, and testable boundaries. Use when structuring applications for maintainability and testability."
 category: development
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: gitlab-pro
-description: Master GitLab: CI/CD pipelines, merge request flow, Auto DevOps, and instance administration. Use when building GitLab pipelines or managing GitLab projects.
+description: "Master GitLab: CI/CD pipelines, merge request flow, Auto DevOps, and instance administration. Use when building GitLab pipelines or managing GitLab projects."
 category: development
 ---
 

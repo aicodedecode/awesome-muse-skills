@@ -1,6 +1,6 @@
 ---
 name: agent-messaging
-description: Coordinate agents via messaging: send, receive, and manage inter-agent communication. Use when agents need to collaborate, hand off work, or notify each other.
+description: "Coordinate agents via messaging: send, receive, and manage inter-agent communication. Use when agents need to collaborate, hand off work, or notify each other."
 category: ai-maestro
 ---
 

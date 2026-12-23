@@ -1,6 +1,6 @@
 ---
 name: react-native-pro
-description: Professional React Native: cross-platform architecture, navigation, native modules, and performance. Use when writing, reviewing, or structuring React Native apps.
+description: "Professional React Native: cross-platform architecture, navigation, native modules, and performance. Use when writing, reviewing, or structuring React Native apps."
 category: development
 ---
 

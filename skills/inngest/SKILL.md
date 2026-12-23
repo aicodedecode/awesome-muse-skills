@@ -1,6 +1,6 @@
 ---
 name: inngest
-description: Build durable serverless workflows with Inngest: step functions, event-driven flows, retries, and scheduling. Use when background work must survive failures and run to completion.
+description: "Build durable serverless workflows with Inngest: step functions, event-driven flows, retries, and scheduling. Use when background work must survive failures and run to completion."
 category: workflow-automation
 ---
 

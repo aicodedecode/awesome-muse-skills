@@ -1,6 +1,6 @@
 ---
 name: match-prediction
-description: Predict sports match outcomes with statistical models: Elo, Poisson, expected goals, features, and proper evaluation. Use when building data-driven sports forecasts — not for gambling advice.
+description: "Predict sports match outcomes with statistical models: Elo, Poisson, expected goals, features, and proper evaluation. Use when building data-driven sports forecasts — not for gambling advice."
 category: sports
 ---
 

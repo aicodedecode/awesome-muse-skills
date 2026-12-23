@@ -1,6 +1,6 @@
 ---
 name: threejs-scenes
-description: Direct 3D website scenes with Three.js: hero scenes, scroll-driven cameras, product stages, and art direction for the web. Use for website 3D sections and scenes.
+description: "Direct 3D website scenes with Three.js: hero scenes, scroll-driven cameras, product stages, and art direction for the web. Use for website 3D sections and scenes."
 category: web-development
 ---
 

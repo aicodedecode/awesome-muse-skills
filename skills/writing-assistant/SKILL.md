@@ -1,6 +1,6 @@
 ---
 name: writing-assistant
-description: Use AI writing assistants effectively: prompting, drafting, editing, and keeping your voice. Use when writing faster without producing generic AI-sounding text.
+description: "Use AI writing assistants effectively: prompting, drafting, editing, and keeping your voice. Use when writing faster without producing generic AI-sounding text."
 category: productivity
 ---
 

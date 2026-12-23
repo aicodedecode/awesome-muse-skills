@@ -1,6 +1,6 @@
 ---
 name: figma-pro-dev
-description: Developer-Figma collaboration: dev mode, design tokens, component inspection, handoff, and design-system alignment. Use when implementing designs from Figma or aligning code with a design system.
+description: "Developer-Figma collaboration: dev mode, design tokens, component inspection, handoff, and design-system alignment. Use when implementing designs from Figma or aligning code with a design system."
 category: development
 ---
 

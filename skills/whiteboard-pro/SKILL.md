@@ -1,6 +1,6 @@
 ---
 name: whiteboard-pro
-description: Master digital whiteboards: facilitation, templates, visual collaboration, and workshop design. Use when running remote workshops, brainstorms, or visual planning sessions.
+description: "Master digital whiteboards: facilitation, templates, visual collaboration, and workshop design. Use when running remote workshops, brainstorms, or visual planning sessions."
 category: productivity
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: forms-pro
-description: Build excellent web forms: UX patterns, validation, accessibility, multi-step flows, and file uploads. Use for any form beyond trivial inputs.
+description: "Build excellent web forms: UX patterns, validation, accessibility, multi-step flows, and file uploads. Use for any form beyond trivial inputs."
 category: web-development
 ---
 

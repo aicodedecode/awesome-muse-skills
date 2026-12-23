@@ -1,6 +1,6 @@
 ---
 name: email-triage
-description: Reach and sustain inbox zero: triage workflows, filters, templates, batching, and unsubscribing systems. Use when email eats your day or your inbox has become an anxiety source.
+description: "Reach and sustain inbox zero: triage workflows, filters, templates, batching, and unsubscribing systems. Use when email eats your day or your inbox has become an anxiety source."
 category: productivity
 ---
 

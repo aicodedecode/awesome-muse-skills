@@ -1,6 +1,6 @@
 ---
 name: code-review-pro
-description: Professional code review craft: review strategy, feedback that lands, reviewer efficiency, and team review culture. Use when reviewing code or improving a team's review process.
+description: "Professional code review craft: review strategy, feedback that lands, reviewer efficiency, and team review culture. Use when reviewing code or improving a team's review process."
 category: development
 ---
 

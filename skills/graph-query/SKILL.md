@@ -1,6 +1,6 @@
 ---
 name: graph-query
-description: Query knowledge graphs for agents: model entities and relations, write traversals, and answer multi-hop questions. Use when answers need connected facts, not just documents.
+description: "Query knowledge graphs for agents: model entities and relations, write traversals, and answer multi-hop questions. Use when answers need connected facts, not just documents."
 category: ai-maestro
 ---
 

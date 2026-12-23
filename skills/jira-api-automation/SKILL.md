@@ -1,6 +1,6 @@
 ---
 name: jira-api-automation
-description: Automate Jira via its native REST API: bulk issue operations, custom reports, and integrations without middleware. Use when Jira's UI and built-in automation can't do what you need.
+description: "Automate Jira via its native REST API: bulk issue operations, custom reports, and integrations without middleware. Use when Jira's UI and built-in automation can't do what you need."
 category: workflow-automation
 ---
 

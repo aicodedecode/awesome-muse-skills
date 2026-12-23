@@ -1,6 +1,6 @@
 ---
 name: senior-qa
-description: QA engineering perspective: risk-based test strategy, exploratory testing, defect advocacy, and quality gates. Use when planning test coverage, improving QA process, or evaluating release readiness.
+description: "QA engineering perspective: risk-based test strategy, exploratory testing, defect advocacy, and quality gates. Use when planning test coverage, improving QA process, or evaluating release readiness."
 category: development
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: pwa-patterns
-description: Build Progressive Web Apps: manifests, service workers, offline strategies, installability, and push. Use for app-like web experiences.
+description: "Build Progressive Web Apps: manifests, service workers, offline strategies, installability, and push. Use for app-like web experiences."
 category: web-development
 ---
 

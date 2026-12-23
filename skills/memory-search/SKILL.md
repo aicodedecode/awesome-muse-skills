@@ -1,6 +1,6 @@
 ---
 name: memory-search
-description: Search agent memory effectively: recall prior decisions, facts, and context across conversations. Use when an agent needs to remember what was learned before.
+description: "Search agent memory effectively: recall prior decisions, facts, and context across conversations. Use when an agent needs to remember what was learned before."
 category: ai-maestro
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: zustand-pro
-description: Manage client state with Zustand: stores, slices, selectors, middleware, and async actions. Use for lightweight React state without boilerplate.
+description: "Manage client state with Zustand: stores, slices, selectors, middleware, and async actions. Use for lightweight React state without boilerplate."
 category: development
 ---
 

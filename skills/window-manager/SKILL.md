@@ -1,6 +1,6 @@
 ---
 name: window-manager
-description: Master window management: tiling, layouts, virtual desktops, and hotkey-driven window control. Use when window juggling eats time or screen space goes to waste.
+description: "Master window management: tiling, layouts, virtual desktops, and hotkey-driven window control. Use when window juggling eats time or screen space goes to waste."
 category: productivity
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: voice-ai-pro
-description: Build voice features: speech-to-text, text-to-speech, streaming transcription, voice agents, and telephony pipelines. Use when adding speech interfaces to apps.
+description: "Build voice features: speech-to-text, text-to-speech, streaming transcription, voice agents, and telephony pipelines. Use when adding speech interfaces to apps."
 category: development
 ---
 

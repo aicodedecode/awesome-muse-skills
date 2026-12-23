@@ -1,6 +1,6 @@
 ---
 name: linear-pro-dev
-description: Run Linear effectively: issue workflow, cycles, triage, integrations, and team habits. Use when configuring Linear or improving team process around it.
+description: "Run Linear effectively: issue workflow, cycles, triage, integrations, and team habits. Use when configuring Linear or improving team process around it."
 category: development
 ---
 

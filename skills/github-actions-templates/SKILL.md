@@ -1,6 +1,6 @@
 ---
 name: github-actions-templates
-description: Use production-ready GitHub Actions templates: CI, releases, deployments, and scheduled jobs. Use when setting up Actions quickly without reinventing pipeline patterns.
+description: "Use production-ready GitHub Actions templates: CI, releases, deployments, and scheduled jobs. Use when setting up Actions quickly without reinventing pipeline patterns."
 category: workflow-automation
 ---
 

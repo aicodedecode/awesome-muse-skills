@@ -1,6 +1,6 @@
 ---
 name: alfred-pro
-description: Master Alfred on macOS: search, workflows, clipboard history, snippets, and the Powerpack. Use when building a keyboard-driven command layer on the Mac with Alfred.
+description: "Master Alfred on macOS: search, workflows, clipboard history, snippets, and the Powerpack. Use when building a keyboard-driven command layer on the Mac with Alfred."
 category: productivity
 ---
 

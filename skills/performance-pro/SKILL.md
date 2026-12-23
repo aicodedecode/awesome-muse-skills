@@ -1,6 +1,6 @@
 ---
 name: performance-pro
-description: Systematic performance engineering: measure, profile, optimize hotspots, and set budgets. Use when diagnosing slowness or making systems faster.
+description: "Systematic performance engineering: measure, profile, optimize hotspots, and set budgets. Use when diagnosing slowness or making systems faster."
 category: development
 ---
 

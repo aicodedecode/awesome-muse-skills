@@ -1,6 +1,6 @@
 ---
 name: 1password-pro
-description: Master 1Password: vaults, Watchtower, passkeys, SSH agent, CLI, and family/team administration. Use when getting full value from 1Password personally or administering it for others.
+description: "Master 1Password: vaults, Watchtower, passkeys, SSH agent, CLI, and family/team administration. Use when getting full value from 1Password personally or administering it for others."
 category: productivity
 ---
 

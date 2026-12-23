@@ -1,6 +1,6 @@
 ---
 name: tauri-pro
-description: Professional Tauri: Rust backend + web frontend architecture, commands, security capabilities, and distribution. Use when writing, reviewing, or structuring Tauri apps.
+description: "Professional Tauri: Rust backend + web frontend architecture, commands, security capabilities, and distribution. Use when writing, reviewing, or structuring Tauri apps."
 category: development
 ---
 

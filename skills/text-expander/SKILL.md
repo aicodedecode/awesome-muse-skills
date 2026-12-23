@@ -1,6 +1,6 @@
 ---
 name: text-expander
-description: Build a text expansion system: snippets for repeated text, fill-ins, date math, and cross-app consistency. Use when you type the same things repeatedly and want them instant and error-free.
+description: "Build a text expansion system: snippets for repeated text, fill-ins, date math, and cross-app consistency. Use when you type the same things repeatedly and want them instant and error-free."
 category: productivity
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: styled-components-pro
-description: Style React with styled-components: theming, transient props, attrs, SSR, and performance patterns. Use when building component-scoped styles with CSS-in-JS.
+description: "Style React with styled-components: theming, transient props, attrs, SSR, and performance patterns. Use when building component-scoped styles with CSS-in-JS."
 category: development
 ---
 

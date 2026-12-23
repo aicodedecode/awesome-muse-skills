@@ -1,6 +1,6 @@
 ---
 name: webgpu-pro
-description: Build WebGPU applications: device setup, pipelines, shaders (WGSL), buffers, compute passes, and fallbacks. Use when targeting next-gen GPU compute/graphics in the browser.
+description: "Build WebGPU applications: device setup, pipelines, shaders (WGSL), buffers, compute passes, and fallbacks. Use when targeting next-gen GPU compute/graphics in the browser."
 category: development
 ---
 

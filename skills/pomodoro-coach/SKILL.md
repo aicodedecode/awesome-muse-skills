@@ -1,6 +1,6 @@
 ---
 name: pomodoro-coach
-description: Coach the Pomodoro Technique properly: interval design, task sizing, interruption handling, and adapting cycles to real work. Use when building focused work habits or fighting distraction and procrastination.
+description: "Coach the Pomodoro Technique properly: interval design, task sizing, interruption handling, and adapting cycles to real work. Use when building focused work habits or fighting distraction and procrastination."
 category: productivity
 ---
 

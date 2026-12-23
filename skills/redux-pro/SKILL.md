@@ -1,6 +1,6 @@
 ---
 name: redux-pro
-description: Manage complex state with Redux Toolkit: slices, thunks, RTK Query, selectors, and DevTools. Use for large apps needing strict state conventions.
+description: "Manage complex state with Redux Toolkit: slices, thunks, RTK Query, selectors, and DevTools. Use for large apps needing strict state conventions."
 category: development
 ---
 

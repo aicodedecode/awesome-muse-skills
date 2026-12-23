@@ -1,6 +1,6 @@
 ---
 name: python-pro
-description: Idiomatic Python: project layout, packaging, type hints, testing, async, and performance. Use when writing, reviewing, or structuring Python projects.
+description: "Idiomatic Python: project layout, packaging, type hints, testing, async, and performance. Use when writing, reviewing, or structuring Python projects."
 category: development
 ---
 

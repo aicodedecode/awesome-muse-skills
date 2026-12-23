@@ -1,6 +1,6 @@
 ---
 name: shadcn-ui
-description: Build with shadcn/ui: component copying, theming, customization, and composition patterns. Use when using shadcn-style accessible components in React.
+description: "Build with shadcn/ui: component copying, theming, customization, and composition patterns. Use when using shadcn-style accessible components in React."
 category: web-development
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: senior-prompt-engineer
-description: Expert prompt design for LLM systems: instruction structure, few-shot examples, output control, and systematic evaluation. Use when building prompts, agents, or LLM features that must behave reliably.
+description: "Expert prompt design for LLM systems: instruction structure, few-shot examples, output control, and systematic evaluation. Use when building prompts, agents, or LLM features that must behave reliably."
 category: development
 ---
 

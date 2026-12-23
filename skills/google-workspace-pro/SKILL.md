@@ -1,6 +1,6 @@
 ---
 name: google-workspace-pro
-description: Master Google Workspace: Gmail, Drive, Docs, Sheets, Calendar, and Meet at power-user level. Use when living in Google's ecosystem and wanting speed, organization, and collaboration mastery.
+description: "Master Google Workspace: Gmail, Drive, Docs, Sheets, Calendar, and Meet at power-user level. Use when living in Google's ecosystem and wanting speed, organization, and collaboration mastery."
 category: productivity
 ---
 

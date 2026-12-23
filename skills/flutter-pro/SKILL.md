@@ -1,6 +1,6 @@
 ---
 name: flutter-pro
-description: Professional Flutter: widget composition, state management, platform channels, and performance. Use when writing, reviewing, or structuring Flutter apps.
+description: "Professional Flutter: widget composition, state management, platform channels, and performance. Use when writing, reviewing, or structuring Flutter apps."
 category: development
 ---
 

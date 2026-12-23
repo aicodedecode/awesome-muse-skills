@@ -1,6 +1,6 @@
 ---
 name: goal-setter
-description: Set goals you'll actually pursue: SMART goals, OKRs, outcome vs. process goals, quarterly planning, and review cadences. Use when defining personal or team goals and building the system to track them.
+description: "Set goals you'll actually pursue: SMART goals, OKRs, outcome vs. process goals, quarterly planning, and review cadences. Use when defining personal or team goals and building the system to track them."
 category: productivity
 ---
 

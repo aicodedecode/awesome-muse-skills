@@ -1,6 +1,6 @@
 ---
 name: mac-storage-cleaner
-description: Reclaim Mac storage systematically: finding space hogs, safe cleanup, and preventing re-clutter. Use when disk space runs low or the Mac feels sluggish from a full drive.
+description: "Reclaim Mac storage systematically: finding space hogs, safe cleanup, and preventing re-clutter. Use when disk space runs low or the Mac feels sluggish from a full drive."
 category: productivity
 ---
 

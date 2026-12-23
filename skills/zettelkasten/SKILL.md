@@ -1,6 +1,6 @@
 ---
 name: zettelkasten
-description: Practice the Zettelkasten method: atomic notes, unique IDs, linking, and building a thinking partner from your notes. Use when doing research, writing, or long-term knowledge work.
+description: "Practice the Zettelkasten method: atomic notes, unique IDs, linking, and building a thinking partner from your notes. Use when doing research, writing, or long-term knowledge work."
 category: productivity
 ---
 

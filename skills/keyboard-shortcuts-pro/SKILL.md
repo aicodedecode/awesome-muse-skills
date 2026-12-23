@@ -1,6 +1,6 @@
 ---
 name: keyboard-shortcuts-pro
-description: Build a keyboard-first workflow: essential shortcuts per app and OS, custom bindings, and a learning system. Use when you want to cut mouse-dependence and speed up daily computer work.
+description: "Build a keyboard-first workflow: essential shortcuts per app and OS, custom bindings, and a learning system. Use when you want to cut mouse-dependence and speed up daily computer work."
 category: productivity
 ---
 

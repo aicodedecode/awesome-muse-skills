@@ -1,6 +1,6 @@
 ---
 name: linear-api-automation
-description: Automate Linear via its native GraphQL API: issues, projects, cycles, and integrations without middleware. Use when scripting Linear workflows or syncing it with other tools.
+description: "Automate Linear via its native GraphQL API: issues, projects, cycles, and integrations without middleware. Use when scripting Linear workflows or syncing it with other tools."
 category: workflow-automation
 ---
 

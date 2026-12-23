@@ -1,6 +1,6 @@
 ---
 name: micro-frontends-pro
-description: Architect micro-frontends: module federation, single-spa, routing, shared dependencies, and team autonomy patterns. Use for large apps split across teams.
+description: "Architect micro-frontends: module federation, single-spa, routing, shared dependencies, and team autonomy patterns. Use for large apps split across teams."
 category: web-development
 ---
 

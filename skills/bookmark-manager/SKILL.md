@@ -1,6 +1,6 @@
 ---
 name: bookmark-manager
-description: Build a bookmark system you'll actually use: capture, tagging, retrieval, and regular pruning. Use when bookmarks pile up unfindable or you keep losing useful links.
+description: "Build a bookmark system you'll actually use: capture, tagging, retrieval, and regular pruning. Use when bookmarks pile up unfindable or you keep losing useful links."
 category: productivity
 ---
 

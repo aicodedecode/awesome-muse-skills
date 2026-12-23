@@ -1,6 +1,6 @@
 ---
 name: d3-pro
-description: Build custom data visualizations with D3: selections, scales, axes, transitions, and reusable chart patterns. Use when off-the-shelf charts aren't enough.
+description: "Build custom data visualizations with D3: selections, scales, axes, transitions, and reusable chart patterns. Use when off-the-shelf charts aren't enough."
 category: development
 ---
 

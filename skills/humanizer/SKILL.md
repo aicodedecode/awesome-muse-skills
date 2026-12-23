@@ -1,6 +1,6 @@
 ---
 name: humanizer
-description: Make AI-generated text sound human: de-genericizing drafts, restoring voice, and editing for natural flow. Use when AI-assisted writing sounds robotic, verbose, or obviously generated.
+description: "Make AI-generated text sound human: de-genericizing drafts, restoring voice, and editing for natural flow. Use when AI-assisted writing sounds robotic, verbose, or obviously generated."
 category: productivity
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: mind-mapper
-description: Use mind mapping effectively: brainstorming, planning, studying, and visual thinking. Use when ideas need spatial organization or linear notes aren't capturing connections.
+description: "Use mind mapping effectively: brainstorming, planning, studying, and visual thinking. Use when ideas need spatial organization or linear notes aren't capturing connections."
 category: productivity
 ---
 

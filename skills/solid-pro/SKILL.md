@@ -1,6 +1,6 @@
 ---
 name: solid-pro
-description: Idiomatic SolidJS: fine-grained reactivity, signals/memos/effects, component design, and SolidStart patterns. Use when writing, reviewing, or structuring Solid apps.
+description: "Idiomatic SolidJS: fine-grained reactivity, signals/memos/effects, component design, and SolidStart patterns. Use when writing, reviewing, or structuring Solid apps."
 category: development
 ---
 

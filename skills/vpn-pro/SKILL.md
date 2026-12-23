@@ -1,6 +1,6 @@
 ---
 name: vpn-pro
-description: Use VPNs correctly: when they help, when they don't, protocol and provider choice, and safe configuration. Use when setting up a VPN or deciding whether you need one.
+description: "Use VPNs correctly: when they help, when they don't, protocol and provider choice, and safe configuration. Use when setting up a VPN or deciding whether you need one."
 category: productivity
 ---
 

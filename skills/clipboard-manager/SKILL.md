@@ -1,6 +1,6 @@
 ---
 name: clipboard-manager
-description: Master clipboard history management: multi-item history, pinning, transformations, and search. Use when you copy-paste constantly and the single-slot clipboard keeps losing things.
+description: "Master clipboard history management: multi-item history, pinning, transformations, and search. Use when you copy-paste constantly and the single-slot clipboard keeps losing things."
 category: productivity
 ---
 

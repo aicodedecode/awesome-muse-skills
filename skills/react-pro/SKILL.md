@@ -1,6 +1,6 @@
 ---
 name: react-pro
-description: Write professional React: hooks discipline, composition, performance, error boundaries, and modern patterns. Use for any React development beyond basics.
+description: "Write professional React: hooks discipline, composition, performance, error boundaries, and modern patterns. Use for any React development beyond basics."
 category: web-development
 ---
 

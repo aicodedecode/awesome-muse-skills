@@ -1,6 +1,6 @@
 ---
 name: security-pro-dev
-description: Secure development lifecycle: threat modeling, secure coding, dependency management, and security testing for builders. Use when designing, coding, or shipping software securely.
+description: "Secure development lifecycle: threat modeling, secure coding, dependency management, and security testing for builders. Use when designing, coding, or shipping software securely."
 category: development
 ---
 

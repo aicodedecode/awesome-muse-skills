@@ -1,6 +1,6 @@
 ---
 name: websocket-patterns
-description: WebSocket patterns for web apps: robust clients, reconnection, resync, multiplexing, and scaling realtime features. Use when adding live features to web frontends.
+description: "WebSocket patterns for web apps: robust clients, reconnection, resync, multiplexing, and scaling realtime features. Use when adding live features to web frontends."
 category: web-development
 ---
 

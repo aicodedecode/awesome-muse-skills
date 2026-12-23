@@ -1,6 +1,6 @@
 ---
 name: rss-reader-pro
-description: Master RSS readers: feed curation, triage workflows, filtering, and turning feeds into signal. Use when you want news and blogs on your terms instead of algorithmic timelines.
+description: "Master RSS readers: feed curation, triage workflows, filtering, and turning feeds into signal. Use when you want news and blogs on your terms instead of algorithmic timelines."
 category: productivity
 ---
 

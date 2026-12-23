@@ -1,6 +1,6 @@
 ---
 name: chartjs-pro
-description: Build charts with Chart.js: configuration, plugins, custom tooltips, real-time updates, and dashboard patterns. Use for standard charts in web apps.
+description: "Build charts with Chart.js: configuration, plugins, custom tooltips, real-time updates, and dashboard patterns. Use for standard charts in web apps."
 category: development
 ---
 

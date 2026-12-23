@@ -1,6 +1,6 @@
 ---
 name: css-pro
-description: Professional CSS: cascade mastery, modern layout, custom properties, and maintainable architecture. Use when writing, reviewing, or debugging CSS.
+description: "Professional CSS: cascade mastery, modern layout, custom properties, and maintainable architecture. Use when writing, reviewing, or debugging CSS."
 category: development
 ---
 

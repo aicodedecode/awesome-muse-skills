@@ -1,6 +1,6 @@
 ---
 name: nextjs-patterns
-description: Build with Next.js App Router: routing, server/client components, data fetching, caching, metadata, and deployment. Use when developing Next.js applications.
+description: "Build with Next.js App Router: routing, server/client components, data fetching, caching, metadata, and deployment. Use when developing Next.js applications."
 category: web-development
 ---
 

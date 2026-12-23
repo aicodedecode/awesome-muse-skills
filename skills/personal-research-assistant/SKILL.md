@@ -1,6 +1,6 @@
 ---
 name: personal-research-assistant
-description: Research anything well with an AI assistant: frame balanced questions, compare options in tables, demand sources with dates, and spot weak claims. Use when comparing products, checking news, or deciding on health, travel, or tech topics.
+description: "Research anything well with an AI assistant: frame balanced questions, compare options in tables, demand sources with dates, and spot weak claims. Use when comparing products, checking news, or deciding on health, travel, or tech topics."
 category: everyday-assistant
 ---
 

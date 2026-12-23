@@ -1,6 +1,6 @@
 ---
 name: github-api-automation
-description: Automate GitHub via its native REST API and Actions: scripts, bulk operations, and integrations without middleware. Use when you need programmatic control over repositories, issues, and PRs.
+description: "Automate GitHub via its native REST API and Actions: scripts, bulk operations, and integrations without middleware. Use when you need programmatic control over repositories, issues, and PRs."
 category: workflow-automation
 ---
 

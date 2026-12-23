@@ -1,6 +1,6 @@
 ---
 name: d3-visualizations
-description: Design data visualizations with D3 for the web: dashboards, interactive explorers, maps, and storytelling pieces. Use for data-viz products and features.
+description: "Design data visualizations with D3 for the web: dashboards, interactive explorers, maps, and storytelling pieces. Use for data-viz products and features."
 category: web-development
 ---
 

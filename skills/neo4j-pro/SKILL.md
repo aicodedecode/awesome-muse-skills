@@ -1,6 +1,6 @@
 ---
 name: neo4j-pro
-description: Neo4j graph modeling and Cypher — use when relationships are the data: fraud, recommendations, knowledge graphs.
+description: "Neo4j graph modeling and Cypher — use when relationships are the data: fraud, recommendations, knowledge graphs."
 category: database
 ---
 

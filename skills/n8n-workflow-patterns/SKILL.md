@@ -1,6 +1,6 @@
 ---
 name: n8n-workflow-patterns
-description: Build robust n8n workflows: trigger patterns, error handling, sub-workflows, credentials, and self-hosting. Use when automating with n8n or designing maintainable no-code/low-code pipelines.
+description: "Build robust n8n workflows: trigger patterns, error handling, sub-workflows, credentials, and self-hosting. Use when automating with n8n or designing maintainable no-code/low-code pipelines."
 category: workflow-automation
 ---
 

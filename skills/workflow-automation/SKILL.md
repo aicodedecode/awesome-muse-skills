@@ -1,6 +1,6 @@
 ---
 name: workflow-automation
-description: Design reliable workflow automations: triggers, idempotency, error handling, observability, and choosing the right tool. Use when automating repetitive processes or evaluating automation platforms.
+description: "Design reliable workflow automations: triggers, idempotency, error handling, observability, and choosing the right tool. Use when automating repetitive processes or evaluating automation platforms."
 category: workflow-automation
 ---
 

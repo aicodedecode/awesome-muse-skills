@@ -1,6 +1,6 @@
 ---
 name: meal-plan-generator
-description: Build a flexible weekly meal plan with an AI assistant: start from your preferences and constraints, get a 7-day plan with a grocery list, batch-cook smartly, and use up leftovers. Use for weekly cooking, saving money on food, or eating better without rigidity.
+description: "Build a flexible weekly meal plan with an AI assistant: start from your preferences and constraints, get a 7-day plan with a grocery list, batch-cook smartly, and use up leftovers. Use for weekly cooking, saving money on food, or eating better without rigidity."
 category: everyday-assistant
 ---
 

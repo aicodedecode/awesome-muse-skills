@@ -1,6 +1,6 @@
 ---
 name: loom-pro
-description: Master Loom for async video: recording, editing, organizing, and replacing meetings with video messages. Use when adopting async communication or making video updates that people actually watch.
+description: "Master Loom for async video: recording, editing, organizing, and replacing meetings with video messages. Use when adopting async communication or making video updates that people actually watch."
 category: productivity
 ---
 

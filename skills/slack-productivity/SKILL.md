@@ -1,6 +1,6 @@
 ---
 name: slack-productivity
-description: Use Slack productively: channel design, notification control, threads, workflows, and search. Use when Slack is noisy, channels are chaotic, or you want team messaging norms that work.
+description: "Use Slack productively: channel design, notification control, threads, workflows, and search. Use when Slack is noisy, channels are chaotic, or you want team messaging norms that work."
 category: productivity
 ---
 

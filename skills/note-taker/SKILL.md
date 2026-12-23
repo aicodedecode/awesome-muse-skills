@@ -1,6 +1,6 @@
 ---
 name: note-taker
-description: Take notes that you'll actually use: methods for meetings, lectures, reading, and research, plus processing workflows. Use when improving how you capture and retain information from any source.
+description: "Take notes that you'll actually use: methods for meetings, lectures, reading, and research, plus processing workflows. Use when improving how you capture and retain information from any source."
 category: productivity
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: raycast-pro
-description: Master Raycast on macOS: commands, extensions, AI, clipboard history, window management, and custom scripts. Use when turning Raycast into the central command layer of a Mac workflow.
+description: "Master Raycast on macOS: commands, extensions, AI, clipboard history, window management, and custom scripts. Use when turning Raycast into the central command layer of a Mac workflow."
 category: productivity
 ---
 

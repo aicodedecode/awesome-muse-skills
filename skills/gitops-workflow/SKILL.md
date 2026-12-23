@@ -1,6 +1,6 @@
 ---
 name: gitops-workflow
-description: Run GitOps: declarative infrastructure and deployments driven by Git as the source of truth. Use when managing Kubernetes or infrastructure with auditable, reproducible deployments.
+description: "Run GitOps: declarative infrastructure and deployments driven by Git as the source of truth. Use when managing Kubernetes or infrastructure with auditable, reproducible deployments."
 category: workflow-automation
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: threejs-pro
-description: Build 3D with Three.js: scenes, cameras, lighting, materials, animation loop, loaders, and performance. Use for programmatic 3D graphics in the browser.
+description: "Build 3D with Three.js: scenes, cameras, lighting, materials, animation loop, loaders, and performance. Use for programmatic 3D graphics in the browser."
 category: development
 ---
 

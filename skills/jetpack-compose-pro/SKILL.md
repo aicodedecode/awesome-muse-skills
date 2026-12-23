@@ -1,6 +1,6 @@
 ---
 name: jetpack-compose-pro
-description: Professional Jetpack Compose: declarative UI, state hoisting, side effects, navigation, and performance. Use when writing, reviewing, or structuring Compose apps.
+description: "Professional Jetpack Compose: declarative UI, state hoisting, side effects, navigation, and performance. Use when writing, reviewing, or structuring Compose apps."
 category: development
 ---
 

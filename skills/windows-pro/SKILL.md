@@ -1,6 +1,6 @@
 ---
 name: windows-pro
-description: Master Windows as a power user: Start/search, File Explorer, PowerToys, virtual desktops, automation, and maintenance. Use when setting up Windows for serious work or speeding up daily workflows.
+description: "Master Windows as a power user: Start/search, File Explorer, PowerToys, virtual desktops, automation, and maintenance. Use when setting up Windows for serious work or speeding up daily workflows."
 category: productivity
 ---
 

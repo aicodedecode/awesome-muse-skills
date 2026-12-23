@@ -1,6 +1,6 @@
 ---
 name: vue-pro
-description: Idiomatic Vue 3: Composition API, reactivity, component design, Pinia state, and performance. Use when writing, reviewing, or structuring Vue applications.
+description: "Idiomatic Vue 3: Composition API, reactivity, component design, Pinia state, and performance. Use when writing, reviewing, or structuring Vue applications."
 category: development
 ---
 

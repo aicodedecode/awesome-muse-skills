@@ -1,6 +1,6 @@
 ---
 name: slack-api-automation
-description: Automate Slack via its native Web API: bots, messages, workflows, and integrations without middleware. Use when building Slack-native automations with code you control.
+description: "Automate Slack via its native Web API: bots, messages, workflows, and integrations without middleware. Use when building Slack-native automations with code you control."
 category: workflow-automation
 ---
 

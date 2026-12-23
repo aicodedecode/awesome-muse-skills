@@ -1,6 +1,6 @@
 ---
 name: monorepo-pro
-description: Run effective monorepos: workspace layout, task orchestration, versioning, CI scaling, and code sharing. Use when setting up or managing monorepos.
+description: "Run effective monorepos: workspace layout, task orchestration, versioning, CI scaling, and code sharing. Use when setting up or managing monorepos."
 category: development
 ---
 

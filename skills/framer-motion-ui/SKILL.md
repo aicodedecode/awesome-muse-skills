@@ -1,6 +1,6 @@
 ---
 name: framer-motion-ui
-description: Craft UI animations with Framer Motion: page transitions, micro-interactions, scroll reveals, and shared layouts for polished interfaces. Use for interface animation beyond basics.
+description: "Craft UI animations with Framer Motion: page transitions, micro-interactions, scroll reveals, and shared layouts for polished interfaces. Use for interface animation beyond basics."
 category: web-development
 ---
 

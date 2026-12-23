@@ -1,6 +1,6 @@
 ---
 name: tailwind-patterns
-description: Build UIs with Tailwind CSS: utility composition, component extraction, theming, dark mode, and responsive design. Use for utility-first styling in any framework.
+description: "Build UIs with Tailwind CSS: utility composition, component extraction, theming, dark mode, and responsive design. Use for utility-first styling in any framework."
 category: web-development
 ---
 

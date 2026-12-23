@@ -1,6 +1,6 @@
 ---
 name: git-pro-dev
-description: Master Git: branching strategies, rebasing, history surgery, bisecting, and recovering from disasters. Use when working with Git beyond basic commit/push.
+description: "Master Git: branching strategies, rebasing, history surgery, bisecting, and recovering from disasters. Use when working with Git beyond basic commit/push."
 category: development
 ---
 

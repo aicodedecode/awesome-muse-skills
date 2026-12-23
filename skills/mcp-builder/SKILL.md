@@ -1,6 +1,6 @@
 ---
 name: mcp-builder
-description: Design and build Model Context Protocol servers: tools, resources, prompts, transports, and security. Use when exposing APIs, data, or capabilities to AI assistants via MCP.
+description: "Design and build Model Context Protocol servers: tools, resources, prompts, transports, and security. Use when exposing APIs, data, or capabilities to AI assistants via MCP."
 category: development
 ---
 

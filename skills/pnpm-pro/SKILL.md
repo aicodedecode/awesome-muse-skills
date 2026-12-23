@@ -1,6 +1,6 @@
 ---
 name: pnpm-pro
-description: Master pnpm: workspaces, content-addressable store, strict node_modules, catalogs, and monorepo workflows. Use when managing JS dependencies with pnpm.
+description: "Master pnpm: workspaces, content-addressable store, strict node_modules, catalogs, and monorepo workflows. Use when managing JS dependencies with pnpm."
 category: development
 ---
 

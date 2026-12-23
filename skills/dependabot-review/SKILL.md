@@ -1,6 +1,6 @@
 ---
 name: dependabot-review
-description: Review Dependabot PRs efficiently: triage, risk assessment, batching, and auto-merge policies. Use when dependency update PRs pile up or you want a sane update workflow.
+description: "Review Dependabot PRs efficiently: triage, risk assessment, batching, and auto-merge policies. Use when dependency update PRs pile up or you want a sane update workflow."
 category: workflow-automation
 ---
 

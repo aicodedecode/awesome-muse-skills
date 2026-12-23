@@ -1,6 +1,6 @@
 ---
 name: cloud-storage-pro
-description: Master cloud storage: provider choice, sync vs. backup, sharing, storage tiers, and cost control. Use when organizing cloud files, cutting storage costs, or designing team storage.
+description: "Master cloud storage: provider choice, sync vs. backup, sharing, storage tiers, and cost control. Use when organizing cloud files, cutting storage costs, or designing team storage."
 category: productivity
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: todoist-pro
-description: Advanced Todoist: projects, labels, filters, priorities, Karma, templates, and integrations. Use when turning Todoist into a complete task system rather than a simple list.
+description: "Advanced Todoist: projects, labels, filters, priorities, Karma, templates, and integrations. Use when turning Todoist into a complete task system rather than a simple list."
 category: productivity
 ---
 

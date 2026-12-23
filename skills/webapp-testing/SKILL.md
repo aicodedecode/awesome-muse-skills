@@ -1,6 +1,6 @@
 ---
 name: webapp-testing
-description: Strategy and practice for testing web applications: test pyramid, critical user journeys, flaky-test control, and CI integration. Use when setting up or improving a web app's test suite.
+description: "Strategy and practice for testing web applications: test pyramid, critical user journeys, flaky-test control, and CI integration. Use when setting up or improving a web app's test suite."
 category: development
 ---
 

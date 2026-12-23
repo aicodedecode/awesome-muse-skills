@@ -1,6 +1,6 @@
 ---
 name: yeet
-description: Ship fast with throwaway automation: quick scripts and one-off automations built in minutes, used, then discarded. Use when a small annoying task needs doing now, not a system designed.
+description: "Ship fast with throwaway automation: quick scripts and one-off automations built in minutes, used, then discarded. Use when a small annoying task needs doing now, not a system designed."
 category: workflow-automation
 ---
 

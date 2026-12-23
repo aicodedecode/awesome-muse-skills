@@ -1,6 +1,6 @@
 ---
 name: turborepo-pro
-description: Manage JS monorepos with Turborepo: task pipelines, caching, affected builds, and workspace conventions. Use when orchestrating builds/tests across multiple packages.
+description: "Manage JS monorepos with Turborepo: task pipelines, caching, affected builds, and workspace conventions. Use when orchestrating builds/tests across multiple packages."
 category: development
 ---
 

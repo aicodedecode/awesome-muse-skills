@@ -1,6 +1,6 @@
 ---
 name: refactoring-pro
-description: Systematic refactoring: safe transformations, strangler patterns, characterization tests, and large-scale change management. Use when improving code structure without changing behavior.
+description: "Systematic refactoring: safe transformations, strangler patterns, characterization tests, and large-scale change management. Use when improving code structure without changing behavior."
 category: development
 ---
 

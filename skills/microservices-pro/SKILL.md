@@ -1,6 +1,6 @@
 ---
 name: microservices-pro
-description: Design and operate microservices: decomposition, inter-service communication, data ownership, and operational maturity. Use when decomposing systems or reviewing service architectures.
+description: "Design and operate microservices: decomposition, inter-service communication, data ownership, and operational maturity. Use when decomposing systems or reviewing service architectures."
 category: development
 ---
 

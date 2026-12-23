@@ -1,6 +1,6 @@
 ---
 name: web-components-pro
-description: Build framework-agnostic Web Components: custom elements, shadow DOM, templates, and design-system distribution. Use for shareable components across frameworks.
+description: "Build framework-agnostic Web Components: custom elements, shadow DOM, templates, and design-system distribution. Use for shareable components across frameworks."
 category: web-development
 ---
 

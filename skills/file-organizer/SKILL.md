@@ -1,6 +1,6 @@
 ---
 name: file-organizer
-description: Organize files so you can find anything: naming conventions, folder structures, archiving, and deduplication. Use when digital clutter slows you down or you're setting up a new system.
+description: "Organize files so you can find anything: naming conventions, folder structures, archiving, and deduplication. Use when digital clutter slows you down or you're setting up a new system."
 category: productivity
 ---
 

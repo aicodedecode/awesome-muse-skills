@@ -1,6 +1,6 @@
 ---
 name: macos-pro
-description: Master macOS as a power user: Spotlight, Finder, Shortcuts, automation, system settings, and maintenance. Use when setting up a Mac for serious work or speeding up daily macOS workflows.
+description: "Master macOS as a power user: Spotlight, Finder, Shortcuts, automation, system settings, and maintenance. Use when setting up a Mac for serious work or speeding up daily macOS workflows."
 category: productivity
 ---
 

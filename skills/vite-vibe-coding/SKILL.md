@@ -1,6 +1,6 @@
 ---
 name: vite-vibe-coding
-description: Prototype at speed with Vite + AI coding assistants: scaffolding, rapid iteration loops, and knowing when to slow down for production. Use for fast AI-assisted prototyping.
+description: "Prototype at speed with Vite + AI coding assistants: scaffolding, rapid iteration loops, and knowing when to slow down for production. Use for fast AI-assisted prototyping."
 category: web-development
 ---
 

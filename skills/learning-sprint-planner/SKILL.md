@@ -1,6 +1,6 @@
 ---
 name: learning-sprint-planner
-description: Learn any topic in a focused 2–4 week sprint: define a concrete outcome, break it into daily 25-minute sessions mixing input, practice, and recall, with the assistant quizzing you at checkpoints and running a final self-test. Use when someone wants to learn something new fast — a language, a skill, an exam topic.
+description: "Learn any topic in a focused 2–4 week sprint: define a concrete outcome, break it into daily 25-minute sessions mixing input, practice, and recall, with the assistant quizzing you at checkpoints and running a final self-test. Use when someone wants to learn something new fast — a language, a skill, an exam topic."
 category: everyday-assistant
 ---
 

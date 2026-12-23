@@ -1,6 +1,6 @@
 ---
 name: github-workflow-automation
-description: Automate GitHub with Actions and the native API: CI/CD, issue/PR automation, and repository management. Use when streamlining GitHub-centered development workflows.
+description: "Automate GitHub with Actions and the native API: CI/CD, issue/PR automation, and repository management. Use when streamlining GitHub-centered development workflows."
 category: workflow-automation
 ---
 

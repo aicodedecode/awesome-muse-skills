@@ -1,6 +1,6 @@
 ---
 name: readwise-pro
-description: Master Readwise: highlight capture, spaced-repetition review, and exporting knowledge into your notes. Use when you read a lot digitally and want highlights to become lasting knowledge.
+description: "Master Readwise: highlight capture, spaced-repetition review, and exporting knowledge into your notes. Use when you read a lot digitally and want highlights to become lasting knowledge."
 category: productivity
 ---
 

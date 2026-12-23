@@ -1,6 +1,6 @@
 ---
 name: ai-ui-generation
-description: Generate UI with AI tools effectively: prompt structure, design-system grounding, iteration technique, and evaluating output quality. Use when using AI to create interfaces.
+description: "Generate UI with AI tools effectively: prompt structure, design-system grounding, iteration technique, and evaluating output quality. Use when using AI to create interfaces."
 category: web-development
 ---
 

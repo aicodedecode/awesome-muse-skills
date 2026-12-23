@@ -1,6 +1,6 @@
 ---
 name: web-performance
-description: Make websites fast: Core Web Vitals, loading optimization, rendering performance, and measurement workflows. Use when pages are slow or targets must be met.
+description: "Make websites fast: Core Web Vitals, loading optimization, rendering performance, and measurement workflows. Use when pages are slow or targets must be met."
 category: web-development
 ---
 

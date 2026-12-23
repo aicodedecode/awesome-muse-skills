@@ -1,6 +1,6 @@
 ---
 name: notion-pro-dev
-description: Use Notion as a developer knowledge system: docs, runbooks, specs, wikis, and API-driven automation. Use when organizing engineering knowledge in Notion.
+description: "Use Notion as a developer knowledge system: docs, runbooks, specs, wikis, and API-driven automation. Use when organizing engineering knowledge in Notion."
 category: development
 ---
 

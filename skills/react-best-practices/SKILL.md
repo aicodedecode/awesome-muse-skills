@@ -1,6 +1,6 @@
 ---
 name: react-best-practices
-description: Idiomatic React: component design, hooks discipline, state placement, rendering performance, and modern patterns. Use when writing or reviewing React code, or choosing React architecture.
+description: "Idiomatic React: component design, hooks discipline, state placement, rendering performance, and modern patterns. Use when writing or reviewing React code, or choosing React architecture."
 category: development
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: ecommerce-pro
-description: Build e-commerce storefronts: product catalog, cart, checkout, payments, and post-purchase flows. Use for online stores and marketplaces.
+description: "Build e-commerce storefronts: product catalog, cart, checkout, payments, and post-purchase flows. Use for online stores and marketplaces."
 category: web-development
 ---
 

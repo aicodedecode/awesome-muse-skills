@@ -1,6 +1,6 @@
 ---
 name: emotion-pro
-description: Style React with Emotion: css prop, styled API, theming, SSR, and zero-config patterns. Use when choosing or using Emotion for CSS-in-JS.
+description: "Style React with Emotion: css prop, styled API, theming, SSR, and zero-config patterns. Use when choosing or using Emotion for CSS-in-JS."
 category: development
 ---
 

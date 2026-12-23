@@ -1,6 +1,6 @@
 ---
 name: react-query-pro
-description: Manage server state with TanStack Query: queries, mutations, caching, invalidation, optimistic updates, and pagination. Use when fetching/mutating remote data in React.
+description: "Manage server state with TanStack Query: queries, mutations, caching, invalidation, optimistic updates, and pagination. Use when fetching/mutating remote data in React."
 category: development
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: para-method
-description: Organize everything with PARA: Projects, Areas, Resources, Archives across any tool. Use when information is scattered and you need one simple universal organizing system.
+description: "Organize everything with PARA: Projects, Areas, Resources, Archives across any tool. Use when information is scattered and you need one simple universal organizing system."
 category: productivity
 ---
 

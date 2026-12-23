@@ -1,6 +1,6 @@
 ---
 name: shell-pro
-description: Professional shell scripting: safe Bash patterns, quoting, error handling, and maintainable CLI tools. Use when writing or reviewing shell scripts.
+description: "Professional shell scripting: safe Bash patterns, quoting, error handling, and maintainable CLI tools. Use when writing or reviewing shell scripts."
 category: development
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: inbox-zero-coach
-description: Tame email overload with Muse as your coach: the 4D triage method (delete/delegate/respond/defer/file), batching, reply templates, unsubscribing, and a daily 15-minute routine.
+description: "Tame email overload with Muse as your coach: the 4D triage method (delete/delegate/respond/defer/file), batching, reply templates, unsubscribing, and a daily 15-minute routine."
 category: everyday-assistant
 ---
 

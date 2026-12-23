@@ -1,6 +1,6 @@
 ---
 name: tauri-mobile-pro
-description: Build mobile apps with Tauri: Rust backend, web frontend, mobile plugins, permissions, and store deployment. Use when shipping iOS/Android apps from a web codebase via Tauri.
+description: "Build mobile apps with Tauri: Rust backend, web frontend, mobile plugins, permissions, and store deployment. Use when shipping iOS/Android apps from a web codebase via Tauri."
 category: development
 ---
 

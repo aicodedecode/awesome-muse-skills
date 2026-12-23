@@ -1,6 +1,6 @@
 ---
 name: rote
-description: Eliminate rote work: identify repetitive tasks, measure their cost, and automate or remove them systematically. Use when drowning in repetitive busywork or building a culture of leverage.
+description: "Eliminate rote work: identify repetitive tasks, measure their cost, and automate or remove them systematically. Use when drowning in repetitive busywork or building a culture of leverage."
 category: workflow-automation
 ---
 

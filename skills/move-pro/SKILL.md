@@ -1,6 +1,6 @@
 ---
 name: move-pro
-description: Write Move modules for Aptos and Sui: resources, abilities, object model, entry functions, unit testing, and package publishing. Use when building on Move-based chains.
+description: "Write Move modules for Aptos and Sui: resources, abilities, object model, entry functions, unit testing, and package publishing. Use when building on Move-based chains."
 category: development
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: babel-pro
-description: Configure Babel: presets, plugins, env-specific builds, polyfills, and performance. Use when maintaining Babel-based toolchains or writing custom transforms.
+description: "Configure Babel: presets, plugins, env-specific builds, polyfills, and performance. Use when maintaining Babel-based toolchains or writing custom transforms."
 category: development
 ---
 

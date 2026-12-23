@@ -1,6 +1,6 @@
 ---
 name: jotai-pro
-description: Manage atomic React state with Jotai: atoms, derived atoms, async atoms, and scoped providers. Use for granular, bottom-up state in React.
+description: "Manage atomic React state with Jotai: atoms, derived atoms, async atoms, and scoped providers. Use for granular, bottom-up state in React."
 category: development
 ---
 

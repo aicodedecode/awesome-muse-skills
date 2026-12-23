@@ -1,6 +1,6 @@
 ---
 name: c-pro
-description: Professional C: memory ownership, defensive programming, build hygiene, and systems-level correctness. Use when writing, reviewing, or maintaining C code.
+description: "Professional C: memory ownership, defensive programming, build hygiene, and systems-level correctness. Use when writing, reviewing, or maintaining C code."
 category: development
 ---
 

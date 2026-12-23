@@ -1,6 +1,6 @@
 ---
 name: design-patterns-pro
-description: Apply classic design patterns judiciously: when each pattern fits, modern alternatives, and anti-patterns. Use when designing object interactions or reviewing pattern usage.
+description: "Apply classic design patterns judiciously: when each pattern fits, modern alternatives, and anti-patterns. Use when designing object interactions or reviewing pattern usage."
 category: development
 ---
 

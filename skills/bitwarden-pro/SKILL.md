@@ -1,6 +1,6 @@
 ---
 name: bitwarden-pro
-description: Master Bitwarden: vaults, collections, self-hosting options, CLI, and organization administration. Use when using Bitwarden personally or running it for a team, including self-hosted setups.
+description: "Master Bitwarden: vaults, collections, self-hosting options, CLI, and organization administration. Use when using Bitwarden personally or running it for a team, including self-hosted setups."
 category: productivity
 ---
 

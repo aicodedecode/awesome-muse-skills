@@ -1,6 +1,6 @@
 ---
 name: nx-pro
-description: Run JS monorepos with Nx: task graph, computation caching, affected commands, generators, and module boundaries. Use when managing large monorepos with enforced architecture.
+description: "Run JS monorepos with Nx: task graph, computation caching, affected commands, generators, and module boundaries. Use when managing large monorepos with enforced architecture."
 category: development
 ---
 

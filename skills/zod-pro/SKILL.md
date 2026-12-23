@@ -1,6 +1,6 @@
 ---
 name: zod-pro
-description: Validate with Zod: schemas, coercion, transforms, discriminated unions, and shared client/server contracts. Use when runtime validation and type inference matter.
+description: "Validate with Zod: schemas, coercion, transforms, discriminated unions, and shared client/server contracts. Use when runtime validation and type inference matter."
 category: development
 ---
 

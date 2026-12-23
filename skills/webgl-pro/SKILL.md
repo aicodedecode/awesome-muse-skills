@@ -1,6 +1,6 @@
 ---
 name: webgl-pro
-description: Work directly with WebGL: contexts, shaders (GLSL), buffers, textures, and debugging. Use when you need GPU control below library level.
+description: "Work directly with WebGL: contexts, shaders (GLSL), buffers, textures, and debugging. Use when you need GPU control below library level."
 category: web-development
 ---
 

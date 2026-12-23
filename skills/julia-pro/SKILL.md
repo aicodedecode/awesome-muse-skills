@@ -1,6 +1,6 @@
 ---
 name: julia-pro
-description: Idiomatic Julia: multiple dispatch, type stability, performance patterns, and scientific computing workflows. Use when writing, reviewing, or structuring Julia code.
+description: "Idiomatic Julia: multiple dispatch, type stability, performance patterns, and scientific computing workflows. Use when writing, reviewing, or structuring Julia code."
 category: development
 ---
 

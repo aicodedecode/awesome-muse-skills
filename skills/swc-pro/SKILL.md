@@ -1,6 +1,6 @@
 ---
 name: swc-pro
-description: Use SWC for fast transpilation: config, plugins, integration with Next.js/Vite/Rollup, and migration from Babel. Use when replacing Babel or speeding up transforms.
+description: "Use SWC for fast transpilation: config, plugins, integration with Next.js/Vite/Rollup, and migration from Babel. Use when replacing Babel or speeding up transforms."
 category: development
 ---
 

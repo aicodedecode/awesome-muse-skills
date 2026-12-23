@@ -1,6 +1,6 @@
 ---
 name: web-workers-pro
-description: Offload work with Web Workers: dedicated/shared workers, messaging, transferables, and worker-based architectures. Use to keep the main thread responsive.
+description: "Offload work with Web Workers: dedicated/shared workers, messaging, transferables, and worker-based architectures. Use to keep the main thread responsive."
 category: web-development
 ---
 

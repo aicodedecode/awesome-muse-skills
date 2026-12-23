@@ -1,6 +1,6 @@
 ---
 name: echarts-pro
-description: Build rich visualizations with Apache ECharts: option config, dataset transforms, large-data performance, and custom rendering. Use for complex dashboards and big datasets.
+description: "Build rich visualizations with Apache ECharts: option config, dataset transforms, large-data performance, and custom rendering. Use for complex dashboards and big datasets."
 category: development
 ---
 

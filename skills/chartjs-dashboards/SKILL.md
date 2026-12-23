@@ -1,6 +1,6 @@
 ---
 name: chartjs-dashboards
-description: Build dashboards with Chart.js: layout, KPI cards, cross-chart filtering, theming, and real-time panels. Use for operational and analytics dashboards.
+description: "Build dashboards with Chart.js: layout, KPI cards, cross-chart filtering, theming, and real-time panels. Use for operational and analytics dashboards."
 category: web-development
 ---
 

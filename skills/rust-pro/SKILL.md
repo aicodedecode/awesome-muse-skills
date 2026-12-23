@@ -1,6 +1,6 @@
 ---
 name: rust-pro
-description: Idiomatic Rust: ownership, lifetimes, error handling, async, project structure, and safe unsafe. Use when writing, reviewing, or structuring Rust programs.
+description: "Idiomatic Rust: ownership, lifetimes, error handling, async, project structure, and safe unsafe. Use when writing, reviewing, or structuring Rust programs."
 category: development
 ---
 

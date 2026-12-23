@@ -1,6 +1,6 @@
 ---
 name: swiftui-pro
-description: Professional SwiftUI: declarative UI, state management, data flow, navigation, and performance. Use when writing, reviewing, or structuring SwiftUI apps.
+description: "Professional SwiftUI: declarative UI, state management, data flow, navigation, and performance. Use when writing, reviewing, or structuring SwiftUI apps."
 category: development
 ---
 

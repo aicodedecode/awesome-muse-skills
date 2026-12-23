@@ -1,6 +1,6 @@
 ---
 name: weekly-review-ritual
-description: Run a GTD-style weekly review with the assistant: clear your inboxes, review last week and next week's calendar, check goals and project status, choose next week's priorities, and celebrate wins. Use when someone wants a weekly planning session, feels scattered, or says "help me review my week."
+description: "Run a GTD-style weekly review with the assistant: clear your inboxes, review last week and next week's calendar, check goals and project status, choose next week's priorities, and celebrate wins. Use when someone wants a weekly planning session, feels scattered, or says \"help me review my week.\""
 category: everyday-assistant
 ---
 

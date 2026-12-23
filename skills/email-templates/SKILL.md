@@ -1,6 +1,6 @@
 ---
 name: email-templates
-description: Build HTML emails that render everywhere: table layouts, MJML, dark mode, testing, and deliverability basics. Use for transactional and marketing email.
+description: "Build HTML emails that render everywhere: table layouts, MJML, dark mode, testing, and deliverability basics. Use for transactional and marketing email."
 category: web-development
 ---
 

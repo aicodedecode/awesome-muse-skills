@@ -1,6 +1,6 @@
 ---
 name: storybook-pro
-description: Develop UI in isolation with Storybook: stories, args, controls, decorators, and interaction/visual testing. Use for component-driven development.
+description: "Develop UI in isolation with Storybook: stories, args, controls, decorators, and interaction/visual testing. Use for component-driven development."
 category: web-development
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: postcss-pro
-description: Build CSS pipelines with PostCSS: autoprefixer, nesting, custom plugins, and integration with bundlers. Use when processing CSS in modern build setups.
+description: "Build CSS pipelines with PostCSS: autoprefixer, nesting, custom plugins, and integration with bundlers. Use when processing CSS in modern build setups."
 category: development
 ---
 

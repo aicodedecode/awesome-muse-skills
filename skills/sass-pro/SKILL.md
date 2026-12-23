@@ -1,6 +1,6 @@
 ---
 name: sass-pro
-description: Write maintainable Sass/SCSS: modules (@use), mixins, functions, architecture (7-1), and build integration. Use when styling with Sass in any project.
+description: "Write maintainable Sass/SCSS: modules (@use), mixins, functions, architecture (7-1), and build integration. Use when styling with Sass in any project."
 category: development
 ---
 

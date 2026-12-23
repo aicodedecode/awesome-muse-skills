@@ -1,6 +1,6 @@
 ---
 name: trigger-dev
-description: Build reliable background jobs with Trigger.dev: task definition, scheduling, retries, and observability. Use when adding durable background work to a TypeScript application.
+description: "Build reliable background jobs with Trigger.dev: task definition, scheduling, retries, and observability. Use when adding durable background work to a TypeScript application."
 category: workflow-automation
 ---
 

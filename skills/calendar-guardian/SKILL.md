@@ -1,6 +1,6 @@
 ---
 name: calendar-guardian
-description: Protect your time with Muse as calendar guardian: time-blocking, buffer time, declining gracefully, weekly calendar audits, and defending focus and personal time.
+description: "Protect your time with Muse as calendar guardian: time-blocking, buffer time, declining gracefully, weekly calendar audits, and defending focus and personal time."
 category: everyday-assistant
 ---
 

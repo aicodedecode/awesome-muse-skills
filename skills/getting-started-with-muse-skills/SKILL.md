@@ -1,6 +1,6 @@
 ---
 name: getting-started-with-muse-skills
-description: Honest onboarding to Muse skills: what they are, SKILL.md anatomy, how to actually use one in chat today, how to write your own, and safety norms.
+description: "Honest onboarding to Muse skills: what they are, SKILL.md anatomy, how to actually use one in chat today, how to write your own, and safety norms."
 category: muse
 ---
 

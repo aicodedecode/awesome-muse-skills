@@ -1,6 +1,6 @@
 ---
 name: planning-with-files
-description: Plan complex work with files: write plans as documents before executing, for agents and humans. Use when coordinating multi-step work that needs review, handoff, or persistence.
+description: "Plan complex work with files: write plans as documents before executing, for agents and humans. Use when coordinating multi-step work that needs review, handoff, or persistence."
 category: workflow-automation
 ---
 

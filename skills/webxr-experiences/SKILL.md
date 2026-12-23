@@ -1,6 +1,6 @@
 ---
 name: webxr-experiences
-description: Build WebXR AR/VR experiences in the browser: sessions, controllers, hit-testing, anchors, and performance for immersive web apps. Use when creating browser-based AR or VR.
+description: "Build WebXR AR/VR experiences in the browser: sessions, controllers, hit-testing, anchors, and performance for immersive web apps. Use when creating browser-based AR or VR."
 category: development
 ---
 

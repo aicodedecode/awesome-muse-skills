@@ -1,6 +1,6 @@
 ---
 name: prompt-to-ui-workflows
-description: Take AI-generated UI into production: code review, hardening, accessibility, performance, and design-system integration. Use after generating UI with AI tools.
+description: "Take AI-generated UI into production: code review, hardening, accessibility, performance, and design-system integration. Use after generating UI with AI tools."
 category: web-development
 ---
 

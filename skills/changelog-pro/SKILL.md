@@ -1,6 +1,6 @@
 ---
 name: changelog-pro
-description: Maintain changelogs users actually read: Keep-a-Changelog format, automation, and release-note craft. Use when writing changelogs or automating release notes.
+description: "Maintain changelogs users actually read: Keep-a-Changelog format, automation, and release-note craft. Use when writing changelogs or automating release notes."
 category: development
 ---
 

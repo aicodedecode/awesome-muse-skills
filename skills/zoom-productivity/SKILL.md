@@ -1,6 +1,6 @@
 ---
 name: zoom-productivity
-description: Run Zoom like a pro: settings, hosting controls, breakout rooms, recordings, and meeting facilitation. Use when hosting important meetings, webinars, or living on video calls daily.
+description: "Run Zoom like a pro: settings, hosting controls, breakout rooms, recordings, and meeting facilitation. Use when hosting important meetings, webinars, or living on video calls daily."
 category: productivity
 ---
 

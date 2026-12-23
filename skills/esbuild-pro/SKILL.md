@@ -1,6 +1,6 @@
 ---
 name: esbuild-pro
-description: Use esbuild for extreme-speed builds: bundling, transforming, plugins, and integration into larger pipelines. Use when build speed is the bottleneck.
+description: "Use esbuild for extreme-speed builds: bundling, transforming, plugins, and integration into larger pipelines. Use when build speed is the bottleneck."
 category: development
 ---
 

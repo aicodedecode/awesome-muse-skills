@@ -1,6 +1,6 @@
 ---
 name: frontend-testing
-description: Test frontend code: unit, component, E2E, visual regression, and accessibility tests with a sane pyramid. Use for reliable UI quality.
+description: "Test frontend code: unit, component, E2E, visual regression, and accessibility tests with a sane pyramid. Use for reliable UI quality."
 category: web-development
 ---
 

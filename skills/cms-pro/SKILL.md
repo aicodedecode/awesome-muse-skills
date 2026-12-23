@@ -1,6 +1,6 @@
 ---
 name: cms-pro
-description: Integrate headless CMSs: content modeling, APIs, previews, webhooks, and editorial workflows. Use when content teams need to publish without developers.
+description: "Integrate headless CMSs: content modeling, APIs, previews, webhooks, and editorial workflows. Use when content teams need to publish without developers."
 category: web-development
 ---
 

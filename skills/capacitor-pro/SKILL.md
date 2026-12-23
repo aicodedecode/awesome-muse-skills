@@ -1,6 +1,6 @@
 ---
 name: capacitor-pro
-description: Ship iOS/Android apps with Capacitor: web codebase, native plugins, live updates, and store builds. Use when wrapping a web app as native mobile apps.
+description: "Ship iOS/Android apps with Capacitor: web codebase, native plugins, live updates, and store builds. Use when wrapping a web app as native mobile apps."
 category: development
 ---
 

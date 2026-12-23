@@ -1,6 +1,6 @@
 ---
 name: e2e-testing-pro
-description: End-to-end testing mastery: critical journeys, Playwright/Cypress patterns, flakiness control, and CI integration. Use when building or fixing browser E2E suites.
+description: "End-to-end testing mastery: critical journeys, Playwright/Cypress patterns, flakiness control, and CI integration. Use when building or fixing browser E2E suites."
 category: development
 ---
 

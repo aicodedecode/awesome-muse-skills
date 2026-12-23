@@ -1,6 +1,6 @@
 ---
 name: microsoft-365-pro
-description: Master Microsoft 365: Outlook, OneDrive, Teams, Word/Excel/PowerPoint, and OneNote at power-user level. Use when working in Microsoft's ecosystem and wanting speed and collaboration mastery.
+description: "Master Microsoft 365: Outlook, OneDrive, Teams, Word/Excel/PowerPoint, and OneNote at power-user level. Use when working in Microsoft's ecosystem and wanting speed and collaboration mastery."
 category: productivity
 ---
 

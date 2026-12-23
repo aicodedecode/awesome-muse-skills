@@ -1,6 +1,6 @@
 ---
 name: react-hook-form-pro
-description: Build performant React forms with React Hook Form: validation, controlled inputs, dynamic fields, and error UX. Use when forms need speed and clean validation.
+description: "Build performant React forms with React Hook Form: validation, controlled inputs, dynamic fields, and error UX. Use when forms need speed and clean validation."
 category: development
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: docs-search
-description: Search documentation effectively for agents: index docs, query precisely, and cite sources. Use when agents need accurate answers from documentation rather than guesses.
+description: "Search documentation effectively for agents: index docs, query precisely, and cite sources. Use when agents need accurate answers from documentation rather than guesses."
 category: ai-maestro
 ---
 

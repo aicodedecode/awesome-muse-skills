@@ -1,6 +1,6 @@
 ---
 name: webrtc-pro
-description: Build real-time audio/video with WebRTC: signaling, peer connections, media devices, and TURN infrastructure. Use for video calls and peer-to-peer media.
+description: "Build real-time audio/video with WebRTC: signaling, peer connections, media devices, and TURN infrastructure. Use for video calls and peer-to-peer media."
 category: web-development
 ---
 

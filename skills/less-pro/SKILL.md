@@ -1,6 +1,6 @@
 ---
 name: less-pro
-description: Write and maintain Less stylesheets: variables, mixins, guards, imports, and build integration. Use when working with Less-based projects (e.g., Ant Design theming).
+description: "Write and maintain Less stylesheets: variables, mixins, guards, imports, and build integration. Use when working with Less-based projects (e.g., Ant Design theming)."
 category: development
 ---
 

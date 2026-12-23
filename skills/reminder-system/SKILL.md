@@ -1,6 +1,6 @@
 ---
 name: reminder-system
-description: Build a reliable reminder setup with Muse: capture-everything habit, due dates vs ticklers, recurring reminders, follow-up checks, and escalation when things slip.
+description: "Build a reliable reminder setup with Muse: capture-everything habit, due dates vs ticklers, recurring reminders, follow-up checks, and escalation when things slip."
 category: everyday-assistant
 ---
 

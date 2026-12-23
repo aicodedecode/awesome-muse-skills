@@ -1,6 +1,6 @@
 ---
 name: seo-site-auditor
-description: Audit websites for SEO: crawling, technical checks, metadata, Core Web Vitals, structured data, and prioritized fixes. Use when diagnosing search visibility problems.
+description: "Audit websites for SEO: crawling, technical checks, metadata, Core Web Vitals, structured data, and prioritized fixes. Use when diagnosing search visibility problems."
 category: web-development
 ---
 

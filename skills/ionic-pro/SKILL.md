@@ -1,6 +1,6 @@
 ---
 name: ionic-pro
-description: Build cross-platform mobile apps with Ionic: UI components, navigation, Capacitor integration, theming, and performance. Use when building hybrid mobile apps with web tech.
+description: "Build cross-platform mobile apps with Ionic: UI components, navigation, Capacitor integration, theming, and performance. Use when building hybrid mobile apps with web tech."
 category: development
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: html-pro
-description: Professional HTML: semantic markup, accessibility, forms, SEO fundamentals, and document structure. Use when writing or reviewing HTML.
+description: "Professional HTML: semantic markup, accessibility, forms, SEO fundamentals, and document structure. Use when writing or reviewing HTML."
 category: development
 ---
 

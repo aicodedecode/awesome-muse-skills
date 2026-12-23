@@ -1,6 +1,6 @@
 ---
 name: speed-reader
-description: Read faster with comprehension: techniques for skimming, scanning, and deep reading at the right speed for the purpose. Use when reading volume overwhelms or you want study efficiency.
+description: "Read faster with comprehension: techniques for skimming, scanning, and deep reading at the right speed for the purpose. Use when reading volume overwhelms or you want study efficiency."
 category: productivity
 ---
 

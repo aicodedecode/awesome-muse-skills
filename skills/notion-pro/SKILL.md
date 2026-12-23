@@ -1,6 +1,6 @@
 ---
 name: notion-pro
-description: Master advanced Notion: relational databases, formulas, rollups, templates, automations, and workspace architecture. Use when building or optimizing Notion systems for projects, knowledge, or teams.
+description: "Master advanced Notion: relational databases, formulas, rollups, templates, automations, and workspace architecture. Use when building or optimizing Notion systems for projects, knowledge, or teams."
 category: productivity
 ---
 

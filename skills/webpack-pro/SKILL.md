@@ -1,6 +1,6 @@
 ---
 name: webpack-pro
-description: Configure webpack for complex builds: loaders, plugins, code splitting, caching, Module Federation, and build performance. Use when maintaining or optimizing webpack setups.
+description: "Configure webpack for complex builds: loaders, plugins, code splitting, caching, Module Federation, and build performance. Use when maintaining or optimizing webpack setups."
 category: development
 ---
 

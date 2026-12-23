@@ -1,6 +1,6 @@
 ---
 name: discernment-nudge
-description: Build discernment habits: nudges and checklists for evaluating claims, spotting manipulation, and thinking clearly under pressure. Use when you want better judgment about what to believe and share.
+description: "Build discernment habits: nudges and checklists for evaluating claims, spotting manipulation, and thinking clearly under pressure. Use when you want better judgment about what to believe and share."
 category: productivity
 ---
 

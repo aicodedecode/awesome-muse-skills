@@ -1,6 +1,6 @@
 ---
 name: task-manager
-description: Design a personal task management system that actually works: capture, clarify, organize, review, and engage across any tool. Use when choosing or fixing how you manage tasks, or evaluating task apps.
+description: "Design a personal task management system that actually works: capture, clarify, organize, review, and engage across any tool. Use when choosing or fixing how you manage tasks, or evaluating task apps."
 category: productivity
 ---
 

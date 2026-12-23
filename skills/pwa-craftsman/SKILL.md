@@ -1,6 +1,6 @@
 ---
 name: pwa-craftsman
-description: Build excellent Progressive Web Apps: manifests, service workers, offline strategy, installability, and app-like UX. Use when building or reviewing PWAs.
+description: "Build excellent Progressive Web Apps: manifests, service workers, offline strategy, installability, and app-like UX. Use when building or reviewing PWAs."
 category: development
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: recoil-pro
-description: Manage React state with Recoil: atoms, selectors, async selectors, and atom families/effects. Use when maintaining Recoil codebases or needing its data-flow graph.
+description: "Manage React state with Recoil: atoms, selectors, async selectors, and atom families/effects. Use when maintaining Recoil codebases or needing its data-flow graph."
 category: development
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: jira-pro
-description: Run Jira effectively: project setup, workflows, JQL, automation, and reporting for software teams. Use when configuring Jira or improving team process around it.
+description: "Run Jira effectively: project setup, workflows, JQL, automation, and reporting for software teams. Use when configuring Jira or improving team process around it."
 category: development
 ---
 

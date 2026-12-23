@@ -1,6 +1,6 @@
 ---
 name: ci-cd-specialist
-description: Design and operate CI/CD pipelines: fast feedback, deployment strategies, environments, and pipeline reliability. Use when building, fixing, or scaling build and deploy pipelines.
+description: "Design and operate CI/CD pipelines: fast feedback, deployment strategies, environments, and pipeline reliability. Use when building, fixing, or scaling build and deploy pipelines."
 category: development
 ---
 

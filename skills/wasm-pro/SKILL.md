@@ -1,6 +1,6 @@
 ---
 name: wasm-pro
-description: Ship WebAssembly modules: compile from Rust/C/C++, JS interop, memory management, threading, and performance patterns. Use when moving hot code to the browser or edge.
+description: "Ship WebAssembly modules: compile from Rust/C/C++, JS interop, memory management, threading, and performance patterns. Use when moving hot code to the browser or edge."
 category: development
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: password-manager
-description: Use a password manager correctly: setup, strong unique passwords, 2FA, passkeys, sharing, and emergency access. Use when securing accounts or helping others adopt a password manager.
+description: "Use a password manager correctly: setup, strong unique passwords, 2FA, passkeys, sharing, and emergency access. Use when securing accounts or helping others adopt a password manager."
 category: productivity
 ---
 

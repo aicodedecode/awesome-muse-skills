@@ -1,6 +1,6 @@
 ---
 name: npm-pro
-description: Master npm: workspaces, lockfiles, scripts, publishing, provenance, and security hygiene. Use when managing JS dependencies with npm.
+description: "Master npm: workspaces, lockfiles, scripts, publishing, provenance, and security hygiene. Use when managing JS dependencies with npm."
 category: development
 ---
 

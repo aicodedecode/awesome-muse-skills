@@ -1,6 +1,6 @@
 ---
 name: documentation-pro
-description: Write documentation developers actually use: READMEs, API docs, ADRs, runbooks, and docs-as-code workflows. Use when writing or improving technical documentation.
+description: "Write documentation developers actually use: READMEs, API docs, ADRs, runbooks, and docs-as-code workflows. Use when writing or improving technical documentation."
 category: development
 ---
 

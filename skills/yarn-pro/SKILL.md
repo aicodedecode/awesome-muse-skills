@@ -1,6 +1,6 @@
 ---
 name: yarn-pro
-description: Use Yarn effectively: Berry vs Classic, Plug'n'Play, workspaces, constraints, and release workflows. Use when managing JS dependencies with Yarn.
+description: "Use Yarn effectively: Berry vs Classic, Plug'n'Play, workspaces, constraints, and release workflows. Use when managing JS dependencies with Yarn."
 category: development
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: github-pro
-description: Master GitHub: Actions workflows, PR automation, branch protection, Codespaces, and API/CLI usage. Use when building GitHub workflows or managing GitHub repos.
+description: "Master GitHub: Actions workflows, PR automation, branch protection, Codespaces, and API/CLI usage. Use when building GitHub workflows or managing GitHub repos."
 category: development
 ---
 

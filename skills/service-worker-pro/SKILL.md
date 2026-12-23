@@ -1,6 +1,6 @@
 ---
 name: service-worker-pro
-description: Control the network layer with Service Workers: caching strategies, offline support, background sync, and update flows. Use for offline-first web apps.
+description: "Control the network layer with Service Workers: caching strategies, offline support, background sync, and update flows. Use for offline-first web apps."
 category: web-development
 ---
 

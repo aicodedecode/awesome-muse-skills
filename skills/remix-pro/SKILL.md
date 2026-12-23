@@ -1,6 +1,6 @@
 ---
 name: remix-pro
-description: Idiomatic Remix: loaders/actions, progressive enhancement, nested routing, and web-standard patterns. Use when writing, reviewing, or structuring Remix applications.
+description: "Idiomatic Remix: loaders/actions, progressive enhancement, nested routing, and web-standard patterns. Use when writing, reviewing, or structuring Remix applications."
 category: development
 ---
 

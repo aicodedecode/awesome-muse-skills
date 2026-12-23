@@ -1,6 +1,6 @@
 ---
 name: gift-idea-finder
-description: Find genuinely good gifts: profile the recipient (interests, constraints, budget), match ideas to the occasion, weigh experience vs object gifts, avoid generic picks, and plan presentation and timing. Use when someone asks what to get for a birthday, holiday, wedding, host, or thank-you.
+description: "Find genuinely good gifts: profile the recipient (interests, constraints, budget), match ideas to the occasion, weigh experience vs object gifts, avoid generic picks, and plan presentation and timing. Use when someone asks what to get for a birthday, holiday, wedding, host, or thank-you."
 category: everyday-assistant
 ---
 
