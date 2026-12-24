@@ -2097,6 +2097,15 @@
     "license": "MIT"
   },
   {
+    "name": "douyin-aigc-ops",
+    "description": "Operate a Douyin AIGC creator account end to end in Muse — positioning, topic selection, 3-second-hook scripts, titles/covers, posting cadence, comment interaction and weekly data review, with AI-content labeling and official-authorization-only compliance. 触发词「帮我运营抖音」。Use when the user wants Douyin account positioning, topic ideas, scripts, posting plans or performance review for AI-generated content.",
+    "category": "media",
+    "path": "skills/douyin-aigc-ops",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/douyin-aigc-ops",
+    "author": "oaze-aigc",
+    "license": "MIT"
+  },
+  {
     "name": "dpo-guide",
     "description": "Align language models with human preferences using Direct Preference Optimization — no reward model, no RL loop.",
     "category": "ai-research",
