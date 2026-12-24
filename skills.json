@@ -7695,6 +7695,15 @@
     "license": "MIT"
   },
   {
+    "name": "voice-cloning-dubbing",
+    "description": "Clone a consented voice for dubbing, voice messages and narration in Muse — clean 10–20s sample with exact transcript, local CosyVoice route vs Fish Audio trial, one trial line first, sentence-split generation and ffmpeg joining, with personal-vs-commercial licence limits stated up front. 触发词「用克隆音色配音」。Use when the user wants voice cloning, AI dubbing for a video, or narration in a specific consented timbre.",
+    "category": "media",
+    "path": "skills/voice-cloning-dubbing",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/voice-cloning-dubbing",
+    "author": "oaze-aigc",
+    "license": "MIT"
+  },
+  {
     "name": "vpn-architect",
     "description": "Design secure remote-access VPN architecture — protocol choice, authentication, segmentation, and migration to zero-trust access.",
     "category": "security",
