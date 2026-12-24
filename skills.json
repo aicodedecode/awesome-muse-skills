@@ -7614,6 +7614,15 @@
     "license": "MIT"
   },
   {
+    "name": "video-generation",
+    "description": "Generate AI videos end to end in Muse — turn a one-line idea or reference image into a finished clip with a six-part structured prompt, segment-by-segment generation for anything over ~10 seconds, ffmpeg stitching, and frame-by-frame verification before delivery. 触发词「帮我生成视频」。Use when the user asks to 生成视频/做个视频/把图片动起来, wants a short video, MV, product clip, character/story video, or asks for a video prompt （视频提示词/分镜）.",
+    "category": "video",
+    "path": "skills/video-generation",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/video-generation",
+    "author": "oaze-aigc",
+    "license": "MIT"
+  },
+  {
     "name": "video-marketer",
     "description": "Do video marketing — YouTube strategy, short-form video, video ads, and repurposing video into pipeline.",
     "category": "business-marketing",
