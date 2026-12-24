@@ -7929,6 +7929,15 @@
     "license": "MIT"
   },
   {
+    "name": "wechat-official-account-ops",
+    "description": "Host and auto-operate a WeChat Official Account (公众号) end to end for any user in China — QR login takeover, positioning, daily hotspot topic selection, original writing, licensed real-photo illustration, newspaper-style layout, draft/publish, and morning/evening scheduled runs. 触发词「帮我托管微信公众号」。Use when the user asks to 托管/自动运营公众号, benchmark a media account, or set up daily Official Account publishing.",
+    "category": "general",
+    "path": "skills/wechat-official-account-ops",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/wechat-official-account-ops",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "weekly-review",
     "description": "Run a weekly review that keeps your whole system trusted: capture, clarify, calendar, and project check-ins. Use when tasks slip, the system goes stale, or weeks feel reactive.",
     "category": "productivity",
