@@ -5724,6 +5724,15 @@
     "license": "MIT"
   },
   {
+    "name": "quota-stats-dashboard",
+    "description": "Let Muse audit itself — verify real quota/usage, measure local workspace storage, estimate where compute went (clearly labelled as estimates, never as billing), and build a screenshot-ready quota and compute dashboard space/page. 触发词「帮我统计额度」。Use when the user asks to check Muse usage/quota, see where their allowance went （额度花哪了）, or build a usage dashboard （额度统计表）.",
+    "category": "muse",
+    "path": "skills/quota-stats-dashboard",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/quota-stats-dashboard",
+    "author": "oaze-aigc",
+    "license": "MIT"
+  },
+  {
     "name": "qwen-coder",
     "description": "Build with Qwen's code models — strong open code generation, completion, and agentic coding capabilities.",
     "category": "ai-research",
