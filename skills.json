@@ -7551,7 +7551,7 @@
     "license": "MIT"
   },
   {
-    "name": "variant-annotation",
+    "name": "validator-graded-proof",       "description": "Validate claims from reels, screenshots, posts, and other agents' research before calling anything true — check primary sources, grade the claim (proven / probable / mostly true but spun / half true / mostly false / unproven), keep caveats in, and deliver verdict plus reason. Use whenever the user asks \"is this true?\", \"value?\", or sends a claim to check.",       "category": "research",       "path": "skills/validator-graded-proof",       "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/validator-graded-proof",       "author": "awesome-muse-skills",       "license": "MIT"     },     {       "name": "variant-annotation",
     "description": "Annotating genetic variants — consequence prediction, population frequency, and clinical interpretation.",
     "category": "scientific",
     "path": "skills/variant-annotation",
