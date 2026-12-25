@@ -7434,6 +7434,15 @@
     "license": "MIT"
   },
   {
+    "name": "traxy-outbound",
+    "description": "Run outbound on traxy through the traxy MCP server, from start to finish. Build a campaign, show sample messages, launch it on the person's yes (or hand them the review link when the server leaves launching to them), then research each lead and write its messages yourself, add leads, approve drafts, answer replies, check results and keep it running on a schedule. Use it when the user asks for a campaign, outreach, messages to leads, approvals, replies or campaign results. Account audits, today's lead volume, creators to track, lead-list hygiene, and team, billing or integrations are other skills.",
+    "category": "business-marketing",
+    "path": "skills/traxy-outbound",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/traxy-outbound",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "treatment-guideline-appraisal",
     "description": "Critically appraising clinical practice guidelines — AGREE II, evidence grading, and detecting bias.",
     "category": "scientific",
