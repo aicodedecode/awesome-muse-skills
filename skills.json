@@ -4383,6 +4383,15 @@
     "license": "MIT"
   },
   {
+    "name": "muse-memory",
+    "description": "Search, cite, audit, and lint Meta Muse native Markdown memories (`MEMORY.md`, `memory/YYYY-MM-DD.md`, `memory/bank/`, `memory/people/`) using the read-only local `mboost` CLI or MCP tools. Use when recalling multilingual/Japanese facts, expanding line-range citations, checking memory health (`mboost doctor`), or linting stale open items.",
+    "category": "productivity",
+    "path": "skills/muse-memory",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/muse-memory",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "mysql-pro",
     "description": "MySQL and MariaDB expertise — InnoDB tuning, replication, and query patterns — use when building on or fixing MySQL.",
     "category": "database",
