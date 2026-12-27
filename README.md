@@ -211,7 +211,19 @@ Questions? Open an issue — every one gets an answer.
 
 ## Support & sponsorship
 
-This catalog and its sister site [museaicodes.com](https://www.museaicodes.com) are maintained independently, in the open, and free to use. **We are looking for sponsors and funding** to keep the catalog safety-reviewed, the website fast, and new original skills coming.
+hey, i'm **Abhit Tomar** — i build this catalog (950 original skills, 3,485 total, just crossed 965 stars) and its sister site [museaicodes.com](https://www.museaicodes.com), plus [ProfitAI.in](https://profitai.in), [EditPDF](https://editpdf.profitai.in), Dayfolio and FogClear. Everything here is free to use, maintained independently and in the open.
+
+**Why sponsor?** Keeping this catalog good is a lot of work: writing and reviewing skills, safety-auditing imports (25 attack-execution skills removed in the last audit — method in [SECURITY.md](SECURITY.md)), rechecking contributor PRs before merge, and testing every new Muse feature the day it drops. Hosting, domains and tokens add up too.
+
+Sponsoring helps me:
+
+- keep awesome-muse-skills maintained, safety-reviewed and free for everyone
+- test new Muse features and models on launch day, and turn them into skills + guides
+- review community PRs properly instead of letting them pile up
+- keep museaicodes.com fast and updated daily — guides, codes, jobs, news
+- cover hosting, domains, subscriptions and better hardware for demos
+
+**Goal: $1,000/month** — that covers running costs and lets me spend real time on this. If a skill from here saved you time, a sponsor means a lot :)
 
 Ways to support us financially:
 
@@ -219,7 +231,6 @@ Ways to support us financially:
 - **Sponsor the project directly** — for featured placement or funding enquiries, email [aiprofit.in@gmail.com](mailto:aiprofit.in@gmail.com).
 - **Buy a featured placement** — pin your Muse referral code at the top of the museaicodes.com codes board: [$5/week](https://rzp.io/rzp/JuTRXEl), [$15/month](https://rzp.io/rzp/Museaicode1month), or [$30 until 30 redemptions or 60 days](https://rzp.io/rzp/CkDs8gC). Details: [museaicodes.com/pricing](https://www.museaicodes.com/pricing).
 - **Star and share** — free, and genuinely helps: stars are how new users discover the catalog.
-
 
 **Sponsor tiers** (monthly, via [GitHub Sponsors](https://github.com/sponsors/aicodedecode) or email enquiry above):
 
