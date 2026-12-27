@@ -4212,6 +4212,15 @@
     "license": "MIT"
   },
   {
+    "name": "martllm-media-models",
+    "description": "Finds a picture, video, music or speech model, reads what its requests take, and prices one request before anything is made, always from MartLLM's live catalog and never from memory. Use when the user asks which model can make a video, picture, song or voice-over, what one clip or picture would cost, what options a model takes (length, resolution, aspect ratio, first frame), or wants a request checked before a paid run.",
+    "category": "media",
+    "path": "skills/martllm-media-models",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/martllm-media-models",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "match-prediction",
     "description": "Predict sports match outcomes with statistical models: Elo, Poisson, expected goals, features, and proper evaluation. Use when building data-driven sports forecasts — not for gambling advice.",
     "category": "sports",
