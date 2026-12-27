@@ -228,6 +228,20 @@ AI-generated footage), edit (`video-editor`), specs (`video-pro`,
 (`social-media-manager`). Originals and curated imports are labelled as
 such, with the full workflow: [`bundles/creator-video-stack/`](bundles/creator-video-stack/README.md).
 
+### Bundle: X Growth Stack
+
+Grow on X without scraping — Scout → Breakdown → Writer → approve before
+publishing, on data routes you control (your own archive export, RSS/news,
+posts you paste in; Muse has no live X search and this stack never pretends
+otherwise). One job, one pick: signal (`rss-reader-pro`), niche research
+(`market-researcher`), pillars (`content-strategist`), hooks and posts
+(`copywriter`), de-AI pass (`humanizer`), visuals
+(`social-media-designer`), calendar (`social-media-manager`), analytics from
+your own export (`marketing-analyst`), plus labelled upstream resources and
+an explicit no-scrapers rule. Full map and workflow:
+[`bundles/x-growth-stack/`](bundles/x-growth-stack/README.md) · guide at
+[museaicodes.com](https://www.museaicodes.com/agent-skills/x-growth-stack).
+
 Plus 42 community skills merged from 28 contributor PRs in December 2026 — thank you to every contributor. ♥ [Sponsor the project](https://github.com/sponsors/aicodedecode) to keep the catalog reviewed and growing.
 
 | Category | Skills | Scope |
