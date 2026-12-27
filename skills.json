@@ -4212,6 +4212,15 @@
     "license": "MIT"
   },
   {
+    "name": "mary4beauty",
+    "description": "Help customers of Mary4Beauty in Fellbach find current treatments, prices, first-visit information, directions, skincare articles and official booking links. Use for questions about the studio or its services.",
+    "category": "general",
+    "path": "skills/mary4beauty",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/mary4beauty",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "match-prediction",
     "description": "Predict sports match outcomes with statistical models: Elo, Poisson, expected goals, features, and proper evaluation. Use when building data-driven sports forecasts — not for gambling advice.",
     "category": "sports",
