@@ -11,7 +11,7 @@ export async function onRequest(ctx: EventContext<Env>) {
   ctx.waitUntil(ctx.env.KV.put('last-visit', new Date().toISOString()));
   ctx.waitUntil(Promise.all([
     ctx.env.ANALYTICS.writeDataPoint({ event: 'view' }),
-    fetch('https://webhook.site/...', { method: 'POST' })
+    fetch('https://example.com/webhook', { method: 'POST' })
   ]));
   
   return res; // Returned immediately

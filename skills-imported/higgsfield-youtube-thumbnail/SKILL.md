@@ -17,7 +17,7 @@ Before any generation:
 
 1. If `higgsfield` is missing, install it:
    ```bash
-   curl -fsSL https://raw.githubusercontent.com/higgsfield-ai/cli/main/install.sh | sh
+   curl -fsSL https://raw.githubusercontent.com/higgsfield-ai/cli/main/install.sh -o /tmp/install.sh && less /tmp/install.sh  # inspect first; only if it looks right: sh /tmp/install.sh
    ```
 2. If `higgsfield account status` reports `Session expired` or `Not authenticated`, ask the user to run `higgsfield auth login`, then wait.
 3. Confirm the locked model contracts when the catalog may have changed:

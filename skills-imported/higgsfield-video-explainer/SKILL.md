@@ -42,7 +42,7 @@ Never use the monolithic `video_explainer` job in this skill.
 1. If `higgsfield` is unavailable, install it:
 
    ```bash
-   curl -fsSL https://raw.githubusercontent.com/higgsfield-ai/cli/main/install.sh | sh
+   curl -fsSL https://raw.githubusercontent.com/higgsfield-ai/cli/main/install.sh -o /tmp/install.sh && less /tmp/install.sh  # inspect first; only if it looks right: sh /tmp/install.sh
    ```
 
 2. If `higgsfield account status` fails, ask the user to run `higgsfield auth login`, then wait.

@@ -59,29 +59,14 @@ Cons:
 - slightly more setup than a capture-only endpoint
 - you are exposing a local service to the internet, so keep the callback narrow and temporary
 
-**Option 2: `webhook.site` for one-off callback capture**
-
-Example:
-
-```text
-https://webhook.site/your-token
-```
-
-Pros:
-- fastest path when you just need to capture the authorization redirect once
-- no local server required
-- easy to inspect the query string and copy out `code` and `state`
-
-Cons:
-- not a full OAuth app backend; you still need to exchange the code for tokens yourself
-- weaker fit for repeated development flows and team usage
-- the authorization code is sensitive, so only use this for short-lived development testing and
-  avoid shared or long-lived capture URLs
+**Do not use third-party callback-capture services** (request-bin style
+sites) for OAuth redirects: the authorization `code` is a credential, and
+sending it to a site you do not control hands that credential to a third
+party. Use `localhost` or your own tunnel instead.
 
 Practical recommendation:
 - use plain `localhost` if you only need a one-off auth code and are fine copying it manually
 - use `ngrok` if you are building a real integration or expect to repeat the flow
-- use `webhook.site` only for quick one-off testing when you do not yet have a callback handler
 
 ## Step 2: Configure Zoom connector Scopes
 
@@ -131,9 +116,7 @@ Treat the refresh token as **single-use**:
 - stop using the old refresh token after a successful refresh
 - avoid concurrent refresh requests against the same stored token
 
-If you used `webhook.site`, the callback will arrive as a captured request and the `code`
-parameter will be in the query string. Exchange it immediately and do not keep using the same
-capture URL longer than necessary.
+Exchange the `code` immediately; authorization codes are short-lived credentials.
 
 ## Step 4: Enable AI Companion Features
 

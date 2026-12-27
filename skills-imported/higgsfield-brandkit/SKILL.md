@@ -25,7 +25,7 @@ Build a coherent identity and its requested applications. Treat supplied brand f
 3. If `higgsfield` is missing, install it only after permission:
 
    ```bash
-   curl -fsSL https://raw.githubusercontent.com/higgsfield-ai/cli/main/install.sh | sh
+   curl -fsSL https://raw.githubusercontent.com/higgsfield-ai/cli/main/install.sh -o /tmp/install.sh && less /tmp/install.sh  # inspect first; only if it looks right: sh /tmp/install.sh
    ```
 
 4. If `higgsfield account status` fails with an authentication or workspace error, ask the user to run `higgsfield auth login` or select a workspace, then wait.

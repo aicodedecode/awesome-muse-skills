@@ -138,7 +138,7 @@ spec:
 
 ```bash
 # Install Flux CLI
-curl -s https://fluxcd.io/install.sh | sudo bash
+curl -s https://fluxcd.io/install.sh -o /tmp/install.sh && less /tmp/install.sh  # inspect first; only if it looks right: sudo bash /tmp/install.sh
 
 # Bootstrap Flux
 flux bootstrap github \

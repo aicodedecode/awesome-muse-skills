@@ -25,7 +25,7 @@ Use this skill when:
 
 ```bash
 # macOS / Linux
-curl -fsSL https://bun.sh/install | bash
+curl -fsSL https://bun.sh/install -o /tmp/install.sh && less /tmp/install.sh  # inspect first; only if it looks right: bash /tmp/install.sh
 
 # Windows
 powershell -c "irm bun.sh/install.ps1 | iex"
@@ -583,7 +583,7 @@ console.log(__filename);
 
 ```bash
 # 1. Install Bun
-curl -fsSL https://bun.sh/install | bash
+curl -fsSL https://bun.sh/install -o /tmp/install.sh && less /tmp/install.sh  # inspect first; only if it looks right: bash /tmp/install.sh
 
 # 2. Replace package manager
 rm -rf node_modules package-lock.json

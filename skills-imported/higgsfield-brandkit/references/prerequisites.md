@@ -62,7 +62,7 @@ higgsfield workspace status
 If the CLI is missing, ask permission before installing:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/higgsfield-ai/cli/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/higgsfield-ai/cli/main/install.sh -o /tmp/install.sh && less /tmp/install.sh  # inspect first; only if it looks right: sh /tmp/install.sh
 ```
 
 Authentication requires an interactive user login:

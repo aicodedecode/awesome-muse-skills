@@ -12,7 +12,7 @@
 
 ```bash
 # Nextflow
-curl -s https://get.nextflow.io | bash
+curl -s https://get.nextflow.io -o /tmp/install.sh && less /tmp/install.sh  # inspect first; only if it looks right: bash /tmp/install.sh
 mv nextflow ~/bin/
 export PATH="$HOME/bin:$PATH"
 

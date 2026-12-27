@@ -288,18 +288,6 @@
     "author": "curated-import"
   },
   {
-    "name": "active-directory-attacks",
-    "description": "This skill should be used when the user asks to \"attack Active Directory\", \"exploit AD\", \"Kerberoasting\", \"DCSync\", \"pass-the-hash\", \"BloodHound enumeration\", \"Golden Ticket\", \"Silver Ticket\", \"AS-REP roasting\", \"NTLM relay\", or needs guidance on Windows domain penetration testing.",
-    "category": "security",
-    "path": "skills-imported/active-directory-attacks",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/active-directory-attacks",
-    "origin": "curated-import",
-    "source": null,
-    "source_url": null,
-    "license": null,
-    "author": "curated-import"
-  },
-  {
     "name": "ad-angle-multiplier",
     "description": "Expand a core idea into multiple distinct ad angles. Trigger on \"more ads\", \"creative testing\", \"scale campaigns\".",
     "category": "testing",
@@ -1452,18 +1440,6 @@
     "author": "curated-import"
   },
   {
-    "name": "api-fuzzing-bug-bounty",
-    "description": "This skill should be used when the user asks to \"test API security\", \"fuzz APIs\", \"find IDOR vulnerabilities\", \"test REST API\", \"test GraphQL\", \"API penetration testing\", \"bug bounty API testing\", or needs guidance on API security assessment techniques.",
-    "category": "security",
-    "path": "skills-imported/api-fuzzing-bug-bounty",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/api-fuzzing-bug-bounty",
-    "origin": "curated-import",
-    "source": null,
-    "source_url": null,
-    "license": null,
-    "author": "curated-import"
-  },
-  {
     "name": "api-integration-specialist",
     "description": "Expert in integrating third-party APIs with proper authentication, error handling, rate limiting, and retry logic. Use when integrating REST APIs, GraphQL endpoints, webhooks, or external services. Specializes in OAuth flows, API key management, request/response transformation, and building robust API clients.",
     "category": "web-dev",
@@ -2097,18 +2073,6 @@
     "source": "brandonwise/humanizer",
     "source_url": "https://github.com/brandonwise/humanizer",
     "license": "MIT",
-    "author": "curated-import"
-  },
-  {
-    "name": "aws-penetration-testing",
-    "description": "This skill should be used when the user asks to \"pentest AWS\", \"test AWS security\", \"enumerate IAM\", \"exploit cloud infrastructure\", \"AWS privilege escalation\", \"S3 bucket testing\", \"metadata SSRF\", \"Lambda exploitation\", or needs guidance on Amazon Web Services security assessment.",
-    "category": "security",
-    "path": "skills-imported/aws-penetration-testing",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/aws-penetration-testing",
-    "origin": "curated-import",
-    "source": null,
-    "source_url": null,
-    "license": null,
     "author": "curated-import"
   },
   {
@@ -4500,18 +4464,6 @@
     "author": "curated-import"
   },
   {
-    "name": "broken-authentication",
-    "description": "This skill should be used when the user asks to \"test for broken authentication vulnerabilities\", \"assess session management security\", \"perform credential stuffing tests\", \"evaluate password policies\", \"test for session fixation\", or \"identify authentication bypass flaws\". It provides comprehensive techniques for identifying authentication and session management weaknesses in web applications.",
-    "category": "security",
-    "path": "skills-imported/broken-authentication",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/broken-authentication",
-    "origin": "curated-import",
-    "source": null,
-    "source_url": null,
-    "license": null,
-    "author": "curated-import"
-  },
-  {
     "name": "broll-planning",
     "description": "B-roll planning: stock vs AI-generated decision matrix, search-query construction, footage quality evaluation.",
     "category": "productivity",
@@ -4760,18 +4712,6 @@
     "origin": "curated-import",
     "source": "oven-sh/bun",
     "source_url": "https://github.com/oven-sh/bun",
-    "license": null,
-    "author": "curated-import"
-  },
-  {
-    "name": "burp-suite-testing",
-    "description": "This skill should be used when the user asks to \"intercept HTTP traffic\", \"modify web requests\", \"use Burp Suite for testing\", \"perform web vulnerability scanning\", \"test with Burp Repeater\", \"analyze HTTP history\", or \"configure proxy for web testing\". It provides comprehensive guidance for using Burp Suite's core features for web application security testing.",
-    "category": "security",
-    "path": "skills-imported/burp-suite-testing",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/burp-suite-testing",
-    "origin": "curated-import",
-    "source": null,
-    "source_url": null,
     "license": null,
     "author": "curated-import"
   },
@@ -5849,18 +5789,6 @@
     "category": "general",
     "path": "skills-imported/cloud-finops",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/cloud-finops",
-    "origin": "curated-import",
-    "source": null,
-    "source_url": null,
-    "license": null,
-    "author": "curated-import"
-  },
-  {
-    "name": "cloud-penetration-testing",
-    "description": "This skill should be used when the user asks to \"perform cloud penetration testing\", \"assess Azure or AWS or GCP security\", \"enumerate cloud resources\", \"exploit cloud misconfigurations\", \"test O365 security\", \"extract secrets from cloud environments\", or \"audit cloud infrastructure\". It provides comprehensive techniques for security assessment across major cloud platforms.",
-    "category": "security",
-    "path": "skills-imported/cloud-penetration-testing",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/cloud-penetration-testing",
     "origin": "curated-import",
     "source": null,
     "source_url": null,
@@ -7149,18 +7077,6 @@
     "source": null,
     "source_url": null,
     "license": null,
-    "author": "curated-import"
-  },
-  {
-    "name": "cookie-sync",
-    "description": "Sync cookies from local Chrome to a Browserbase persistent context so the browse CLI can access authenticated sites. Use when the user wants to browse as themselves, sync cookies, or log into sites via Browserbase.",
-    "category": "dev-tools",
-    "path": "skills-imported/cookie-sync",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/cookie-sync",
-    "origin": "curated-import",
-    "source": null,
-    "source_url": null,
-    "license": "MIT",
     "author": "curated-import"
   },
   {
@@ -11040,18 +10956,6 @@
     "author": "curated-import"
   },
   {
-    "name": "ffuf-web-fuzzing",
-    "description": "Expert guidance for ffuf web fuzzing during penetration testing, including authenticated fuzzing with raw requests, auto-calibration, and result analysis",
-    "category": "testing",
-    "path": "skills-imported/ffuf-web-fuzzing",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/ffuf-web-fuzzing",
-    "origin": "curated-import",
-    "source": "ffuf/ffuf",
-    "source_url": "https://github.com/ffuf/ffuf",
-    "license": null,
-    "author": "curated-import"
-  },
-  {
     "name": "figma",
     "description": "Use the Figma MCP server to fetch design context, screenshots, variables, and assets from Figma, and to translate Figma nodes into production code. Trigger when a task involves Figma URLs, node IDs, design-to-code implementation, or Figma MCP setup and troubleshooting.",
     "category": "ai-agents",
@@ -11189,18 +11093,6 @@
     "category": "general",
     "path": "skills-imported/file-organizer",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/file-organizer",
-    "origin": "curated-import",
-    "source": null,
-    "source_url": null,
-    "license": null,
-    "author": "curated-import"
-  },
-  {
-    "name": "file-path-traversal",
-    "description": "This skill should be used when the user asks to \"test for directory traversal\", \"exploit path traversal vulnerabilities\", \"read arbitrary files through web applications\", \"find LFI vulnerabilities\", or \"access files outside web root\". It provides comprehensive file path traversal attack and testing methodologies.",
-    "category": "security",
-    "path": "skills-imported/file-path-traversal",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/file-path-traversal",
     "origin": "curated-import",
     "source": null,
     "source_url": null,
@@ -13668,18 +13560,6 @@
     "author": "curated-import"
   },
   {
-    "name": "html-injection-testing",
-    "description": "This skill should be used when the user asks to \"test for HTML injection\", \"inject HTML into web pages\", \"perform HTML injection attacks\", \"deface web applications\", or \"test content injection vulnerabilities\". It provides comprehensive HTML injection attack techniques and testing methodologies.",
-    "category": "security",
-    "path": "skills-imported/html-injection-testing",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/html-injection-testing",
-    "origin": "curated-import",
-    "source": null,
-    "source_url": null,
-    "license": null,
-    "author": "curated-import"
-  },
-  {
     "name": "hubspot-integration",
     "description": "Expert patterns for HubSpot CRM integration including OAuth authentication, CRM objects, associations, batch operations, webhooks, and custom objects. Covers Node.js and Python SDKs. Use when: hubspot, hubspot api, hubspot crm, hubspot integration, contacts api.",
     "category": "web-dev",
@@ -13949,18 +13829,6 @@
     "category": "marketing",
     "path": "skills-imported/identify-assumptions-new",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/identify-assumptions-new",
-    "origin": "curated-import",
-    "source": null,
-    "source_url": null,
-    "license": null,
-    "author": "curated-import"
-  },
-  {
-    "name": "idor-testing",
-    "description": "This skill should be used when the user asks to \"test for insecure direct object references,\" \"find IDOR vulnerabilities,\" \"exploit broken access control,\" \"enumerate user IDs or object references,\" or \"bypass authorization to access other users' data.\" It provides comprehensive guidance for detecting, exploiting, and remediating IDOR vulnerabilities in web applications.",
-    "category": "security",
-    "path": "skills-imported/idor-testing",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/idor-testing",
     "origin": "curated-import",
     "source": null,
     "source_url": null,
@@ -15564,18 +15432,6 @@
     "author": "curated-import"
   },
   {
-    "name": "linux-privilege-escalation",
-    "description": "This skill should be used when the user asks to \"escalate privileges on Linux\", \"find privesc vectors on Linux systems\", \"exploit sudo misconfigurations\", \"abuse SUID binaries\", \"exploit cron jobs for root access\", \"enumerate Linux systems for privilege escalation\", or \"gain root access from low-privilege shell\". It provides comprehensive techniques for identifying and exploiting privilege escalation paths on Linux systems.",
-    "category": "security",
-    "path": "skills-imported/linux-privilege-escalation",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/linux-privilege-escalation",
-    "origin": "curated-import",
-    "source": "carlospolop/peass-ng",
-    "source_url": "https://github.com/carlospolop/peass-ng",
-    "license": null,
-    "author": "curated-import"
-  },
-  {
     "name": "linux-shell-scripting",
     "description": "This skill should be used when the user asks to \"create bash scripts\", \"automate Linux tasks\", \"monitor system resources\", \"backup files\", \"manage users\", or \"write production shell scripts\". It provides ready-to-use shell script templates for system administration.",
     "category": "design",
@@ -16769,18 +16625,6 @@
     "category": "data",
     "path": "skills-imported/metabolomics-workbench-database",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/metabolomics-workbench-database",
-    "origin": "curated-import",
-    "source": null,
-    "source_url": null,
-    "license": null,
-    "author": "curated-import"
-  },
-  {
-    "name": "metasploit-framework",
-    "description": "This skill should be used when the user asks to \"use Metasploit for penetration testing\", \"exploit vulnerabilities with msfconsole\", \"create payloads with msfvenom\", \"perform post-exploitation\", \"use auxiliary modules for scanning\", or \"develop custom exploits\". It provides comprehensive guidance for leveraging the Metasploit Framework in security assessments.",
-    "category": "security",
-    "path": "skills-imported/metasploit-framework",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/metasploit-framework",
     "origin": "curated-import",
     "source": null,
     "source_url": null,
@@ -19296,18 +19140,6 @@
     "author": "curated-import"
   },
   {
-    "name": "pentest-commands",
-    "description": "This skill should be used when the user asks to \"run pentest commands\", \"scan with nmap\", \"use metasploit exploits\", \"crack passwords with hydra or john\", \"scan web vulnerabilities with nikto\", \"enumerate networks\", or needs essential penetration testing command references.",
-    "category": "security",
-    "path": "skills-imported/pentest-commands",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/pentest-commands",
-    "origin": "curated-import",
-    "source": null,
-    "source_url": null,
-    "license": null,
-    "author": "curated-import"
-  },
-  {
     "name": "people-report",
     "description": "Generate headcount, attrition, diversity, or org health reports. Use when pulling a headcount snapshot for leadership, analyzing turnover trends by team, preparing diversity representation metrics, or assessing span of control and flight risk across the org.",
     "category": "business",
@@ -20609,18 +20441,6 @@
     "category": "data",
     "path": "skills-imported/privacy-policy",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/privacy-policy",
-    "origin": "curated-import",
-    "source": null,
-    "source_url": null,
-    "license": null,
-    "author": "curated-import"
-  },
-  {
-    "name": "privilege-escalation-methods",
-    "description": "This skill should be used when the user asks to \"escalate privileges\", \"get root access\", \"become administrator\", \"privesc techniques\", \"abuse sudo\", \"exploit SUID binaries\", \"Kerberoasting\", \"pass-the-ticket\", \"token impersonation\", or needs guidance on post-exploitation privilege escalation for Linux or Windows systems.",
-    "category": "security",
-    "path": "skills-imported/privilege-escalation-methods",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/privilege-escalation-methods",
     "origin": "curated-import",
     "source": null,
     "source_url": null,
@@ -22053,30 +21873,6 @@
     "source": null,
     "source_url": null,
     "license": "MIT",
-    "author": "curated-import"
-  },
-  {
-    "name": "red-team-tactics",
-    "description": "Red team tactics principles based on MITRE ATT&CK. Attack phases, detection evasion, reporting.",
-    "category": "security",
-    "path": "skills-imported/red-team-tactics",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/red-team-tactics",
-    "origin": "curated-import",
-    "source": null,
-    "source_url": null,
-    "license": null,
-    "author": "curated-import"
-  },
-  {
-    "name": "red-team-tools",
-    "description": "This skill should be used when the user asks to \"follow red team methodology\", \"perform bug bounty hunting\", \"automate reconnaissance\", \"hunt for XSS vulnerabilities\", \"enumerate subdomains\", or needs security researcher techniques and tool configurations from top bug bounty hunters.",
-    "category": "security",
-    "path": "skills-imported/red-team-tools",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/red-team-tools",
-    "origin": "curated-import",
-    "source": null,
-    "source_url": null,
-    "license": null,
     "author": "curated-import"
   },
   {
@@ -24396,18 +24192,6 @@
     "author": "curated-import"
   },
   {
-    "name": "shodan-reconnaissance",
-    "description": "This skill should be used when the user asks to \"search for exposed devices on the internet,\" \"perform Shodan reconnaissance,\" \"find vulnerable services using Shodan,\" \"scan IP ranges with Shodan,\" or \"discover IoT devices and open ports.\" It provides comprehensive guidance for using Shodan's search engine, CLI, and API for penetration testing reconnaissance.",
-    "category": "mobile",
-    "path": "skills-imported/shodan-reconnaissance",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/shodan-reconnaissance",
-    "origin": "curated-import",
-    "source": null,
-    "source_url": null,
-    "license": null,
-    "author": "curated-import"
-  },
-  {
     "name": "shopify-apps",
     "description": "Expert patterns for Shopify app development including Remix/React Router apps, embedded apps with App Bridge, webhook handling, GraphQL Admin API, Polaris components, billing, and app extensions. Use when: shopify app, shopify, embedded app, polaris, app bridge.",
     "category": "web-dev",
@@ -25476,18 +25260,6 @@
     "author": "curated-import"
   },
   {
-    "name": "smtp-penetration-testing",
-    "description": "This skill should be used when the user asks to \"perform SMTP penetration testing\", \"enumerate email users\", \"test for open mail relays\", \"grab SMTP banners\", \"brute force email credentials\", or \"assess mail server security\". It provides comprehensive techniques for testing SMTP server security.",
-    "category": "security",
-    "path": "skills-imported/smtp-penetration-testing",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/smtp-penetration-testing",
-    "origin": "curated-import",
-    "source": null,
-    "source_url": null,
-    "license": null,
-    "author": "curated-import"
-  },
-  {
     "name": "social",
     "description": "When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which format to favor, or from which account: posts, threads, carousels, short-form video scripts, calendars, build-in-public posts from commits, listening. No AI tells like 'it's not X, it's Y' or broetry. For content strategy, see content-strategy. For paid ads, see ad-creative. For press, see public-relations.",
     "category": "media",
@@ -25800,18 +25572,6 @@
     "author": "curated-import"
   },
   {
-    "name": "sql-injection-testing",
-    "description": "This skill should be used when the user asks to \"test for SQL injection vulnerabilities\", \"perform SQLi attacks\", \"bypass authentication using SQL injection\", \"extract database information through injection\", \"detect SQL injection flaws\", or \"exploit database query vulnerabilities\". It provides comprehensive techniques for identifying, exploiting, and understanding SQL injection attack vectors across different database systems.",
-    "category": "security",
-    "path": "skills-imported/sql-injection-testing",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/sql-injection-testing",
-    "origin": "curated-import",
-    "source": null,
-    "source_url": null,
-    "license": null,
-    "author": "curated-import"
-  },
-  {
     "name": "sql-pro",
     "description": "Master modern SQL with cloud-native databases, OLTP/OLAP optimization, and advanced query techniques. Expert in performance tuning, data modeling, and hybrid analytical systems.",
     "category": "data",
@@ -25836,18 +25596,6 @@
     "author": "curated-import"
   },
   {
-    "name": "sqlmap-database-pentesting",
-    "description": "This skill should be used when the user asks to \"automate SQL injection testing,\" \"enumerate database structure,\" \"extract database credentials using sqlmap,\" \"dump tables and columns from a vulnerable database,\" or \"perform automated database penetration testing.\" It provides comprehensive guidance for using SQLMap to detect and exploit SQL injection vulnerabilities.",
-    "category": "security",
-    "path": "skills-imported/sqlmap-database-pentesting",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/sqlmap-database-pentesting",
-    "origin": "curated-import",
-    "source": null,
-    "source_url": null,
-    "license": null,
-    "author": "curated-import"
-  },
-  {
     "name": "squirrelscan",
     "description": "squirrelscan audits websites for SEO, performance, security, accessibility, content, and structured data issues (350+ rules) and scores site health, via the squirrel CLI. Use when the user wants to check, audit, or improve a website's SEO, ranking, speed, or health, and for anything squirrelscan itself, installing or updating the CLI, login and API keys, running audits, publishing and sharing reports, cloud credits, MCP server setup, configuration, or troubleshooting. Also covers the entity map: the site-wide graph of the entities a site declares in its JSON-LD, and fixing structured data identity problems such as an organization declared separately on every page.",
     "category": "security",
@@ -25857,18 +25605,6 @@
     "source": null,
     "source_url": null,
     "license": "See LICENSE file in repository root",
-    "author": "curated-import"
-  },
-  {
-    "name": "ssh-penetration-testing",
-    "description": "This skill should be used when the user asks to \"pentest SSH services\", \"enumerate SSH configurations\", \"brute force SSH credentials\", \"exploit SSH vulnerabilities\", \"perform SSH tunneling\", or \"audit SSH security\". It provides comprehensive SSH penetration testing methodologies and techniques.",
-    "category": "security",
-    "path": "skills-imported/ssh-penetration-testing",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/ssh-penetration-testing",
-    "origin": "curated-import",
-    "source": null,
-    "source_url": null,
-    "license": null,
     "author": "curated-import"
   },
   {
@@ -29772,18 +29508,6 @@
     "author": "curated-import"
   },
   {
-    "name": "windows-privilege-escalation",
-    "description": "This skill should be used when the user asks to \"escalate privileges on Windows,\" \"find Windows privesc vectors,\" \"enumerate Windows for privilege escalation,\" \"exploit Windows misconfigurations,\" or \"perform post-exploitation privilege escalation.\" It provides comprehensive guidance for discovering and exploiting privilege escalation vulnerabilities in Windows environments.",
-    "category": "security",
-    "path": "skills-imported/windows-privilege-escalation",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/windows-privilege-escalation",
-    "origin": "curated-import",
-    "source": null,
-    "source_url": null,
-    "license": null,
-    "author": "curated-import"
-  },
-  {
     "name": "winui-app",
     "description": "Bootstrap, develop, and design modern WinUI 3 desktop applications with C# and the Windows App SDK using official Microsoft guidance, WinUI Gallery patterns, Windows App SDK samples, and CommunityToolkit components. Use when creating a brand new app, preparing a machine for WinUI, reviewing, refactoring, planning, troubleshooting, environment-checking, or setting up WinUI 3 XAML, controls, navigation, windowing, theming, accessibility, responsiveness, performance, deployment, or related Windows app design and development work.",
     "category": "devops",
@@ -29825,18 +29549,6 @@
     "category": "ai-agents",
     "path": "skills-imported/wizard",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/wizard",
-    "origin": "curated-import",
-    "source": null,
-    "source_url": null,
-    "license": null,
-    "author": "curated-import"
-  },
-  {
-    "name": "wordpress-penetration-testing",
-    "description": "This skill should be used when the user asks to \"pentest WordPress sites\", \"scan WordPress for vulnerabilities\", \"enumerate WordPress users, themes, or plugins\", \"exploit WordPress vulnerabilities\", or \"use WPScan\". It provides comprehensive WordPress security assessment methodologies.",
-    "category": "security",
-    "path": "skills-imported/wordpress-penetration-testing",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/wordpress-penetration-testing",
     "origin": "curated-import",
     "source": null,
     "source_url": null,
@@ -30449,18 +30161,6 @@
     "category": "design",
     "path": "skills-imported/xr-interface-architect",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/xr-interface-architect",
-    "origin": "curated-import",
-    "source": null,
-    "source_url": null,
-    "license": null,
-    "author": "curated-import"
-  },
-  {
-    "name": "xss-html-injection",
-    "description": "This skill should be used when the user asks to \"test for XSS vulnerabilities\", \"perform cross-site scripting attacks\", \"identify HTML injection flaws\", \"exploit client-side injection vulnerabilities\", \"steal cookies via XSS\", or \"bypass content security policies\". It provides comprehensive techniques for detecting, exploiting, and understanding XSS and HTML injection attack vectors in web applications.",
-    "category": "security",
-    "path": "skills-imported/xss-html-injection",
-    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills-imported/xss-html-injection",
     "origin": "curated-import",
     "source": null,
     "source_url": null,

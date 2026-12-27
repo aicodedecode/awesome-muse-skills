@@ -99,7 +99,7 @@ are rejected — if that happens, try a close variant.
 
 1. If `higgsfield` is not on `$PATH`, install it:
    ```bash
-   curl -fsSL https://raw.githubusercontent.com/higgsfield-ai/cli/main/install.sh | sh
+   curl -fsSL https://raw.githubusercontent.com/higgsfield-ai/cli/main/install.sh -o /tmp/install.sh && less /tmp/install.sh  # inspect first; only if it looks right: sh /tmp/install.sh
    ```
 2. If `higgsfield account status` reports `Session expired` / `Not authenticated`,
    ask the user to run `higgsfield auth login` (interactive) and wait for

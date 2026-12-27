@@ -117,7 +117,7 @@ def check_nextflow() -> CheckResult:
             name="Nextflow",
             passed=False,
             message="Nextflow not found in PATH",
-            fix="curl -s https://get.nextflow.io | bash && mv nextflow ~/bin/ && export PATH=$HOME/bin:$PATH"
+            fix="curl -s https://get.nextflow.io -o /tmp/nextflow-install.sh (inspect first, then bash /tmp/nextflow-install.sh) && mv nextflow ~/bin/ && export PATH=$HOME/bin:$PATH"
         )
 
     try:
