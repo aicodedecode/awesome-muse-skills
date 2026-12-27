@@ -7281,6 +7281,15 @@
     "license": "MIT"
   },
   {
+    "name": "threejs-for-the-web",
+    "description": "Build general-purpose Three.js experiences beyond games: website heroes, product viewers and configurators, data visualization, maps and globes, education simulations, dashboards and interactive storytelling. Covers scene architecture, glTF asset pipeline, lighting and materials, custom shaders, React Three Fiber and Next.js integration, performance budgets, mobile fallbacks and accessibility. Use when adding, debugging or optimizing Three.js/WebGL in any web product.",
+    "category": "development",
+    "path": "skills/threejs-for-the-web",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/threejs-for-the-web",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "threejs-pro",
     "description": "Build 3D with Three.js: scenes, cameras, lighting, materials, animation loop, loaders, and performance. Use for programmatic 3D graphics in the browser.",
     "category": "development",

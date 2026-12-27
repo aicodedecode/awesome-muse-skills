@@ -2,15 +2,15 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Skills](https://img.shields.io/badge/skills-2648-blue.svg)](skills/)
-[![Originals](https://img.shields.io/badge/originals-907-green.svg)](skills/)
-[![Curated imports](https://img.shields.io/badge/curated_imports-1749-orange.svg)](skills-imported/)
+[![Skills](https://img.shields.io/badge/skills-3468-blue.svg)](skills/)
+[![Originals](https://img.shields.io/badge/originals-908-green.svg)](skills/)
+[![Curated imports](https://img.shields.io/badge/curated_imports-2560-orange.svg)](skills-imported/)
 [![Website](https://img.shields.io/badge/website-live-success.svg)](https://aicodedecode.github.io/awesome-muse-skills/)
 [![GitHub stars](https://img.shields.io/github/stars/aicodedecode/awesome-muse-skills?style=social)](https://github.com/aicodedecode/awesome-muse-skills/stargazers)
 
-A community catalog of **agent skills for Meta's Muse** personal assistant — **907 original skills** written from scratch, plus **2,560 curated imports**: the best open-source skills from across GitHub, safety-reviewed and republished here with attribution. Free to use.
+A community catalog of **agent skills for Meta's Muse** personal assistant — **908 original skills** written from scratch, plus **2,560 curated imports**: the best open-source skills from across GitHub, safety-reviewed and republished here with attribution. Free to use.
 
-🌐 **Browse it live: [aicodedecode.github.io/awesome-muse-skills](https://aicodedecode.github.io/awesome-muse-skills/)** — search all 3,467 skills, read any `SKILL.md` in full, and copy it with one tap.
+🌐 **Browse it live: [aicodedecode.github.io/awesome-muse-skills](https://aicodedecode.github.io/awesome-muse-skills/)** — search all 3,468 skills, read any `SKILL.md` in full, and copy it with one tap.
 
 > ⭐ **If this project helps you, please star it** — stars are the simplest way to support the project and help others discover it.
 
@@ -55,7 +55,7 @@ Browse the curated directory with copy-ready install commands at [museaicodes.co
 
 ## Catalog
 
-**907 original skills across 31 categories.** Browse and search them all on the [website catalog](https://aicodedecode.github.io/awesome-muse-skills/) — the table below is a category-level summary.
+**908 original skills across 31 categories.** Browse and search them all on the [website catalog](https://aicodedecode.github.io/awesome-muse-skills/) — the table below is a category-level summary.
 
 | Category | Skills | Scope |
 |---|---|---|
@@ -67,7 +67,7 @@ Browse the curated directory with copy-ready install commands at [museaicodes.co
 | creative-design | 33 | Design practice — UI/UX, brand, typography, illustration, handoff |
 | curviate | 9 | SaaS platform operations — onboarding, APIs, automations, analytics (vendor-neutral) |
 | database | 13 | Databases — SQL/NoSQL modeling, tuning, ORMs, MCP access patterns |
-| development | 206 | Software engineering — languages, frontend, backend, DevOps, data/AI, practices |
+| development | 207 | Software engineering — languages, frontend, backend, DevOps, data/AI, practices |
 | document-processing | 18 | Document workflows — PDF, Office formats, OCR, parsing, translation |
 | doordash | 5 | On-demand delivery & ordering platform patterns (vendor-neutral) |
 | enterprise-communication | 33 | Team communication — chat, email, SMS, meetings, webinars, incident comms |
@@ -133,6 +133,18 @@ Ways to contribute:
 - ⭐ **Star the repo** — the simplest contribution of all; it helps others find the project.
 
 Questions? Open an issue — every one gets an answer.
+
+## Support & sponsorship
+
+This catalog and its sister site [museaicodes.com](https://www.museaicodes.com) are maintained independently, in the open, and free to use. **We are looking for sponsors and funding** to keep the catalog safety-reviewed, the website fast, and new original skills coming.
+
+Ways to support us financially:
+
+- **Sponsor the project** — for sponsorship, featured placement, or funding enquiries, email [aiprofit.in@gmail.com](mailto:aiprofit.in@gmail.com). Sponsors get credited here and on museaicodes.com.
+- **Buy a featured placement** — pin your Muse referral code at the top of the museaicodes.com codes board: [$5/week](https://rzp.io/rzp/JuTRXEl), [$15/month](https://rzp.io/rzp/Museaicode1month), or [$30 until 30 redemptions or 60 days](https://rzp.io/rzp/CkDs8gC). Details: [museaicodes.com/pricing](https://www.museaicodes.com/pricing).
+- **Star and share** — free, and genuinely helps: stars are how new users discover the catalog.
+
+GitHub Sponsors enrollment is in progress; until it is live, the options above are the working routes. Every contribution goes to hosting, review time, and new skills — thank you.
 
 ## Disclaimer
 
