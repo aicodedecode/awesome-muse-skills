@@ -3744,6 +3744,15 @@
     "license": "MIT"
   },
   {
+    "name": "limited-credit-guard",
+    "description": "Guards finite, resetting, or metered resources by requiring explicit owner approval in the moment before any spend, tracking quotas before and after work, halting cleanly on limit hits, and logging every charge and reset date. Use when a task could consume model credits, API quotas, rate limits, reset allowances, trial balances, paid calls, one-time offers, or any budget-capped tool.",
+    "category": "muse",
+    "path": "skills/limited-credit-guard",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/limited-credit-guard",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "linear-algebra-practice",
     "description": "Applied linear algebra — decompositions, least squares, conditioning, and numerical habits for real matrices.",
     "category": "scientific",
@@ -6674,6 +6683,15 @@
     "category": "scientific",
     "path": "skills/single-cell-rnaseq",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/single-cell-rnaseq",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "skill-catalog-health-check",
+    "description": "Audits a directory or repository of SKILL.md files together with generated indexes, manifests, and documentation to uncover drift, identity collisions, attribution gaps, safety-surface mismatches, and CI blind spots, then guides fixes in separate reviewable slices. Use when auditing or reconciling a skills catalog, regenerating an index, checking README counts, vetting imported skill packs, or adding catalog validation gates.",
+    "category": "workflow-automation",
+    "path": "skills/skill-catalog-health-check",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/skill-catalog-health-check",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
