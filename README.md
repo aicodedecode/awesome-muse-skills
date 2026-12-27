@@ -16,6 +16,10 @@ personal assistant. Search the catalog, open any `SKILL.md`, copy it into chat �
 [![GitHub stars](https://img.shields.io/github/stars/aicodedecode/awesome-muse-skills?style=social)](https://github.com/aicodedecode/awesome-muse-skills/stargazers)
 [![Sponsor](https://img.shields.io/badge/%E2%99%A5-Sponsor-ea4aaa.svg)](https://github.com/sponsors/aicodedecode)
 
+<p align="center">
+  <a href="https://gittrend.io/repo/aicodedecode/awesome-muse-skills"><img src="https://gittrend.io/api/badge/global-rank/aicodedecode/awesome-muse-skills.svg" alt="GitTrend Global Rank" /> <img src="https://gittrend.io/api/badge/trending/aicodedecode/awesome-muse-skills.svg" alt="GitHub Trending Repository of the Day" /></a>
+</p>
+
 **[🌐 Browse the live catalog](https://aicodedecode.github.io/awesome-muse-skills/)** ·
 **[⭐ Star this repo](https://github.com/aicodedecode/awesome-muse-skills)** ·
 **[♥ Sponsor on GitHub](https://github.com/sponsors/aicodedecode)** ·
