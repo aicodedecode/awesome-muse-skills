@@ -140,12 +140,13 @@ This catalog and its sister site [museaicodes.com](https://www.museaicodes.com) 
 
 Ways to support us financially:
 
-- **Sponsor the project** — for sponsorship, featured placement, or funding enquiries, email [aiprofit.in@gmail.com](mailto:aiprofit.in@gmail.com). Sponsors get credited here and on museaicodes.com.
+- **Sponsor on GitHub** — [github.com/sponsors/aicodedecode](https://github.com/sponsors/aicodedecode) is live: monthly or one-time, straight through your GitHub account. Sponsors get credited here and on museaicodes.com.
+- **Sponsor the project directly** — for featured placement or funding enquiries, email [aiprofit.in@gmail.com](mailto:aiprofit.in@gmail.com).
 - **Buy a featured placement** — pin your Muse referral code at the top of the museaicodes.com codes board: [$5/week](https://rzp.io/rzp/JuTRXEl), [$15/month](https://rzp.io/rzp/Museaicode1month), or [$30 until 30 redemptions or 60 days](https://rzp.io/rzp/CkDs8gC). Details: [museaicodes.com/pricing](https://www.museaicodes.com/pricing).
 - **Star and share** — free, and genuinely helps: stars are how new users discover the catalog.
 
 
-**Sponsor tiers** (monthly, via email enquiry above until GitHub Sponsors is live):
+**Sponsor tiers** (monthly, via [GitHub Sponsors](https://github.com/sponsors/aicodedecode) or email enquiry above):
 
 | Tier | Price | What you get |
 |---|---|---|
@@ -153,7 +154,7 @@ Ways to support us financially:
 | Sponsor | $50/mo | Logo/name in README + museaicodes.com footer mention |
 | Featured partner | $150/mo | README + site placement, one featured code slot included |
 
-GitHub Sponsors enrollment is in progress; until it is live, the options above are the working routes. Every contribution goes to hosting, review time, and new skills — thank you.
+Every contribution goes to hosting, review time, and new skills — thank you.
 
 ## More from museaicodes.com
 
