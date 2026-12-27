@@ -6696,6 +6696,15 @@
     "license": "MIT"
   },
   {
+    "name": "skill-first-router",
+    "description": "Routes every task, big or small, to a matching skill before work starts, covering capability intake, local-first search, safety vetting, flow sequencing, and mid-task rerouting. Use at the start of any task, when scope shifts mid-way, when a user asks for a skill or workflow, or when the assistant is about to act from memory or habit alone.",
+    "category": "muse",
+    "path": "skills/skill-first-router",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/skill-first-router",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "skywork-guide",
     "description": "Build with Skywork's open models — efficient bilingual models with practical deployment sizing.",
     "category": "ai-research",
