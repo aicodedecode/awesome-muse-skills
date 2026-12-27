@@ -317,6 +317,7 @@ Collections worth knowing that are **not** copied here (linked for reference):
 - **[openai/skills](https://github.com/openai/skills)** — OpenAI's skills catalog for Codex agents.
 - **[microsoft/skills](https://github.com/microsoft/skills)** — Microsoft's official skills (Azure, enterprise dev patterns).
 - **[huggingface/skills](https://github.com/huggingface/skills)** — Hugging Face's official skills for models, datasets, and inference.
+-  **[MuseTap](https://github.com/wl0x0/MuseTap)** — Let Muse directly control your Android phone: screenshot, tap, swipe, type, open apps via API.
 
 ## Roadmap
 
