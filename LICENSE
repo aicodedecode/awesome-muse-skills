@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Awesome Muse Skills contributors
+Copyright (c) 2026 Abhit Tomar
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,14 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+Scope note (not part of the MIT text above): this license covers the original
+work in this repository — the skills in `skills/`, the scripts, the website
+and the documentation. The curated imports in `skills-imported/` are
+third-party works and are NOT relicensed under this MIT license: each import
+retains its upstream license and copyright, as recorded in
+`skills-imported.json` and in any license or attribution file inside its
+folder. Where an import carries its own license terms, those terms govern
+that import. Third-party names and trademarks belong to their owners.

@@ -1,0 +1,19 @@
+{
+  "updated": "2026-12-27",
+  "basis": "Demand-led ranking: skills.sh-derived install snapshots and category demand, checked 2026-12-27, matched to skills that exist in this catalog.",
+  "caveat": "Install counts measure reach, not quality. Bundle installs inflate some figures, a skill installed once may be used daily or never, and copy-paste use in Muse is not counted anywhere. This repo has no install telemetry of its own, so this board ranks by ecosystem demand for the workflow, not by measured use of these exact files. Treat it as a starting point, then read the skill before installing it.",
+  "entries": [
+    {"rank": 1, "name": "skill-first-router", "path": "skills/skill-first-router", "label": "original", "demand": "Find/install-skills is the most-installed category (~4.93M)", "why": "Routes every task to a matching skill first, with safety vetting before anything runs."},
+    {"rank": 2, "name": "frontend-design", "path": "skills-imported/frontend-design", "label": "curated-import", "demand": "Highest-demand design skill (~1.30M installs)", "why": "Distinctive UI direction, typography and anti-template choices instead of generic AI layouts."},
+    {"rank": 3, "name": "web-design-guidelines", "path": "skills-imported/web-design-guidelines", "label": "curated-import", "demand": "Design/accessibility review demand above 1M installs", "why": "Audits UI against web interface guidelines: accessibility, focus states, forms, motion."},
+    {"rank": 4, "name": "react-best-practices", "path": "skills/react-best-practices", "label": "original", "demand": "React/Next.js quality category at ~1M installs", "why": "Our take on the proven category: component, data-fetching and performance rules that hold up in production."},
+    {"rank": 5, "name": "planning", "path": "skills/planning", "label": "original", "demand": "Planning-before-coding class at ~1.77M installs", "why": "Settle decisions and surface unknowns before building, instead of discovering them mid-diff."},
+    {"rank": 6, "name": "tdd-pro", "path": "skills/tdd-pro", "label": "original", "demand": "Test-driven development, a ~1.3M-install workflow", "why": "Red, green, refactor with behaviour tests that describe what the code should do."},
+    {"rank": 7, "name": "remotion-best-practices", "path": "skills-imported/remotion-best-practices", "label": "curated-import", "demand": "Video-with-code is one of the hottest categories (~1.17M)", "why": "Remotion rules for building video in React: composition, timing, rendering. Also in the Creator Video Stack bundle."},
+    {"rank": 8, "name": "seo-site-auditor", "path": "skills/seo-site-auditor", "label": "original", "demand": "Steady commercial demand for SEO audits", "why": "Full-site SEO audit aligned with museaicodes.com practice: indexation, metadata, internal links."},
+    {"rank": 9, "name": "copywriter", "path": "skills/copywriter", "label": "original", "demand": "Leading marketing-skill demand", "why": "One clear promise and testable headlines, hooks and calls to action. Also in the Creator Video Stack bundle."},
+    {"rank": 10, "name": "skill-creator", "path": "skills/skill-creator", "label": "original", "demand": "Meta-skill demand grows with every catalog", "why": "Draft, test and package your own SKILL.md so it triggers reliably."},
+    {"rank": 11, "name": "supabase-pro", "path": "skills/supabase-pro", "label": "original", "demand": "Substantial database/backend demand", "why": "Supabase auth, row-level security and migrations done safely."},
+    {"rank": 12, "name": "threejs", "path": "skills-imported/threejs", "label": "curated-import", "demand": "3D-on-the-web demand keeps climbing", "why": "Interactive Three.js scenes: renderer, materials, GLTF loading, controls, performance. For a broader original take, see threejs-for-the-web in skills/."}
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "lastUpdated": "2026-12-27",
+  "counts": {
+    "originals": 950,
+    "imports": 2535,
+    "total": 3485,
+    "originalCategories": 36,
+    "importCategories": 30,
+    "categories": 60
+  },
+  "categories": {
+    "originals": {
+      "ai-maestro": 7,
+      "ai-research": 146,
+      "analytics": 1,
+      "audio": 1,
+      "business-marketing": 51,
+      "career": 21,
+      "creative-design": 37,
+      "curviate": 9,
+      "database": 13,
+      "design": 2,
+      "development": 213,
+      "document-processing": 18,
+      "doordash": 5,
+      "education": 1,
+      "enterprise-communication": 34,
+      "everyday-assistant": 20,
+      "genealogy": 1,
+      "git": 3,
+      "marketing": 1,
+      "media": 9,
+      "muse": 5,
+      "open-banking-io": 1,
+      "operations": 6,
+      "pocketbase": 6,
+      "productivity": 56,
+      "railway": 12,
+      "research": 1,
+      "scientific": 135,
+      "security": 51,
+      "sentry": 6,
+      "sports": 2,
+      "utilities": 12,
+      "video": 7,
+      "web-data": 5,
+      "web-development": 30,
+      "workflow-automation": 22
+    },
+    "imports": {
+      "ai-agents": 251,
+      "backend": 1,
+      "bdd-testing": 7,
+      "business": 160,
+      "cloud-testing": 1,
+      "data": 252,
+      "design": 291,
+      "dev-tools": 64,
+      "development": 1,
+      "devops": 79,
+      "e2e-testing": 9,
+      "engineering / code quality": 1,
+      "framework": 2,
+      "frontend": 5,
+      "general": 487,
+      "granular-workflow-bundle": 3,
+      "marketing": 79,
+      "media": 127,
+      "mobile": 96,
+      "mobile-testing": 5,
+      "productivity": 126,
+      "security": 90,
+      "tech": 1,
+      "test-automation": 1,
+      "testing": 111,
+      "unit-testing": 14,
+      "visual-testing": 1,
+      "web-dev": 131,
+      "workflow-bundle": 2,
+      "writing": 137
+    },
+    "combined": {
+      "ai-agents": 251,
+      "ai-maestro": 7,
+      "ai-research": 146,
+      "analytics": 1,
+      "audio": 1,
+      "backend": 1,
+      "bdd-testing": 7,
+      "business": 160,
+      "business-marketing": 51,
+      "career": 21,
+      "cloud-testing": 1,
+      "creative-design": 37,
+      "curviate": 9,
+      "data": 252,
+      "database": 13,
+      "design": 293,
+      "dev-tools": 64,
+      "development": 214,
+      "devops": 79,
+      "document-processing": 18,
+      "doordash": 5,
+      "e2e-testing": 9,
+      "education": 1,
+      "engineering / code quality": 1,
+      "enterprise-communication": 34,
+      "everyday-assistant": 20,
+      "framework": 2,
+      "frontend": 5,
+      "genealogy": 1,
+      "general": 487,
+      "git": 3,
+      "granular-workflow-bundle": 3,
+      "marketing": 80,
+      "media": 136,
+      "mobile": 96,
+      "mobile-testing": 5,
+      "muse": 5,
+      "open-banking-io": 1,
+      "operations": 6,
+      "pocketbase": 6,
+      "productivity": 182,
+      "railway": 12,
+      "research": 1,
+      "scientific": 135,
+      "security": 141,
+      "sentry": 6,
+      "sports": 2,
+      "tech": 1,
+      "test-automation": 1,
+      "testing": 111,
+      "unit-testing": 14,
+      "utilities": 12,
+      "video": 7,
+      "visual-testing": 1,
+      "web-data": 5,
+      "web-dev": 131,
+      "web-development": 30,
+      "workflow-automation": 22,
+      "workflow-bundle": 2,
+      "writing": 137
+    }
+  },
+  "topCategories": [
+    {
+      "category": "general",
+      "count": 487
+    },
+    {
+      "category": "design",
+      "count": 293
+    },
+    {
+      "category": "data",
+      "count": 252
+    },
+    {
+      "category": "ai-agents",
+      "count": 251
+    },
+    {
+      "category": "development",
+      "count": 214
+    },
+    {
+      "category": "productivity",
+      "count": 182
+    },
+    {
+      "category": "business",
+      "count": 160
+    },
+    {
+      "category": "ai-research",
+      "count": 146
+    },
+    {
+      "category": "security",
+      "count": 141
+    },
+    {
+      "category": "writing",
+      "count": 137
+    }
+  ],
+  "sources": {
+    "originals": "skills.json",
+    "imports": "skills-imported.json"
+  }
+}

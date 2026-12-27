@@ -1,0 +1,60 @@
+name: Regenerate catalog stats
+
+# Keeps stats.json, the README stats/trending blocks, TRENDING.md and
+# catalog.csv in sync with skills.json + skills-imported.json.
+#
+# Loop guard (three layers):
+#   1. The push trigger only fires on catalog/data/script changes — the
+#      generated files (stats.json, README.md, TRENDING.md, catalog.csv)
+#      are not in the paths list, so the bot's own commit cannot retrigger it.
+#   2. The bot commit message carries [skip ci].
+#   3. Pushes made with GITHUB_TOKEN do not trigger workflows at all.
+# build-stats.py also keeps lastUpdated stable when nothing changed, so the
+# daily run is a no-op (no commit) unless the catalog actually drifted.
+
+on:
+  schedule:
+    - cron: '17 3 * * *' # daily 03:17 UTC
+  push:
+    branches: [main]
+    paths:
+      - 'skills.json'
+      - 'skills-imported.json'
+      - 'scripts/trending.json'
+      - 'scripts/build-stats.py'
+      - 'scripts/build-trending.py'
+      - 'scripts/export-csv.py'
+      - '.github/workflows/stats.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalog-stats
+  cancel-in-progress: false
+
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Regenerate stats, trending board and CSV export
+        run: |
+          python3 scripts/build-stats.py
+          python3 scripts/build-trending.py
+          python3 scripts/export-csv.py
+      - name: Commit if anything changed
+        run: |
+          if git diff --quiet -- stats.json README.md TRENDING.md catalog.csv; then
+            echo "No changes — catalog already in sync."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stats.json README.md TRENDING.md catalog.csv
+          git commit -m "chore: regenerate catalog stats [skip ci]"
+          git push
