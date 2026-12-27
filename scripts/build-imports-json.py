@@ -14,6 +14,10 @@ Verified overrides (sources confirmed at import time):
 import json
 import os
 import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _frontmatter import fallback_description, parse_frontmatter_file
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IMPORTS_DIR = os.path.join(REPO_ROOT, "skills-imported")
@@ -153,22 +157,6 @@ def kw_plugin_category(body):
     return None
 
 
-def parse_frontmatter(path):
-    with open(path, encoding="utf-8") as f:
-        text = f.read()
-    if not text.startswith("---"):
-        return {}, text
-    end = text.find("\n---", 3)
-    if end == -1:
-        return {}, text
-    fm = {}
-    for line in text[3:end].strip().splitlines():
-        if ":" in line and not line.startswith((" ", "\t")):
-            key, _, value = line.partition(":")
-            fm[key.strip()] = value.strip().strip("'\"")
-    return fm, text
-
-
 def detect_license(skill_dir, fm, body):
     lic = fm.get("license")
     if lic:
@@ -207,6 +195,19 @@ def detect_source(body):
 
 
 def main():
+    # Categories already in the published index are curated state.
+    # Regenerating after a parser fix must not reshuffle hundreds of
+    # entries through the keyword classifier, so an existing category
+    # wins unless frontmatter or provenance says otherwise.
+    existing_categories = {}
+    if os.path.isfile(OUT_ROOT):
+        try:
+            with open(OUT_ROOT, encoding="utf-8") as f:
+                for entry in json.load(f):
+                    if entry.get("path") and entry.get("category"):
+                        existing_categories[entry["path"]] = entry["category"]
+        except (OSError, ValueError):
+            existing_categories = {}
     entries = []
     names = sorted(d for d in os.listdir(IMPORTS_DIR)
                    if os.path.isdir(os.path.join(IMPORTS_DIR, d)))
@@ -214,7 +215,9 @@ def main():
         skill_md = os.path.join(IMPORTS_DIR, dirname, "SKILL.md")
         if not os.path.isfile(skill_md):
             continue
-        fm, body = parse_frontmatter(skill_md)
+        fm, body, _err = parse_frontmatter_file(skill_md)
+        with open(skill_md, encoding="utf-8", errors="replace") as f:
+            raw_text = f.read()
         name = fm.get("name", dirname)
         source, source_url, lic = None, None, None
         if dirname in VERIFIED:
@@ -222,20 +225,43 @@ def main():
         elif KW_PROVENANCE in body:
             source, source_url, lic = KW_ATTRIB
         else:
-            source, source_url = detect_source(body)
+            source, source_url = detect_source(raw_text)
+            prov = re.search(
+                r"PROVENANCE.*?(?:github\.com/|import of .*? from |import from )"
+                r"([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)",
+                raw_text[:2000], re.S)
+            if prov and not source:
+                source = prov.group(1).rstrip(".").lower()
+                source_url = f"https://github.com/{source}"
+            if not lic:
+                prov_lic = re.search(
+                    r"PROVENANCE.*?License:\s*([A-Za-z0-9.\-]+)",
+                    raw_text[:2000], re.S)
+                if prov_lic:
+                    lic = prov_lic.group(1).rstrip(".")
         if not lic:
-            lic = detect_license(os.path.join(IMPORTS_DIR, dirname), fm, body)
-        # multi-line descriptions: take first line
-        desc = fm.get("description", "").split("\n")[0].strip()
+            lic = detect_license(os.path.join(IMPORTS_DIR, dirname), fm, raw_text)
+        # Block-scalar and multi-line descriptions are joined by the
+        # shared parser; skills with no frontmatter fall back to their
+        # first real paragraph so the index never ships a blank.
+        desc = " ".join(fm.get("description", "").split()).strip()
+        if not desc:
+            desc = fallback_description(body)
         fm_cat = (fm.get("category") or "").strip().lower()
         if fm_cat and fm_cat != "general":
             category = fm_cat
         elif KW_PROVENANCE in body and kw_plugin_category(body):
             category = kw_plugin_category(body)
+        elif f"skills-imported/{dirname}" in existing_categories:
+            category = existing_categories[f"skills-imported/{dirname}"]
         else:
             category = classify_category(dirname, name, desc)
         entries.append({
             "name": name,
+            # Unique route identity. Frontmatter names repeat across
+            # imports (98 duplicates), so the directory slug is the
+            # only safe key for URLs and React lists.
+            "slug": dirname,
             "description": desc,
             "category": category,
             "path": f"skills-imported/{dirname}",

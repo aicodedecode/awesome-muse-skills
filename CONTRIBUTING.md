@@ -12,12 +12,13 @@ Thanks for helping grow the catalog! Please follow these steps so every skill st
      ---
      name: study-planner
      description: Build weekly study plans with spaced repetition. Use when the user wants a study schedule, revision plan, or exam timetable.
+     category: productivity
      ---
      ```
    - `name:` must exactly match the directory name.
    - `description:` must say what the skill does **and when to trigger it** — it's the routing mechanism assistants use.
    - Keep `SKILL.md` under ~500 lines. Put deep detail in `references/` files and link to them.
-3. **Run the validator**: `python3 scripts/validate.py` — it must pass with no errors.
+3. **Run the validator and safety scan**: `python3 scripts/validate.py` and `python3 scripts/safety-scan.py` — both must pass with no errors.
 4. **Sync the index**: `python3 scripts/sync-skills-json.py` — this regenerates `skills.json` and `website/data/skills.json`.
 5. **Open a PR** describing what the skill does and why it's useful. Fill in the PR template.
 

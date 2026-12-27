@@ -2,9 +2,9 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Skills](https://img.shields.io/badge/skills-2648-blue.svg)](skills/)
+[![Skills](https://img.shields.io/badge/skills-3467-blue.svg)](skills/)
 [![Originals](https://img.shields.io/badge/originals-907-green.svg)](skills/)
-[![Curated imports](https://img.shields.io/badge/curated_imports-1749-orange.svg)](skills-imported/)
+[![Curated imports](https://img.shields.io/badge/curated_imports-2560-orange.svg)](skills-imported/)
 [![Website](https://img.shields.io/badge/website-live-success.svg)](https://aicodedecode.github.io/awesome-muse-skills/)
 [![GitHub stars](https://img.shields.io/github/stars/aicodedecode/awesome-muse-skills?style=social)](https://github.com/aicodedecode/awesome-muse-skills/stargazers)
 
@@ -64,7 +64,7 @@ Browse the curated directory with copy-ready install commands at [museaicodes.co
 | analytics | 1 | Product analytics with Google Analytics 4 |
 | business-marketing | 50 | Marketing & business playbooks — SEO, content, growth, sales, PR, finance |
 | career | 21 | Career tooling — resumes, interviews, negotiation, leadership |
-| creative-design | 33 | Design practice — UI/UX, brand, typography, illustration, handoff |
+| creative-design | 35 | Design practice — UI/UX, brand, typography, illustration, handoff |
 | curviate | 9 | SaaS platform operations — onboarding, APIs, automations, analytics (vendor-neutral) |
 | database | 13 | Databases — SQL/NoSQL modeling, tuning, ORMs, MCP access patterns |
 | development | 206 | Software engineering — languages, frontend, backend, DevOps, data/AI, practices |
@@ -95,7 +95,7 @@ Every skill is an original work: `skills/<name>/SKILL.md` with `name`, `descript
 
 ## Curated imports — 2,560 skills from the ecosystem
 
-Alongside the originals, this repo republishes **2,560 curated third-party skills** in [`skills-imported/`](skills-imported/), with per-skill attribution (source repo + license) in [`skills-imported.json`](skills-imported.json) and on every skill's page on the website. Every import was individually safety-scanned (no exfiltration, no installers, no prompt-injection payloads); permissive licenses (MIT / Apache-2.0) are preserved per skill.
+Alongside the originals, this repo republishes **2,560 curated third-party skills** in [`skills-imported/`](skills-imported/), with per-skill attribution (source repo + license) in [`skills-imported.json`](skills-imported.json) and on every skill's page on the website. Imports keep their original text, which for many skills includes executable helper scripts (898 code files across the imports at last scan) and, in a small number of cases, installer instructions. Treat an import like any third-party code: read it before use, and run `python3 scripts/safety-scan.py` to see the current installer and credential-path flags. Where a license could be determined it is recorded per skill in `skills-imported.json`; entries with no recorded license need a check against the source before reuse.
 
 Notable sources include [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) (264 role-based skills — sales, finance, legal, marketing, data, engineering and more — adapted for Muse AI), [affaan-m/ECC](https://github.com/affaan-m/ECC) (design taste, video, content, research, build quality), [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (frontend design commands + craft floor), [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) (AI media generation), [emilkowalski/skills](https://github.com/emilkowalski/skills) (animation & UI craft), [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills), [openai/skills](https://github.com/openai/skills), and hundreds more open-source collections. Where the original source couldn't be determined from the skill file, the entry is marked as a curated import — the full original text is preserved so you can trace it.
 

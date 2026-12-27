@@ -9,7 +9,7 @@ export default function SkillCard({
   basePath?: string;
 }) {
   return (
-    <Link href={`${basePath}/${skill.name}`} className="skill-card">
+    <Link href={`${basePath}/${skill.slug || skill.name}`} className="skill-card">
       <span className="skill-tag">{skill.category}</span>
       <h3>{skill.name}</h3>
       <p>{skill.description}</p>

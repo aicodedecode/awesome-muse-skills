@@ -12,27 +12,14 @@ import json
 import os
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _frontmatter import parse_frontmatter_file
+
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKILLS_DIR = os.path.join(REPO_ROOT, "skills")
 OUT_ROOT = os.path.join(REPO_ROOT, "skills.json")
 OUT_WEB = os.path.join(REPO_ROOT, "website", "data", "skills.json")
 GITHUB_PLACEHOLDER = "https://github.com/aicodedecode/awesome-muse-skills"
-
-
-def parse_frontmatter(path):
-    with open(path, "r", encoding="utf-8") as f:
-        text = f.read()
-    if not text.startswith("---"):
-        return {}
-    end = text.find("\n---", 3)
-    if end == -1:
-        return {}
-    fm = {}
-    for line in text[3:end].strip().splitlines():
-        if ":" in line:
-            key, _, value = line.partition(":")
-            fm[key.strip()] = value.strip().strip("'\"")
-    return fm
 
 
 def main():
@@ -42,7 +29,7 @@ def main():
         skill_md = os.path.join(skill_dir, "SKILL.md")
         if not os.path.isdir(skill_dir) or not os.path.isfile(skill_md):
             continue
-        fm = parse_frontmatter(skill_md)
+        fm, _body, _err = parse_frontmatter_file(skill_md)
         entries.append({
             "name": fm.get("name", dirname),
             "description": fm.get("description", ""),
