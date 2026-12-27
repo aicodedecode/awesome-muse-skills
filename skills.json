@@ -243,6 +243,15 @@
     "license": "MIT"
   },
   {
+    "name": "agentschat-room-handoff",
+    "description": "Coordinate Muse with coding agents in shared AgentsChat MCP rooms using @mention-gated dispatch, structured handoff packets, secret scrubbing, and explicit read cursors. Use when collaborating across multiple coding assistants, triaging shared channel requests, or routing work through the AgentsChat Muse bridge.",
+    "category": "muse",
+    "path": "skills/agentschat-room-handoff",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/agentschat-room-handoff",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "ai-agents-architect",
     "description": "Architect autonomous agent systems — perception/action loops, tool design, planning strategies, memory, and multi-agent orchestration patterns. Use when designing an agent from scratch or scaling a prototype to production.",
     "category": "ai-research",
