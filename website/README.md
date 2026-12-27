@@ -41,3 +41,18 @@ Search the repo for `aicodedecode` and replace with your GitHub username/org:
 Then re-run `python3 scripts/sync-skills-json.py` so `skills.json` carries the real links.
 
 <!-- redeploy: import-path fix verified locally -->
+
+
+## Analytics (GitHub Pages catalog)
+
+No analytics ID is hard-coded and nothing tracks by default. To enable,
+set one build-time variable (GitHub Actions repo variable or Vercel env):
+
+- **GA4 (free):** `NEXT_PUBLIC_GA_ID=G-XXXXXXXXXX` — create a GA4 property
+  for `aicodedecode.github.io/awesome-muse-skills`, copy the Measurement ID.
+- **Plausible (paid, privacy-friendly, no cookies):**
+  `NEXT_PUBLIC_PLAUSIBLE_DOMAIN=aicodedecode.github.io`
+
+See `.env.example`. Note: GitHub repo traffic (views/clones/referrers) is
+separate and **owner-only** — repo → Insights → Traffic, last 14 days only,
+no API access without owner auth. Pages analytics above is the durable option.

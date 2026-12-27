@@ -36,6 +36,23 @@ Thanks for helping grow the catalog! Please follow these steps so every skill st
 - New skill ideas you won't write yourself: open an issue using the **Skill request** template.
 - Website changes: keep the site dependency-light and static-exportable (`next build` must succeed with `output: 'export'`).
 
+## Good first issues
+
+New contributors welcome — good first contributions:
+
+- **Fix a typo or broken link** in any `SKILL.md` or the README.
+- **Improve a description** so its trigger ("Use when…") is clearer.
+- **Add an example prompt** to an existing skill.
+- **Write a small original skill** in a category with few entries (see the
+  category table in the README) — docs-only, following the format above.
+- **Report a safety concern** with the exact file path (see SECURITY.md).
+
+Look for the
+[`good first issue`](https://github.com/aicodedecode/awesome-muse-skills/labels/good%20first%20issue)
+label, or open an issue proposing one of the above. Run
+`python3 scripts/validate.py` and `python3 scripts/audit-safety.py` before
+opening your PR — both must pass.
+
 ## Review process
 
 Maintainers check every PR for: valid frontmatter, validator passing, safety rules, genuine usefulness, and no duplication of an existing skill (by content, not just name). Be patient — thorough review is the point of this catalog.

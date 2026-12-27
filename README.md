@@ -2,10 +2,11 @@
 
 # Awesome Muse Skills
 
-**A skill for everything you ask of Muse.**
+**Built for Muse. Useful anywhere skills are supported.**
 
-950 original agent skills + 2,535 curated imports = **3,485 skills** for Meta's Muse
-personal assistant. Search the catalog, open any `SKILL.md`, copy it into chat — free.
+950 original agent skills + 2,535 curated imports = **3,485 skills**, Muse-first and
+written in portable `SKILL.md` format for other compatible agents. Search the catalog,
+open any `SKILL.md`, copy it into chat — free. **v1.0.0** · [Changelog](CHANGELOG.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -24,6 +25,10 @@ personal assistant. Search the catalog, open any `SKILL.md`, copy it into chat �
 **[⭐ Star this repo](https://github.com/aicodedecode/awesome-muse-skills)** ·
 **[♥ Sponsor on GitHub](https://github.com/sponsors/aicodedecode)** ·
 **[🤝 museaicodes.com](https://www.museaicodes.com?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-skills)**
+
+> **♥ Support:** [Sponsor on GitHub](https://github.com/sponsors/aicodedecode) (goal $1,000/mo) · [Featured partner $150/mo](#support--sponsorship) · ⭐ star & share.
+>
+> **🛡️ Safety:** originals are docs-only markdown; imports are pinned, attributed snapshots — 25 attack-execution imports removed 2026-12-27. Read any skill before installing. [SECURITY.md](SECURITY.md)
 
 ![Awesome Muse Skills catalog demo — search, open a skill, copy the SKILL.md](assets/catalog-demo.gif)
 
@@ -56,7 +61,8 @@ Follow: [LinkedIn](https://www.linkedin.com/in/abhit-tomar-146a23290) ·
 
 ## Contents
 
-- [What are Muse skills?](#what-are-muse-skills)
+- [What are Muse skills?](#what-are-muse-skills) · [Compatibility](#compatibility--honest-labels)
+- [Contributors](#contributors) · [Changelog](CHANGELOG.md) · [Cite this project](CITATION.cff)
 - [Quickstart](#quickstart) · [Install with skills.sh](#install-with-skillssh)
 - [Catalog — 950 originals, 36 categories](#catalog) · [Featured & new skills](#featured--new-skills)
 - [Curated imports — 2,535](#curated-imports--2535-skills-from-the-ecosystem)
@@ -68,6 +74,21 @@ Follow: [LinkedIn](https://www.linkedin.com/in/abhit-tomar-146a23290) ·
 ## What are Muse skills?
 
 A skill is a portable markdown file (`SKILL.md`) that teaches an AI assistant a reusable workflow: when to trigger it, what steps to follow, and what good output looks like. Skills use the open Agent Skills format — YAML frontmatter (`name` + `description`) followed by markdown instructions — so the same skill works across assistants that support the format, including Meta's Muse.
+
+## Compatibility — honest labels
+
+Muse-first, portable second. We only claim what we can support:
+
+| Agent / tool | Status | How to use |
+|---|---|---|
+| Meta Muse | **Primary** | Paste `SKILL.md` into chat (see Quickstart) |
+| Claude Code, Cursor, Codex, Gemini CLI, Antigravity | **Format-compatible** via skills.sh | `npx skills add aicodedecode/awesome-muse-skills --skill <name>` |
+| Other SKILL.md agents | **Manual copy** | Copy the folder / file where your tool expects skills |
+| Anything else | **Not yet tested** | Read first; adapt triggers and tool names |
+
+"Format-compatible" means the open Agent Skills format installs there — it is not a
+guarantee every skill's workflow fits every agent. Muse-specific skills say so in
+their description.
 
 ## Quickstart
 
@@ -199,6 +220,28 @@ Collections worth knowing that are **not** copied here (linked for reference):
 - [x] Curated imports — third-party skills republished with attribution (1,485 done 2026-09-27; +264 from `anthropics/knowledge-work-plugins` done 2026-10-10; +825 from VoltAgent/awesome-agent-skills sources done 2026-12-05; 25 attack-execution imports removed in the 2026-12-27 safety audit, leaving 2,535)
 - The [website catalog](https://aicodedecode.github.io/awesome-muse-skills/) — browse, search, and preview skills online (live)
 - Community submissions — see [CONTRIBUTING.md](CONTRIBUTING.md)
+
+## Contributors
+
+Top contributors by commits on `main` (2026-12-27, merge commits included) — thank you:
+
+| Contributor | Commits |
+|---|---:|
+| aicodedecode (maintainer) | 42 |
+| 小羊 | 15 |
+| wobuliangren | 13 |
+| Muse | 8 |
+| Jonathan Cruzate | 7 |
+| lis022892-dot | 5 |
+| Abhit tomar | 4 |
+| oaze-aigc · foxxwaldo · Saganaki77 | 3 each |
+| Velu Murugan | 2 |
+
+Plus every author of the 28 community PRs merged 2026-12-27 (42 skills) and the
+upstream authors of curated imports, credited per skill in `skills-imported.json`.
+Full list: [GitHub contributors](https://github.com/aicodedecode/awesome-muse-skills/graphs/contributors).
+New here? Start with a [good first issue](https://github.com/aicodedecode/awesome-muse-skills/labels/good%20first%20issue)
+— see [CONTRIBUTING.md](CONTRIBUTING.md#good-first-issues).
 
 ## Contributing
 

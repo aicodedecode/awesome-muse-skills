@@ -2,6 +2,7 @@ import { BP } from '../lib/basePath';
 import type { Metadata } from 'next';
 import { Inter, Fraunces } from 'next/font/google';
 import './globals.css';
+import Analytics from './components/Analytics';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-body' });
 const fraunces = Fraunces({
@@ -11,17 +12,17 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://aimuse-rho.vercel.app/'),
+  metadataBase: new URL('https://aicodedecode.github.io/awesome-muse-skills/'),
   title: {
-    default: 'Awesome Muse Skills — 3,467 agent skills for Meta’s Muse',
+    default: 'Awesome Muse Skills — 3,485 agent skills for Meta’s Muse',
     template: '%s · Awesome Muse Skills',
   },
   description:
-    'A community catalog of 3,467 agent skills for Meta’s Muse personal assistant — 907 originals written from scratch plus 2,560 curated open-source imports. Browse, search, and use them in seconds. Free and open source (MIT).',
+    'A community catalog of 3,485 Muse-first agent skills in portable SKILL.md format — 950 originals written from scratch plus 2,535 curated open-source imports. Browse, search, and use them in seconds. Free and open source (MIT).',
   openGraph: {
     title: 'Awesome Muse Skills',
     description:
-      '3,467 agent skills for Meta’s Muse — browse, search, read the full skill on the site, copy it, and paste it into chat.',
+      '3,485 agent skills for Meta’s Muse — browse, search, read the full skill on the site, copy it, and paste it into chat.',
     type: 'website',
   },
 };
@@ -55,6 +56,13 @@ export default function RootLayout({
               <a href={`${BP}/#how`}>How it works</a>
               <a href={`${BP}/#faq`}>FAQ</a>
               <a
+                href="https://github.com/sponsors/aicodedecode"
+                target="_blank"
+                rel="noreferrer"
+              >
+                ♥ Sponsor
+              </a>
+              <a
                 href={REPO}
                 target="_blank"
                 rel="noreferrer"
@@ -65,6 +73,7 @@ export default function RootLayout({
             </nav>
           </div>
         </header>
+        <Analytics />
         <main>{children}</main>
         <footer>
           <div className="container">
@@ -78,9 +87,9 @@ export default function RootLayout({
                 </a>
                 <p>
                   A community catalog of agent skills for Meta&rsquo;s Muse
-                  personal assistant. 907 skills written from scratch, plus
-                  2,560 curated open-source imports republished with
-                  attribution. Free and open source under the MIT license.
+                  personal assistant. 950 skills written from scratch, plus
+                  2,535 curated open-source imports republished with
+                  attribution. Free and open source under the MIT license. Built by Abhit Tomar, founder of museaicodes.com.
                 </p>
               </div>
               <nav className="foot-links" aria-label="Footer">
@@ -89,6 +98,12 @@ export default function RootLayout({
                 <a href={`${BP}/#faq`}>FAQ</a>
                 <a href={REPO} target="_blank" rel="noreferrer">
                   GitHub
+                </a>
+                <a href="https://github.com/sponsors/aicodedecode" target="_blank" rel="noreferrer">
+                  ♥ Sponsor
+                </a>
+                <a href="https://www.museaicodes.com" target="_blank" rel="noreferrer">
+                  museaicodes.com
                 </a>
               </nav>
               <p className="foot-note">

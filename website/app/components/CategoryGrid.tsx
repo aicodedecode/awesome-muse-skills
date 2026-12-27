@@ -46,7 +46,7 @@ export default function CategoryGrid() {
         <Reveal>
           <div className="section-head">
             <div className="section-kicker">Browse</div>
-            <h2 className="section-title">31 categories, zero filler</h2>
+            <h2 className="section-title">36 categories, zero filler</h2>
             <p className="section-sub">
               Every skill was written from scratch for this catalog — no
               copied text, no thin wrappers. Pick a lane.

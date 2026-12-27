@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this catalog in your work, please cite it as below."
+title: "Awesome Muse Skills"
+abstract: "A Muse-first catalog of 950 original agent skills plus 2,535 curated, attributed imports in portable SKILL.md format, safety-audited and free to use."
+type: software
+authors:
+  - family-names: "Tomar"
+    given-names: "Abhit"
+    affiliation: "museaicodes.com"
+version: "1.0.0"
+date-released: "2026-12-27"
+url: "https://github.com/aicodedecode/awesome-muse-skills"
+repository-code: "https://github.com/aicodedecode/awesome-muse-skills"
+license: MIT
+keywords:
+  - agent skills
+  - SKILL.md
+  - Meta Muse
+  - AI agents

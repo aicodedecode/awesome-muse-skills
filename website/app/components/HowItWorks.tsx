@@ -3,7 +3,7 @@ import Reveal from './Reveal';
 const STEPS = [
   {
     title: 'Pick a skill',
-    body: 'Browse 3,467 skills across two collections — 907 originals written from scratch, plus 2,560 curated open-source imports. Each one is a single SKILL.md file.',
+    body: 'Browse 3,485 skills across two collections — 950 originals written from scratch, plus 2,535 curated open-source imports. Each one is a single SKILL.md file.',
   },
   {
     title: 'Copy the source',

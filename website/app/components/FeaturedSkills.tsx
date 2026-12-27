@@ -3,13 +3,13 @@ import SkillCard from './SkillCard';
 import { getSkill } from '../../lib/skills';
 
 const FEATURED = [
+  'threejs-for-the-web',
   'getting-started-with-muse-skills',
   'calendar-pro-guide',
   'pr-specialist',
   'laravel-pro',
   'video-marketer',
-  'astrometry-basics',
-];
+  ];
 
 export default function FeaturedSkills() {
   const skills = FEATURED.map(getSkill).filter((s) => s !== undefined);

@@ -71,10 +71,10 @@ export default function Stats() {
     <div className="container" style={{ paddingBottom: '1rem' }}>
       <Reveal>
         <div className="stats" ref={ref}>
-          <Stat num={2648} label="total skills" start={start} accent />
-          <Stat num={907} label="original skills" start={start} />
-          <Stat num={1749} label="curated imports" start={start} />
-          <Stat num={31} label="original categories" start={start} />
+          <Stat num={3485} label="total skills" start={start} accent />
+          <Stat num={950} label="original skills" start={start} />
+          <Stat num={2535} label="curated imports" start={start} />
+          <Stat num={36} label="original categories" start={start} />
         </div>
       </Reveal>
     </div>
