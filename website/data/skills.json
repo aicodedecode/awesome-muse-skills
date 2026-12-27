@@ -3789,6 +3789,15 @@
     "license": "MIT"
   },
   {
+    "name": "lab-result-interpreter",
+    "description": "Interpret routine clinical lab panels with SI and US conventional unit conversions (HbA1c/eAG, Sampson-NIH 2020 LDL-C, CKD-EPI 2021 eGFR, FIB-4, HOMA-IR/TyG, TSH/FT4, and CBC/ANC). Use when a user shares blood-test numbers and wants plain-language educational explanation, unit conversion, or validated scoring formulas.",
+    "category": "scientific",
+    "path": "skills/lab-result-interpreter",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/lab-result-interpreter",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "landing-page-designer",
     "description": "Design high-converting landing pages with message hierarchy, social proof, and CTA optimization.",
     "category": "creative-design",
