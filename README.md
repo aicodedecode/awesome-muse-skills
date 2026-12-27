@@ -54,7 +54,7 @@ Follow: [LinkedIn](https://www.linkedin.com/in/abhit-tomar-146a23290) ·
 
 - [What are Muse skills?](#what-are-muse-skills)
 - [Quickstart](#quickstart) · [Install with skills.sh](#install-with-skillssh)
-- [Catalog — 950 originals, 36 categories](#catalog)
+- [Catalog — 950 originals, 36 categories](#catalog) · [Featured & new skills](#featured--new-skills)
 - [Curated imports — 2,535](#curated-imports--2535-skills-from-the-ecosystem)
 - [Safety](#safety--read-this-before-installing-anything)
 - [Support & sponsorship](#support--sponsorship)
@@ -95,6 +95,25 @@ Browse the curated directory with copy-ready install commands at [museaicodes.co
 ## Catalog
 
 **950 original skills across 36 categories.** Browse and search them all on the [website catalog](https://aicodedecode.github.io/awesome-muse-skills/) — the table below is a category-level summary.
+
+### Featured & new skills
+
+Newest additions and community highlights (December 2026) — install any of them with
+`npx skills add aicodedecode/awesome-muse-skills --skill <name>`:
+
+| Skill | What it does |
+|---|---|
+| [`threejs-for-the-web`](skills/threejs-for-the-web/SKILL.md) ⭐ new | General-purpose Three.js beyond games — website heroes, product viewers/configurators, data visualization, maps and globes, education simulations, dashboards and scrollytelling. Scene architecture, glTF pipeline, lighting/materials, custom shaders, React Three Fiber + Next.js, performance budgets, mobile fallbacks and accessibility |
+| [`skill-first-router`](skills/skill-first-router/SKILL.md) | Routes every task to a matching skill before work starts — capability intake, local-first search, safety vetting, mid-task rerouting |
+| [`muse-memory`](skills/muse-memory/SKILL.md) | Search, cite, audit and lint Muse's native Markdown memories (`MEMORY.md`, daily notes, people pages) |
+| [`skill-catalog-health-check`](skills/skill-catalog-health-check/SKILL.md) | Audits a `SKILL.md` catalog and its indexes for drift, identity collisions, attribution gaps and safety-surface mismatches |
+| [`browser-game-prototype`](skills/browser-game-prototype/SKILL.md) | Turns a game idea into a playable single-file HTML5 prototype |
+| [`github-profile-diy`](skills/github-profile-diy/SKILL.md) | DIY GitHub profile — animated avatar GIF, typing SVG, badges, stats cards, contribution snake |
+| [`chess-analyzer`](skills/chess-analyzer/SKILL.md) | Photograph a handwritten chess scoresheet, get a Stockfish review with kid-friendly coaching |
+| [`salon-no-show-deposit`](skills/salon-no-show-deposit/SKILL.md) | Calculates yearly no-show losses for salons/clinics and drafts a warm deposit policy |
+| [`study-planner`](skills/study-planner/SKILL.md) | Weekly study plans with spaced repetition, revision plans and exam timetables |
+
+Plus 42 community skills merged from 28 contributor PRs in December 2026 — thank you to every contributor. ♥ [Sponsor the project](https://github.com/sponsors/aicodedecode) to keep the catalog reviewed and growing.
 
 | Category | Skills | Scope |
 |---|---|---|
