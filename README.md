@@ -6,7 +6,7 @@
 
 950 original agent skills + 2,535 curated imports = **3,485 skills**, Muse-first and
 written in portable `SKILL.md` format for other compatible agents. Search the catalog,
-open any `SKILL.md`, copy it into chat — free. **v1.0.0** · [Changelog](CHANGELOG.md)
+open any `SKILL.md`, copy it into chat — free. **v1.0.0** ·
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
