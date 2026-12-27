@@ -144,7 +144,48 @@ Ways to support us financially:
 - **Buy a featured placement** — pin your Muse referral code at the top of the museaicodes.com codes board: [$5/week](https://rzp.io/rzp/JuTRXEl), [$15/month](https://rzp.io/rzp/Museaicode1month), or [$30 until 30 redemptions or 60 days](https://rzp.io/rzp/CkDs8gC). Details: [museaicodes.com/pricing](https://www.museaicodes.com/pricing).
 - **Star and share** — free, and genuinely helps: stars are how new users discover the catalog.
 
+
+**Sponsor tiers** (monthly, via email enquiry above until GitHub Sponsors is live):
+
+| Tier | Price | What you get |
+|---|---|---|
+| Supporter | $10/mo | Name listed in this README |
+| Sponsor | $50/mo | Logo/name in README + museaicodes.com footer mention |
+| Featured partner | $150/mo | README + site placement, one featured code slot included |
+
 GitHub Sponsors enrollment is in progress; until it is live, the options above are the working routes. Every contribution goes to hosting, review time, and new skills — thank you.
+
+## More from museaicodes.com
+
+Free resources from the sister site — no signup needed:
+
+- 🎟️ **[Muse referral codes](https://www.museaicodes.com/codes?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-skills)** — community board of working invite codes, checked and deduped. Featured placement: [pricing](https://www.museaicodes.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-skills).
+- 💼 **[Muse & AI jobs](https://www.museaicodes.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-skills)** — live roles from companies hiring for Muse and AI-agent skills.
+- 🧰 **[15 specialist kits](https://www.museaicodes.com/prompts/specialist-kits?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-skills)** — ready-made Muse setups for founders, creators, developers, students and more.
+- ▶️ **[80 task starters](https://www.museaicodes.com/prompts/task-starters?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-skills)** — copy-paste first tasks, by category.
+- 🪝 **[50 Muse hooks](https://www.museaicodes.com/prompts/muse-hooks?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-skills)** — original first lines for reels, X, LinkedIn and website headings.
+- 🎨 **[Image & video prompts](https://www.museaicodes.com/prompts/muse-image-video-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-skills)** — 40 original prompts with copy buttons.
+- 📚 **[Guides](https://www.museaicodes.com/guides?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-skills)** — pricing, availability by country, setup and troubleshooting, kept current.
+
+**Install any skill in this repo:**
+
+```bash
+npx skills add aicodedecode/awesome-muse-skills --skill threejs-for-the-web
+```
+
+⭐ **Star this repo** and follow [@aicodedecode](https://github.com/aicodedecode) so new skills reach you. Daily AI news: [Telegram @museaicode](https://t.me/museaicode) · [Instagram @museaicodes](https://www.instagram.com/museaicodes).
+
+## Projects by the founder
+
+Built and maintained by **[Abhit Tomar](https://www.linkedin.com/in/abhit-tomar-146a23290)** — founder & developer ([portfolio](https://aicodedecode.github.io/portfolio/)).
+
+- **[museaicodes.com](https://www.museaicodes.com?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-skills)** — independent guide hub for Meta's Muse AI: guides, codes, jobs, kits and daily news.
+- **[ProfitAI.in](https://profitai.in)** — practical AI tools for business and creators.
+- **[EditPDF](https://editpdf.profitai.in)** — free in-browser PDF editor, nothing uploaded.
+- **[Dayfolio](https://play.google.com/store/apps/details?id=com.profitai.dayfolios)** — offline-first daily planner/journal app for Android.
+- **[FogClear (FogSight)](https://aicodedecode.github.io/fogclear/)** — real-time on-device fog and low-light camera enhancement in the browser ([source](https://github.com/aicodedecode/fogclear)).
+
+Follow along: [LinkedIn](https://www.linkedin.com/in/abhit-tomar-146a23290) · [Telegram](https://t.me/museaicode) · [Instagram @museaicodes](https://www.instagram.com/museaicodes) · [GitHub @aicodedecode](https://github.com/aicodedecode)
 
 ## Disclaimer
 
