@@ -2,16 +2,18 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Skills](https://img.shields.io/badge/skills-3443-blue.svg)](skills/)
-[![Originals](https://img.shields.io/badge/originals-908-green.svg)](skills/)
+[![Skills](https://img.shields.io/badge/skills-3485-blue.svg)](skills/)
+[![Originals](https://img.shields.io/badge/originals-950-green.svg)](skills/)
 [![Curated imports](https://img.shields.io/badge/curated_imports-2535-orange.svg)](skills-imported/)
 [![Website](https://img.shields.io/badge/website-live-success.svg)](https://aicodedecode.github.io/awesome-muse-skills/)
 [![GitHub stars](https://img.shields.io/github/stars/aicodedecode/awesome-muse-skills?style=social)](https://github.com/aicodedecode/awesome-muse-skills/stargazers)
 
-A community catalog of **agent skills for Meta's Muse** personal assistant — **908 original skills** written from scratch, plus **2,535 curated imports**: open-source skills from across GitHub, republished here with attribution and mechanically safety-audited (see [SECURITY.md](SECURITY.md) for method, date, and limits). Free to use.
+A community catalog of **agent skills for Meta's Muse** personal assistant — **950 original skills** written from scratch, plus **2,535 curated imports**: open-source skills from across GitHub, republished here with attribution and mechanically safety-audited (see [SECURITY.md](SECURITY.md) for method, date, and limits). Free to use.
 
-🌐 **Browse it live: [aicodedecode.github.io/awesome-muse-skills](https://aicodedecode.github.io/awesome-muse-skills/)** — search all 3,443 skills, read any `SKILL.md` in full, and copy it with one tap.
+🌐 **Browse it live: [aicodedecode.github.io/awesome-muse-skills](https://aicodedecode.github.io/awesome-muse-skills/)** — search all 3,485 skills, read any `SKILL.md` in full, and copy it with one tap.
 
+> 🙏 **Thank you to our contributors** — 28 community PRs merged on 2026-12-27 after safety recheck. Sponsor maintenance at [github.com/sponsors/aicodedecode](https://github.com/sponsors/aicodedecode).
+>
 > ⭐ **If this project helps you, please star it** — stars are the simplest way to support the project and help others discover it.
 
 > 🤝 **Sister project: [museaicodes.com](https://museaicodes.com)** — the guide hub for Meta's Muse AI (guides, comparisons, tools). New users can redeem a referral code toward a promotional token offer (up to 1 billion tokens; eligibility and amounts vary — confirm current terms in the app).
@@ -55,41 +57,47 @@ Browse the curated directory with copy-ready install commands at [museaicodes.co
 
 ## Catalog
 
-**908 original skills across 31 categories.** Browse and search them all on the [website catalog](https://aicodedecode.github.io/awesome-muse-skills/) — the table below is a category-level summary.
+**950 original skills across 36 categories.** Browse and search them all on the [website catalog](https://aicodedecode.github.io/awesome-muse-skills/) — the table below is a category-level summary.
 
 | Category | Skills | Scope |
 |---|---|---|
-| ai-maestro | 6 | Agent fleet management — planning, memory search, agent messaging, docs search, code-graph query |
-| ai-research | 145 | LLM & agent R&D — frameworks, RAG, evals, alignment, model and inference-provider guides |
+| ai-maestro | 7 | Agent fleet management — planning, memory search, agent messaging, docs search, code-graph query |
+| ai-research | 146 | LLM & agent R&D — frameworks, RAG, evals, alignment, model and inference-provider guides |
 | analytics | 1 | Product analytics with Google Analytics 4 |
-| business-marketing | 50 | Marketing & business playbooks — SEO, content, growth, sales, PR, finance |
+| business-marketing | 51 | Marketing & business playbooks — SEO, content, growth, sales, PR, finance |
 | career | 21 | Career tooling — resumes, interviews, negotiation, leadership |
-| creative-design | 33 | Design practice — UI/UX, brand, typography, illustration, handoff |
+| creative-design | 37 | Design practice — UI/UX, brand, typography, illustration, handoff |
 | curviate | 9 | SaaS platform operations — onboarding, APIs, automations, analytics (vendor-neutral) |
 | database | 13 | Databases — SQL/NoSQL modeling, tuning, ORMs, MCP access patterns |
-| development | 207 | Software engineering — languages, frontend, backend, DevOps, data/AI, practices |
+| development | 213 | Software engineering — languages, frontend, backend, DevOps, data/AI, practices |
 | document-processing | 18 | Document workflows — PDF, Office formats, OCR, parsing, translation |
 | doordash | 5 | On-demand delivery & ordering platform patterns (vendor-neutral) |
-| enterprise-communication | 33 | Team communication — chat, email, SMS, meetings, webinars, incident comms |
-| everyday-assistant | 14 | Everyday life with a personal AI assistant — briefings, inbox, calendar, travel, meals, habits, reviews |
+| enterprise-communication | 34 | Team communication — chat, email, SMS, meetings, webinars, incident comms |
+| everyday-assistant | 20 | Everyday life with a personal AI assistant — briefings, inbox, calendar, travel, meals, habits, reviews |
 | git | 3 | Git mastery — branching, commit messages, worktrees |
 | marketing | 1 | Ethical social-media scraping patterns |
-| media | 5 | Media processing — image, video, audio, FFmpeg, Pillow |
-| muse | 1 | Muse-specific — getting started with skills on Meta's Muse assistant |
+| media | 9 | Media processing — image, video, audio, FFmpeg, Pillow |
+| muse | 5 | Muse-specific — getting started with skills on Meta's Muse assistant |
 | open-banking-io | 1 | Open-banking concepts — AIS/PIS flows, consent, PSD2 |
 | operations | 6 | SRE & operations — SLOs, incidents, on-call, runbooks, chaos engineering |
 | pocketbase | 6 | PocketBase backend — auth, realtime, migrations, hooks, deploy |
-| productivity | 53 | Productivity systems — notes, tasks, focus, OS tooling, workspaces |
+| productivity | 56 | Productivity systems — notes, tasks, focus, OS tooling, workspaces |
 | railway | 12 | PaaS deployment patterns — deploys, managed data, networking, cost control (vendor-neutral) |
 | scientific | 135 | Scientific computing — life sciences, physical sciences, research communication |
-| security | 50 | App & infra security — AppSec, SOC, identity, network, GRC (defensive framing) |
+| security | 51 | App & infra security — AppSec, SOC, identity, network, GRC (defensive framing) |
 | sentry | 6 | Application observability — error tracking, performance, alerts, releases (vendor-neutral) |
-| sports | 1 | Statistical sports match-prediction methodology |
+| sports | 2 | Statistical sports match-prediction methodology |
 | utilities | 12 | Everyday utilities — QR, regex, JSON, UUID, cron, diff |
-| video | 4 | Video workflows — editing, screen recording, subtitles, thumbnails |
+| video | 7 | Video workflows — editing, screen recording, subtitles, thumbnails |
 | web-data | 5 | Web data extraction — scraping, browser automation, SERP APIs |
 | web-development | 30 | Modern web development — frameworks, UI, auth, performance, accessibility |
-| workflow-automation | 20 | Automation — n8n, GitHub Actions, GitOps, platform APIs, skill curation |
+| workflow-automation | 22 | Automation — n8n, GitHub Actions, GitOps, platform APIs, skill curation |
+
+| audio | 1 | Audio cleanup and loudness |
+| design | 2 | Design direction and visual craft |
+| education | 1 | Study and learning systems |
+| genealogy | 1 | Genealogy research methodology |
+| research | 1 | Research and proof workflows |
 
 Every skill is an original work: `skills/<name>/SKILL.md` with `name`, `description`, and `category` frontmatter, validated by `scripts/validate.py`. The machine-readable index is [`skills.json`](skills.json).
 

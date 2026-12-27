@@ -162,6 +162,15 @@
     "license": "MIT"
   },
   {
+    "name": "agent-swarm",
+    "description": "Decide and execute complex work with an internal swarm of eleven specialized subagent faculties (attention, executive planning, provenance, adversarial audit, metacognition, system health, procedure, construction, expression, social reading, and self-revision) behind a calibrated routing gate with instinct, activate, and escalate exits. Use when a task involves real decisions, tradeoffs, ambiguity, architecture options, or multi-step plans that must end in same-turn execution and verification, not for single-step reversible tasks, direct orders, or settled standing rules.",
+    "category": "ai-maestro",
+    "path": "skills/agent-swarm",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/agent-swarm",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "agent-tool-builder",
     "description": "Design tools for AI agents — clean function interfaces, typed schemas, informative errors, idempotency, and tool documentation. Use when giving an agent new capabilities or fixing flaky tool use.",
     "category": "ai-research",
@@ -293,6 +302,15 @@
     "category": "ai-research",
     "path": "skills/ai-sdk-ui",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/ai-sdk-ui",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "ai-street-photography",
+    "description": "Generate realistic AI street portraits and photos in Muse — iPhone raw-camera look, makeup-on-skin flaw texture, natural light and lived-in scenes, with an anti-AI-look checklist and a cosplay-preview variant that keeps face, features and pose unchanged. 触发词「帮我生成街拍」。Use when the user wants realistic street photography, portraits, 小红书-style photos, or cosplay outfit previews from a reference photo.",
+    "category": "creative-design",
+    "path": "skills/ai-street-photography",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/ai-street-photography",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -464,6 +482,15 @@
     "category": "scientific",
     "path": "skills/atmospheric-chemistry-basics",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/atmospheric-chemistry-basics",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "audio-cleanup-loudness",
+    "description": "Clean phone-recorded voiceover and mix it with music at a measured loudness (−14 LUFS) with safe true peak, in the right processing order. Use when cleaning voiceover or mixing music for a reel, podcast, or video.",
+    "category": "audio",
+    "path": "skills/audio-cleanup-loudness",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/audio-cleanup-loudness",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -774,6 +801,15 @@
     "license": "MIT"
   },
   {
+    "name": "browser-game-prototype",
+    "description": "Build a playable single-file HTML5 browser game prototype from an idea. Use when the user wants to prototype a game mechanic, make a mini game, turn a UI mockup into something playable, or test whether a game idea is fun. Produces a local file first; publishing is optional and only on request.",
+    "category": "development",
+    "path": "skills/browser-game-prototype",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/browser-game-prototype",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "budget-checkin",
     "description": "Run a monthly money check-in with an AI assistant: categorize spending, spot leaks, set one savings target, and view it through the 50/30/20 lens — judgment-free. Use once a month to stay aware of where your money goes. General educational information, not financial advice.",
     "category": "everyday-assistant",
@@ -797,6 +833,15 @@
     "category": "security",
     "path": "skills/bug-bounty-hunter",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/bug-bounty-hunter",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "building-apps-in-ai-studio",
+    "description": "Build apps in Google AI Studio's Build mode: pick the right platform (web or native Android), compile inside AI Studio, get a finished app out (including the APK copy trick), and finish an existing app by importing its source from GitHub. Use when the user wants to build, compile, export, or continue an app in AI Studio.",
+    "category": "development",
+    "path": "skills/building-apps-in-ai-studio",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/building-apps-in-ai-studio",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -923,6 +968,15 @@
     "category": "career",
     "path": "skills/career-pivot-planner",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/career-pivot-planner",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "carousel-director",
+    "description": "Build a vertical photo carousel (1080×1350) with visual narrative: a cover that stops the scroll, wide/close alternation, text on the cover only or by intent, and an echoing closer. Use when building an Instagram-style photo carousel from a set of photos.",
+    "category": "design",
+    "path": "skills/carousel-director",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/carousel-director",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -1080,6 +1134,15 @@
     "license": "MIT"
   },
   {
+    "name": "chess-analyzer",
+    "description": "Install and use Chess Analyzer, an app that photographs handwritten chess scoresheets, recognizes the moves with a vision model, and produces a Stockfish game review with kid-friendly coaching. Use when a user wants to scan or transcribe a paper scoresheet from a scholastic or club tournament, review a young player's game, set up scoresheet OCR, or asks how to install or run the chess-analyzer app (as a Muse space, with Docker, or with Bun).",
+    "category": "sports",
+    "path": "skills/chess-analyzer",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/chess-analyzer",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "chip-seq-analysis",
     "description": "ChIP-seq analysis — peak calling, differential binding, motif discovery, and QC with phantom-peak metrics.",
     "category": "scientific",
@@ -1103,6 +1166,15 @@
     "category": "development",
     "path": "skills/ci-cd-specialist",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/ci-cd-specialist",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "cinematic-color-recipes",
+    "description": "Repeatable color-grading recipes for photos and reels: correct first, then look, with concrete starting values and before/after checks — no random filters. Use when grading photos or reels and wanting a repeatable cinematic look instead of random filters.",
+    "category": "design",
+    "path": "skills/cinematic-color-recipes",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/cinematic-color-recipes",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -1359,6 +1431,15 @@
     "license": "MIT"
   },
   {
+    "name": "combined-inbox-space",
+    "description": "Build a Combined Inbox space that merges every connected mailbox into one live stream with a single filter control and a scheduled refresh. Use when the user has two or more mail accounts connected and wants one place to read all their mail instead of switching between mailboxes, or asks for a unified inbox, an all-mail view, or an inbox space or dashboard.",
+    "category": "muse",
+    "path": "skills/combined-inbox-space",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/combined-inbox-space",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "comic-artist",
     "description": "Create comics and graphic narratives with panel flow, lettering, pacing, and visual storytelling.",
     "category": "creative-design",
@@ -1445,6 +1526,15 @@
     "category": "business-marketing",
     "path": "skills/content-strategist",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/content-strategist",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "context-diet",
+    "description": "Analyze repository token budgets, rank context-hog directories and files, compute context-window fill percentages, and generate clean .claudeignore or .cursorignore files. Use when an AI coding agent hits context limits, burns excessive tokens on build artifacts/lockfiles, or slows down on a large repo.",
+    "category": "development",
+    "path": "skills/context-diet",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/context-diet",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -1791,6 +1881,15 @@
     "license": "MIT"
   },
   {
+    "name": "decision-journal-method",
+    "description": "Run a decision journal that actually improves decisions: record each real decision with its options, context, and a dated prediction before the outcome is known, then review on schedule and grade the process separately from the outcome. Use when the user faces a significant or hard-to-reverse decision, asks to track their decisions, or wants to learn from past choices.",
+    "category": "productivity",
+    "path": "skills/decision-journal-method",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/decision-journal-method",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "deep-work-planner",
     "description": "Plan and protect deep work: scheduling focus blocks, task selection, shutdown rituals, and measuring depth. Use when important work never gets sustained attention or days fill with shallow tasks.",
     "category": "productivity",
@@ -2093,6 +2192,15 @@
     "category": "development",
     "path": "skills/dotnet-pro",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/dotnet-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "douyin-aigc-ops",
+    "description": "Operate a Douyin AIGC creator account end to end in Muse — positioning, topic selection, 3-second-hook scripts, titles/covers, posting cadence, comment interaction and weekly data review, with AI-content labeling and official-authorization-only compliance. 触发词「帮我运营抖音」。Use when the user wants Douyin account positioning, topic ideas, scripts, posting plans or performance review for AI-generated content.",
+    "category": "media",
+    "path": "skills/douyin-aigc-ops",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/douyin-aigc-ops",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -2484,6 +2592,15 @@
     "license": "MIT"
   },
   {
+    "name": "feynman-teachback",
+    "description": "Learn a topic by teaching it: explain in your own words first, expose gaps with Socratic questions, rebuild simply, then transfer to a new context — not a summary generator. Use when the user wants to truly learn or check understanding of a topic by explaining it.",
+    "category": "education",
+    "path": "skills/feynman-teachback",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/feynman-teachback",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "ffmpeg-pro",
     "description": "Master FFmpeg for video/audio conversion, compression, trimming, subtitles, streaming, and batch processing.",
     "category": "media",
@@ -2610,6 +2727,15 @@
     "license": "MIT"
   },
   {
+    "name": "food-logging-verification",
+    "description": "Log food and drinks so the record can be trusted: identify items from photo evidence, verify nutrition from the official source before logging, write to one source of truth, and verify every entry by reading it back. Use when the user reports a meal, sends a food photo or receipt, or adds an item to something already logged.",
+    "category": "everyday-assistant",
+    "path": "skills/food-logging-verification",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/food-logging-verification",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "forensics-pro",
     "description": "Conduct digital forensics investigations — evidence acquisition, timeline analysis, and court-ready documentation.",
     "category": "security",
@@ -2691,6 +2817,15 @@
     "license": "MIT"
   },
   {
+    "name": "game-feel-qa",
+    "description": "Playtest and QA a browser game for game feel, mobile playability, and first-screen clarity. Use when the user asks whether a game is fun, wants a game reviewed or polished, reports a game feeling wrong or too hard, or before publishing a mini game. Works on any HTML5 game file or URL.",
+    "category": "development",
+    "path": "skills/game-feel-qa",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/game-feel-qa",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "gcp-pro",
     "description": "Google Cloud guidance — core services, IAM, VPC networking, GKE/Cloud Run choices, BigQuery, and cost control.",
     "category": "development",
@@ -2705,6 +2840,15 @@
     "category": "ai-research",
     "path": "skills/gemma-guide",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/gemma-guide",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "genealogy-research-method",
+    "description": "A working method for evidence-grade genealogy research with an AI agent - check holdings and earlier researchers catalogs first, use free catalogs before spending, capture originals with full citations and stable links, read handwriting blind and then with a comparison, and report honest negatives, including exactly where each claim and its source came from.",
+    "category": "genealogy",
+    "path": "skills/genealogy-research-method",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/genealogy-research-method",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -2871,6 +3015,15 @@
     "license": "MIT"
   },
   {
+    "name": "github-profile-diy",
+    "description": "Maximally DIY a GitHub profile in Muse — animated blinking avatar GIF, twinkling banner, typing SVG, badges, visitor counter, stats/streak cards, contribution snake and 3D contribution calendar workflows, pins, status and social preview, with every third-party widget verified live before embedding. 触发词「帮我 DIY GitHub 主页」。Use when the user wants a personalized/beautiful GitHub profile README, animated avatar, contribution snake, or profile widgets.",
+    "category": "creative-design",
+    "path": "skills/github-profile-diy",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/github-profile-diy",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "github-workflow-automation",
     "description": "Automate GitHub with Actions and the native API: CI/CD, issue/PR automation, and repository management. Use when streamlining GitHub-centered development workflows.",
     "category": "workflow-automation",
@@ -2939,6 +3092,15 @@
     "category": "productivity",
     "path": "skills/google-workspace-pro",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/google-workspace-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "google-workspace-studio-flows",
+    "description": "Design and manage automations in Google Workspace Studio (formerly Workspace Flows): starters, AI and Workspace steps, webhooks and Apps Script custom steps, the platform limits that shape a design, and the test-run discipline. Use when the user wants to automate something inside Google Workspace, or asks what Studio can do.",
+    "category": "workflow-automation",
+    "path": "skills/google-workspace-studio-flows",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/google-workspace-studio-flows",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -3744,6 +3906,15 @@
     "license": "MIT"
   },
   {
+    "name": "limited-credit-guard",
+    "description": "Guards finite, resetting, or metered resources by requiring explicit owner approval in the moment before any spend, tracking quotas before and after work, halting cleanly on limit hits, and logging every charge and reset date. Use when a task could consume model credits, API quotas, rate limits, reset allowances, trial balances, paid calls, one-time offers, or any budget-capped tool.",
+    "category": "muse",
+    "path": "skills/limited-credit-guard",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/limited-credit-guard",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "linear-algebra-practice",
     "description": "Applied linear algebra — decompositions, least squares, conditioning, and numerical habits for real matrices.",
     "category": "scientific",
@@ -3848,6 +4019,15 @@
     "category": "ai-research",
     "path": "skills/llm-benchmarks",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/llm-benchmarks",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "llm-budget-guard",
+    "description": "Estimate LLM token and USD costs across major models plus free-tier or local alternatives, track spend in a local SQLite ledger, and enforce a fail-closed daily USD cap before running expensive agent tasks. Use before large batch agent runs, when comparing cheaper or local models, or when a user sets a strict daily budget.",
+    "category": "development",
+    "path": "skills/llm-budget-guard",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/llm-budget-guard",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -4055,6 +4235,15 @@
     "category": "development",
     "path": "skills/mcp-builder",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/mcp-builder",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "mcp-doctor",
+    "description": "Audit local stdio MCP servers and agent skill repositories for JSON-RPC 2.0 handshake latency, tool inputSchema validity, plugin manifest completeness, and accidental secret leaks. Use when debugging an MCP server, benchmarking tool startup latency, or auditing an MCP/skill repo before publishing.",
+    "category": "development",
+    "path": "skills/mcp-doctor",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/mcp-doctor",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -4379,6 +4568,15 @@
     "category": "scientific",
     "path": "skills/multiple-sequence-alignment",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/multiple-sequence-alignment",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "muse-memory",
+    "description": "Search, cite, audit, and lint Meta Muse native Markdown memories (`MEMORY.md`, `memory/YYYY-MM-DD.md`, `memory/bank/`, `memory/people/`) using the read-only local `mboost` CLI or MCP tools. Use when recalling multilingual/Japanese facts, expanding line-range citations, checking memory health (`mboost doctor`), or linting stale open items.",
+    "category": "productivity",
+    "path": "skills/muse-memory",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/muse-memory",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -4779,6 +4977,15 @@
     "license": "MIT"
   },
   {
+    "name": "openslotkids-child-care-search",
+    "description": "Search OpenSlotKids for Texas child care centers and family homes and provider-confirmed openings by city or ZIP code and child age. Use when the user asks in English or Spanish to find child care, daycare, preschool, guardería, cuidado infantil, an opening, vacancy, or cupo in a covered Texas area.",
+    "category": "everyday-assistant",
+    "path": "skills/openslotkids-child-care-search",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/openslotkids-child-care-search",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "opsgenie-pro",
     "description": "Run Opsgenie for alerting and on-call — integrations, routing rules, schedules, and incident collaboration.",
     "category": "enterprise-communication",
@@ -4820,6 +5027,15 @@
     "category": "ai-research",
     "path": "skills/outlines-library",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/outlines-library",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "overnight-sweep",
+    "description": "Pick up work left unfinished (NOT DONE) in any chat at the end of the day and keep it moving overnight in small verified pieces, holding anything that needs the user's own decision for a single structured morning report per chat. Use when work in a main or side chat is left open at day's end, when the user says to handle something overnight, or as the method behind a nightly backstop sweep that scans the day's chats for unfinished work.",
+    "category": "productivity",
+    "path": "skills/overnight-sweep",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/overnight-sweep",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -5063,6 +5279,15 @@
     "category": "everyday-assistant",
     "path": "skills/personal-research-assistant",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/personal-research-assistant",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "pet-import-guide",
+    "description": "Answer pet international travel rules (which documents, vaccines, waiting periods, quarantine and costs for one route), airline pet policies, and the latest official rule changes — always from Pet Import Guide's live verified data, never from memory. Use when someone asks how to take a dog, cat, ferret or bird from one country to another, whether an airline takes pets in the cabin, or what changed recently.",
+    "category": "everyday-assistant",
+    "path": "skills/pet-import-guide",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/pet-import-guide",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -5481,6 +5706,15 @@
     "license": "MIT"
   },
   {
+    "name": "prompt-diff",
+    "description": "Run deterministic prompt regression tests, compare baseline vs candidate prompt token counts and projected monthly USD cost deltas across major LLMs, and enforce must-contain or forbid assertions in CI. Use when editing system prompts, reducing prompt token bloat, or gating prompt changes in pull requests.",
+    "category": "ai-research",
+    "path": "skills/prompt-diff",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/prompt-diff",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "prompt-engineer",
     "description": "Act as a dedicated prompt engineer — audit existing prompts, diagnose failure modes, rewrite for reliability, and build prompt test suites. Use when you need a systematic review of prompts already in production.",
     "category": "ai-research",
@@ -5540,6 +5774,15 @@
     "category": "web-development",
     "path": "skills/prompt-to-ui-workflows",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/prompt-to-ui-workflows",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "promptforge",
+    "description": "Builds AI short-video storyboards, five-stage cinematic prompts, compositor shot-card prompts, character consistency sheets and HTML preview/share-card pages from one-line ideas, validates prompts against Seedance/Kling model limits, and safety-checks other Agent Skills before installation. Use when the user wants a video storyboard or shot list, a film-grade video prompt, a shot that must look photographed not rendered, a prompt scored or fixed, a character sheet, or a safety report on a skill folder.",
+    "category": "video",
+    "path": "skills/promptforge",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/promptforge",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -5720,6 +5963,15 @@
     "category": "ai-research",
     "path": "skills/quantization",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/quantization",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "quota-stats-dashboard",
+    "description": "Let Muse audit itself — verify real quota/usage, measure local workspace storage, estimate where compute went (clearly labelled as estimates, never as billing), and build a screenshot-ready quota and compute dashboard space/page. 触发词「帮我统计额度」。Use when the user asks to check Muse usage/quota, see where their allowance went （额度花哪了）, or build a usage dashboard （额度统计表）.",
+    "category": "muse",
+    "path": "skills/quota-stats-dashboard",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/quota-stats-dashboard",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -6300,6 +6552,15 @@
     "license": "MIT"
   },
   {
+    "name": "salon-no-show-deposit",
+    "description": "Calculate yearly no-show losses for beauty salons and small appointment businesses, and draft a warm deposit and rescheduling policy. Use when a salon, clinic, studio, or solo practitioner asks about no-shows, late cancellations, deposits, booking policies, or how much empty appointment slots cost per year. Taiwan Traditional Chinese output by default.",
+    "category": "business-marketing",
+    "path": "skills/salon-no-show-deposit",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/salon-no-show-deposit",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "sambanova-guide",
     "description": "Run open models on SambaNova's reconfigurable hardware — fast inference with enterprise deployment options.",
     "category": "ai-research",
@@ -6678,6 +6939,15 @@
     "license": "MIT"
   },
   {
+    "name": "skill-catalog-health-check",
+    "description": "Audits a directory or repository of SKILL.md files together with generated indexes, manifests, and documentation to uncover drift, identity collisions, attribution gaps, safety-surface mismatches, and CI blind spots, then guides fixes in separate reviewable slices. Use when auditing or reconciling a skills catalog, regenerating an index, checking README counts, vetting imported skill packs, or adding catalog validation gates.",
+    "category": "workflow-automation",
+    "path": "skills/skill-catalog-health-check",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/skill-catalog-health-check",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "skill-creator",
     "description": "Design and author high-quality agent skills: scoping, frontmatter, structure, safety review, and validation. Use when creating a new reusable skill from scratch or refining a draft into publishable form.",
     "category": "development",
@@ -6692,6 +6962,24 @@
     "category": "workflow-automation",
     "path": "skills/skill-curator",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/skill-curator",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "skill-first-router",
+    "description": "Routes every task, big or small, to a matching skill before work starts, covering capability intake, local-first search, safety vetting, flow sequencing, and mid-task rerouting. Use at the start of any task, when scope shifts mid-way, when a user asks for a skill or workflow, or when the assistant is about to act from memory or habit alone.",
+    "category": "muse",
+    "path": "skills/skill-first-router",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/skill-first-router",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "skill-lint",
+    "description": "Validate SKILL.md YAML frontmatter, trigger descriptions, runnable examples, prompt-injection safety patterns, and multi-agent plugin manifests (Claude, Cursor, MCP). Use when authoring, reviewing, or auditing agent skills before publishing to a skill catalog or repository.",
+    "category": "security",
+    "path": "skills/skill-lint",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/skill-lint",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -6773,6 +7061,15 @@
     "category": "security",
     "path": "skills/social-engineering-defense",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/social-engineering-defense",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "social-following-cleanup",
+    "description": "Safely prune a social account's following list (Instagram, TikTok, and similar platforms) down to the accounts that matter, without ever unfollowing a real person. Use when the user wants to clean up, purge, or reduce who they follow, unfollow inactive or irrelevant accounts, run a recurring following cleanup, audit past unfollows, or re-follow people who were removed by mistake.",
+    "category": "everyday-assistant",
+    "path": "skills/social-following-cleanup",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/social-following-cleanup",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -6998,6 +7295,15 @@
     "category": "web-development",
     "path": "skills/storybook-pro",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/storybook-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "study-planner",
+    "description": "Build weekly study plans with spaced repetition. Use when the user wants a study schedule, revision plan, or exam timetable.",
+    "category": "everyday-assistant",
+    "path": "skills/study-planner",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/study-planner",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -7263,6 +7569,15 @@
     "license": "MIT"
   },
   {
+    "name": "text-to-voice-note",
+    "description": "Muse 专用文字转语音条 skill，安装即用。用户没有 Fish Audio key 时 Muse 带他自助注册：用户只做最简单的操作（填邮箱、点验证码、复制 key），其余 Muse 全包；注册后试听选音色、设为默认，之后说「发语音」直接出语音条。触发词「发个语音条」「文字转语音」「用语音回复我」「帮我开通语音」。Use when the user wants voice notes / TTS, or to set up Fish Audio voice from scratch.",
+    "category": "media",
+    "path": "skills/text-to-voice-note",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/text-to-voice-note",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "therapeutic-drug-monitoring",
     "description": "Therapeutic drug monitoring — when to measure levels, sampling timing, and dose adjustment.",
     "category": "scientific",
@@ -7443,6 +7758,24 @@
     "license": "MIT"
   },
   {
+    "name": "travel-reel-director",
+    "description": "Turn a creator's own travel photos and clips into a distinct vertical Reel or photo carousel in a reference style they choose — measuring the reference first, stating honest limits, and inspecting the render frame by frame before delivery. Use when someone shares trip material and/or a style reference and wants a publishable short video or carousel.",
+    "category": "video",
+    "path": "skills/travel-reel-director",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/travel-reel-director",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "travel-rules-hub",
+    "description": "Answers verified travel permit, visa and entry-rule questions for Nepal trekking, Sri Lanka ETA and gorilla trekking, and calculates Nepal permit costs, always from Travel Rules Hub live data and never from memory. Use when someone asks what permits or visa they need, what they cost, or what changed recently.",
+    "category": "everyday-assistant",
+    "path": "skills/travel-rules-hub",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/travel-rules-hub",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "treatment-guideline-appraisal",
     "description": "Critically appraising clinical practice guidelines — AGREE II, evidence grading, and detecting bias.",
     "category": "scientific",
@@ -7560,6 +7893,15 @@
     "license": "MIT"
   },
   {
+    "name": "validator-graded-proof",
+    "description": "Validate claims from reels, screenshots, posts, and other agents' research before calling anything true — check primary sources, grade the claim (proven / probable / mostly true but spun / half true / mostly false / unproven), keep caveats in, and deliver verdict plus reason. Use whenever the user asks \"is this true?\", \"value?\", or sends a claim to check.",
+    "category": "research",
+    "path": "skills/validator-graded-proof",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/validator-graded-proof",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "variant-annotation",
     "description": "Annotating genetic variants — consequence prediction, population frequency, and clinical interpretation.",
     "category": "scientific",
@@ -7623,6 +7965,15 @@
     "license": "MIT"
   },
   {
+    "name": "video-generation",
+    "description": "Generate AI videos end to end in Muse — turn a one-line idea or reference image into a finished clip with a six-part structured prompt, segment-by-segment generation for anything over ~10 seconds, ffmpeg stitching, and frame-by-frame verification before delivery. 触发词「帮我生成视频」。Use when the user asks to 生成视频/做个视频/把图片动起来, wants a short video, MV, product clip, character/story video, or asks for a video prompt （视频提示词/分镜）.",
+    "category": "video",
+    "path": "skills/video-generation",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/video-generation",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "video-marketer",
     "description": "Do video marketing — YouTube strategy, short-form video, video ads, and repurposing video into pipeline.",
     "category": "business-marketing",
@@ -7655,6 +8006,15 @@
     "category": "creative-design",
     "path": "skills/viral-animation-prompting",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/viral-animation-prompting",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "visual-diff-gate-lite",
+    "description": "A free (MIT) Muse skill that makes an agent verify generated images against the approved reference image itself — matched pose and camera, side-by-side at the same scale, checked across eight defect classes — instead of judging from its own description. Use it after generating or editing an image, before calling the result done.",
+    "category": "media",
+    "path": "skills/visual-diff-gate-lite",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/visual-diff-gate-lite",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -7700,6 +8060,15 @@
     "category": "enterprise-communication",
     "path": "skills/voice-calls-pro",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/voice-calls-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "voice-cloning-dubbing",
+    "description": "Clone a consented voice for dubbing, voice messages and narration in Muse — clean 10–20s sample with exact transcript, local CosyVoice route vs Fish Audio trial, one trial line first, sentence-split generation and ffmpeg joining, with personal-vs-commercial licence limits stated up front. 触发词「用克隆音色配音」。Use when the user wants voice cloning, AI dubbing for a video, or narration in a specific consented timbre.",
+    "category": "media",
+    "path": "skills/voice-cloning-dubbing",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/voice-cloning-dubbing",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
@@ -7934,6 +8303,15 @@
     "category": "development",
     "path": "skills/webxr-experiences",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/webxr-experiences",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "wechat-official-account-ops",
+    "description": "Host and auto-operate a WeChat Official Account (公众号) end to end for any user in China — QR login takeover, positioning, daily hotspot topic selection, original writing, licensed real-photo illustration, newspaper-style layout, draft/publish, and morning/evening scheduled runs. 触发词「帮我托管微信公众号」。Use when the user asks to 托管/自动运营公众号, benchmark a media account, or set up daily Official Account publishing.",
+    "category": "enterprise-communication",
+    "path": "skills/wechat-official-account-ops",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/wechat-official-account-ops",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
