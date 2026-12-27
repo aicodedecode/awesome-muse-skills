@@ -8,3 +8,6 @@ out/
 # misc
 .DS_Store
 *.log
+
+# python
+__pycache__/

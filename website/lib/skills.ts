@@ -5,6 +5,7 @@ import importedSkillsData from '../data/skills-imported.json';
 
 export interface SkillBase {
   name: string;
+  slug?: string;
   description: string;
   category: string;
   path: string;
@@ -47,7 +48,13 @@ export function getImportedSkills(): ImportedSkill[] {
 }
 
 export function getImportedSkill(name: string): ImportedSkill | undefined {
-  return getImportedSkills().find((s) => s.name === name);
+  const skills = getImportedSkills();
+  // Slug is the unique identity; name is only a legacy alias because
+  // frontmatter names repeat across imports.
+  return (
+    skills.find((s) => s.slug === name) ||
+    skills.find((s) => s.name === name)
+  );
 }
 
 export function getImportedCategories(): string[] {
@@ -85,7 +92,11 @@ export function getSkillSource(skill: SkillBase | string): string | null {
 
 /** Strip YAML frontmatter (--- ... ---) from a markdown source. */
 export function stripFrontmatter(md: string): string {
-  return md.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/, '').trimStart();
+  // Some imports carry an HTML provenance comment before the frontmatter.
+  const withoutComment = md.replace(/^\s*<!--[\s\S]*?-->\s*/, '');
+  return withoutComment
+    .replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/, '')
+    .trimStart();
 }
 
 /** Deterministic "skill of the day" pick based on the calendar date. */

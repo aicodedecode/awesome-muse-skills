@@ -144,7 +144,7 @@ export default function CatalogClient({
       ) : (
         <div className="skill-grid">
           {filtered.slice(0, 120).map((s, i) => (
-            <Reveal key={s.name} delay={Math.min(i % 12, 6) * 40}>
+            <Reveal key={s.path} delay={Math.min(i % 12, 6) * 40}>
               <SkillCard skill={s} basePath={basePath} />
             </Reveal>
           ))}

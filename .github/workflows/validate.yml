@@ -1,0 +1,27 @@
+name: Validate catalog
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate original skills
+        run: python3 scripts/validate.py
+      - name: Safety scan
+        run: python3 scripts/safety-scan.py
+      - name: Indexes are in sync
+        run: |
+          python3 scripts/sync-skills-json.py
+          python3 scripts/build-imports-json.py
+          git diff --exit-code -- skills.json skills-imported.json website/data/skills.json website/data/skills-imported.json

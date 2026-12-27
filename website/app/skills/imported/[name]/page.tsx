@@ -15,7 +15,17 @@ import SkillCard from '../../../components/SkillCard';
 import Reveal from '../../../components/Reveal';
 
 export function generateStaticParams() {
-  return getImportedSkills().map((s) => ({ name: s.name }));
+  const skills = getImportedSkills();
+  const params = skills.map((s) => ({ name: s.slug || s.name }));
+  // Keep legacy name URLs alive where the name is unambiguous.
+  const nameCounts = new Map<string, number>();
+  for (const s of skills) nameCounts.set(s.name, (nameCounts.get(s.name) || 0) + 1);
+  for (const s of skills) {
+    if (s.slug && s.slug !== s.name && nameCounts.get(s.name) === 1) {
+      params.push({ name: s.name });
+    }
+  }
+  return params;
 }
 
 export async function generateMetadata({
@@ -45,7 +55,7 @@ export default async function ImportedSkillPage({
   const body = raw ? stripFrontmatter(raw) : null;
 
   const related = getImportedSkills()
-    .filter((s) => s.category === skill.category && s.name !== skill.name)
+    .filter((s) => s.category === skill.category && s.path !== skill.path)
     .slice(0, 3);
 
   return (
