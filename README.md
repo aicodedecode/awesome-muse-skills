@@ -1,4 +1,11 @@
+<div align="center">
+
 # Awesome Muse Skills
+
+**A skill for everything you ask of Muse.**
+
+950 original agent skills + 2,535 curated imports = **3,485 skills** for Meta's Muse
+personal assistant. Search the catalog, open any `SKILL.md`, copy it into chat — free.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -7,22 +14,52 @@
 [![Curated imports](https://img.shields.io/badge/curated_imports-2535-orange.svg)](skills-imported/)
 [![Website](https://img.shields.io/badge/website-live-success.svg)](https://aicodedecode.github.io/awesome-muse-skills/)
 [![GitHub stars](https://img.shields.io/github/stars/aicodedecode/awesome-muse-skills?style=social)](https://github.com/aicodedecode/awesome-muse-skills/stargazers)
+[![Sponsor](https://img.shields.io/badge/%E2%99%A5-Sponsor-ea4aaa.svg)](https://github.com/sponsors/aicodedecode)
 
-A community catalog of **agent skills for Meta's Muse** personal assistant — **950 original skills** written from scratch, plus **2,535 curated imports**: open-source skills from across GitHub, republished here with attribution and mechanically safety-audited (see [SECURITY.md](SECURITY.md) for method, date, and limits). Free to use.
+**[🌐 Browse the live catalog](https://aicodedecode.github.io/awesome-muse-skills/)** ·
+**[⭐ Star this repo](https://github.com/aicodedecode/awesome-muse-skills)** ·
+**[♥ Sponsor on GitHub](https://github.com/sponsors/aicodedecode)** ·
+**[🤝 museaicodes.com](https://www.museaicodes.com?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-skills)**
 
-🌐 **Browse it live: [aicodedecode.github.io/awesome-muse-skills](https://aicodedecode.github.io/awesome-muse-skills/)** — search all 3,485 skills, read any `SKILL.md` in full, and copy it with one tap.
+![Awesome Muse Skills catalog demo — search, open a skill, copy the SKILL.md](assets/catalog-demo.gif)
 
-> 🙏 **Thank you to our contributors** — 28 community PRs merged on 2026-12-27 after safety recheck. Sponsor maintenance at [github.com/sponsors/aicodedecode](https://github.com/sponsors/aicodedecode).
->
-> ⭐ **If this project helps you, please star it** — stars are the simplest way to support the project and help others discover it.
+*Search 3,485 skills → open a `SKILL.md` → copy with one tap → paste into Muse.*
 
-> 🤝 **Sister project: [museaicodes.com](https://museaicodes.com)** — the guide hub for Meta's Muse AI (guides, comparisons, tools). New users can redeem a referral code toward a promotional token offer (up to 1 billion tokens; eligibility and amounts vary — confirm current terms in the app).
-profitai.in 
-editpdf.profitai.in
+</div>
 
-![Awesome Muse Skills website — browse, search, and copy any skill](assets/screenshot.png)
+## Founder
 
-*Keywords: awesome list, awesome-list, claude skills, agent skills, ai skills, ai agents, llm skills, meta muse, meta ai, personal ai assistant, prompt engineering, productivity, skill.md, agent skills format*
+Built and maintained by **[Abhit Tomar](https://www.linkedin.com/in/abhit-tomar-146a23290)** —
+founder & developer ([portfolio](https://aicodedecode.github.io/portfolio/)).
+
+| Project | What it is |
+|---|---|
+| **[museaicodes.com](https://www.museaicodes.com?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-skills)** | Independent guide hub for Meta's Muse AI — guides, referral codes, jobs, specialist kits, daily news |
+| **[ProfitAI.in](https://profitai.in)** | Practical AI tools for business and creators |
+| **[EditPDF](https://editpdf.profitai.in)** | Free in-browser PDF editor — nothing uploaded |
+| **[Dayfolio](https://play.google.com/store/apps/details?id=com.profitai.dayfolios)** | Offline-first daily planner / journal app for Android |
+| **[FogClear (FogSight)](https://aicodedecode.github.io/fogclear/)** | Real-time on-device fog & low-light camera enhancement ([source](https://github.com/aicodedecode/fogclear)) |
+
+Follow: [LinkedIn](https://www.linkedin.com/in/abhit-tomar-146a23290) ·
+[GitHub @aicodedecode](https://github.com/aicodedecode) ·
+[Telegram @museaicode](https://t.me/museaicode) ·
+[Instagram @museaicodes](https://www.instagram.com/museaicodes)
+
+> 🙏 **Thank you to our contributors** — 28 community PRs merged on 2026-12-27 after safety
+> recheck, taking originals to 950. New here? A referral code toward a promotional token offer
+> (up to 1 billion tokens; eligibility and amounts vary — confirm current terms in the app) is on
+> the [museaicodes.com codes board](https://www.museaicodes.com/codes?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-skills).
+
+## Contents
+
+- [What are Muse skills?](#what-are-muse-skills)
+- [Quickstart](#quickstart) · [Install with skills.sh](#install-with-skillssh)
+- [Catalog — 950 originals, 36 categories](#catalog)
+- [Curated imports — 2,535](#curated-imports--2535-skills-from-the-ecosystem)
+- [Safety](#safety--read-this-before-installing-anything)
+- [Support & sponsorship](#support--sponsorship)
+- [More from museaicodes.com](#more-from-museaicodescom)
+- [Contributing](#contributing) · [Ecosystem links](#ecosystem-links) · [Roadmap](#roadmap)
 
 ## What are Muse skills?
 
@@ -64,16 +101,20 @@ Browse the curated directory with copy-ready install commands at [museaicodes.co
 | ai-maestro | 7 | Agent fleet management — planning, memory search, agent messaging, docs search, code-graph query |
 | ai-research | 146 | LLM & agent R&D — frameworks, RAG, evals, alignment, model and inference-provider guides |
 | analytics | 1 | Product analytics with Google Analytics 4 |
+| audio | 1 | Audio cleanup and loudness |
 | business-marketing | 51 | Marketing & business playbooks — SEO, content, growth, sales, PR, finance |
 | career | 21 | Career tooling — resumes, interviews, negotiation, leadership |
 | creative-design | 37 | Design practice — UI/UX, brand, typography, illustration, handoff |
 | curviate | 9 | SaaS platform operations — onboarding, APIs, automations, analytics (vendor-neutral) |
 | database | 13 | Databases — SQL/NoSQL modeling, tuning, ORMs, MCP access patterns |
+| design | 2 | Design direction and visual craft |
 | development | 213 | Software engineering — languages, frontend, backend, DevOps, data/AI, practices |
 | document-processing | 18 | Document workflows — PDF, Office formats, OCR, parsing, translation |
 | doordash | 5 | On-demand delivery & ordering platform patterns (vendor-neutral) |
+| education | 1 | Study and learning systems |
 | enterprise-communication | 34 | Team communication — chat, email, SMS, meetings, webinars, incident comms |
 | everyday-assistant | 20 | Everyday life with a personal AI assistant — briefings, inbox, calendar, travel, meals, habits, reviews |
+| genealogy | 1 | Genealogy research methodology |
 | git | 3 | Git mastery — branching, commit messages, worktrees |
 | marketing | 1 | Ethical social-media scraping patterns |
 | media | 9 | Media processing — image, video, audio, FFmpeg, Pillow |
@@ -83,6 +124,7 @@ Browse the curated directory with copy-ready install commands at [museaicodes.co
 | pocketbase | 6 | PocketBase backend — auth, realtime, migrations, hooks, deploy |
 | productivity | 56 | Productivity systems — notes, tasks, focus, OS tooling, workspaces |
 | railway | 12 | PaaS deployment patterns — deploys, managed data, networking, cost control (vendor-neutral) |
+| research | 1 | Research and proof workflows |
 | scientific | 135 | Scientific computing — life sciences, physical sciences, research communication |
 | security | 51 | App & infra security — AppSec, SOC, identity, network, GRC (defensive framing) |
 | sentry | 6 | Application observability — error tracking, performance, alerts, releases (vendor-neutral) |
@@ -92,12 +134,6 @@ Browse the curated directory with copy-ready install commands at [museaicodes.co
 | web-data | 5 | Web data extraction — scraping, browser automation, SERP APIs |
 | web-development | 30 | Modern web development — frameworks, UI, auth, performance, accessibility |
 | workflow-automation | 22 | Automation — n8n, GitHub Actions, GitOps, platform APIs, skill curation |
-
-| audio | 1 | Audio cleanup and loudness |
-| design | 2 | Design direction and visual craft |
-| education | 1 | Study and learning systems |
-| genealogy | 1 | Genealogy research methodology |
-| research | 1 | Research and proof workflows |
 
 Every skill is an original work: `skills/<name>/SKILL.md` with `name`, `description`, and `category` frontmatter, validated by `scripts/validate.py`. The machine-readable index is [`skills.json`](skills.json).
 
@@ -196,17 +232,16 @@ npx skills add aicodedecode/awesome-muse-skills --skill threejs-for-the-web
 
 ⭐ **Star this repo** and follow [@aicodedecode](https://github.com/aicodedecode) so new skills reach you. Daily AI news: [Telegram @museaicode](https://t.me/museaicode) · [Instagram @museaicodes](https://www.instagram.com/museaicodes).
 
-## Projects by the founder
+## Founder & follow
 
-Built and maintained by **[Abhit Tomar](https://www.linkedin.com/in/abhit-tomar-146a23290)** — founder & developer ([portfolio](https://aicodedecode.github.io/portfolio/)).
+**[Abhit Tomar](https://www.linkedin.com/in/abhit-tomar-146a23290)** — founder & developer of
+museaicodes.com, ProfitAI.in, EditPDF, Dayfolio and FogClear (full list at the top).
+Follow: [LinkedIn](https://www.linkedin.com/in/abhit-tomar-146a23290) ·
+[Telegram](https://t.me/museaicode) · [Instagram @museaicodes](https://www.instagram.com/museaicodes) ·
+[GitHub @aicodedecode](https://github.com/aicodedecode) ·
+[♥ Sponsor](https://github.com/sponsors/aicodedecode)
 
-- **[museaicodes.com](https://www.museaicodes.com?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-skills)** — independent guide hub for Meta's Muse AI: guides, codes, jobs, kits and daily news.
-- **[ProfitAI.in](https://profitai.in)** — practical AI tools for business and creators.
-- **[EditPDF](https://editpdf.profitai.in)** — free in-browser PDF editor, nothing uploaded.
-- **[Dayfolio](https://play.google.com/store/apps/details?id=com.profitai.dayfolios)** — offline-first daily planner/journal app for Android.
-- **[FogClear (FogSight)](https://aicodedecode.github.io/fogclear/)** — real-time on-device fog and low-light camera enhancement in the browser ([source](https://github.com/aicodedecode/fogclear)).
-
-Follow along: [LinkedIn](https://www.linkedin.com/in/abhit-tomar-146a23290) · [Telegram](https://t.me/museaicode) · [Instagram @museaicodes](https://www.instagram.com/museaicodes) · [GitHub @aicodedecode](https://github.com/aicodedecode)
+*Keywords: awesome list, awesome-list, claude skills, agent skills, ai skills, ai agents, llm skills, meta muse, meta ai, personal ai assistant, prompt engineering, productivity, skill.md, agent skills format*
 
 ## Disclaimer
 
