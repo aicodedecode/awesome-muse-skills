@@ -64,7 +64,7 @@ Follow: [LinkedIn](https://www.linkedin.com/in/abhit-tomar-146a23290) ·
 - [What are Muse skills?](#what-are-muse-skills) · [Compatibility](#compatibility--honest-labels)
 - [Contributors](#contributors) · [Changelog](CHANGELOG.md) · [Cite this project](CITATION.cff)
 - [Quickstart](#quickstart) · [Install with skills.sh](#install-with-skillssh)
-- [Catalog — 950 originals, 36 categories](#catalog) · [Featured & new skills](#featured--new-skills)
+- [Catalog — 950 originals, 36 categories](#catalog) · [Most used — start here](#most-used--start-here) · [New & community](#new--community)
 - [Curated imports — 2,535](#curated-imports--2535-skills-from-the-ecosystem)
 - [Safety](#safety--read-this-before-installing-anything)
 - [Support & sponsorship](#support--sponsorship)
@@ -121,15 +121,38 @@ Browse the curated directory with copy-ready install commands at [museaicodes.co
 
 **950 original skills across 36 categories.** Browse and search them all on the [website catalog](https://aicodedecode.github.io/awesome-muse-skills/) — the table below is a category-level summary.
 
-### Featured & new skills
+### Most used — start here
 
-Newest additions and community highlights (December 2026) — install any of them with
-`npx skills add aicodedecode/awesome-muse-skills --skill <name>`:
+Demand-led picks (December 2026): the workflows people search for and install most,
+matched to this catalog. **Original** = written here, docs-only. **Curated import** =
+pinned snapshot from the ecosystem, attributed — not ours; read its licence in its folder.
+Install originals with `npx skills add aicodedecode/awesome-muse-skills --skill <name>`.
+
+| Skill | Source | Why it is featured |
+|---|---|---|
+| [`skill-first-router`](skills/skill-first-router/SKILL.md) | Original | Find/install-skills is the most-installed category (4.93M) — routes every task to a matching skill first, with safety vetting |
+| [`frontend-design`](skills-imported/frontend-design/SKILL.md) | Curated import (licence in folder) | Highest-demand design skill (~1.30M installs) — distinctive UI direction, typography, anti-template choices |
+| [`web-design-guidelines`](skills-imported/web-design-guidelines/SKILL.md) | Curated import (author: Vercel) | Design/accessibility review demand above 1M installs — audit UI against web interface guidelines |
+| [`react-best-practices`](skills/react-best-practices/SKILL.md) | Original | Our take on the proven 1M-install React/Next.js quality category |
+| [`planning`](skills/planning/SKILL.md) | Original | Planning-before-coding (grill-me class, 1.77M) — settle decisions before building |
+| [`tdd-pro`](skills/tdd-pro/SKILL.md) | Original | Test-driven development, a ~1.3M-install workflow — red, green, refactor with behaviour tests |
+| [`remotion-best-practices`](skills-imported/remotion-best-practices/SKILL.md) | Curated import (author: remotion-dev) | Video-with-code is a hottest category (~1.17M) — Remotion rules for React video |
+| [`seo-site-auditor`](skills/seo-site-auditor/SKILL.md) | Original | Commercially useful SEO audit, aligned with museaicodes.com practice |
+| [`copywriter`](skills/copywriter/SKILL.md) | Original | Copywriting is the leading marketing-skill demand — one clear promise, testable headlines |
+| [`skill-creator`](skills/skill-creator/SKILL.md) | Original | The meta-skill: draft, test and package your own `SKILL.md` |
+| [`supabase-pro`](skills/supabase-pro/SKILL.md) | Original | Database demand is substantial — Supabase auth, RLS, migrations done safely (see also [`postgres-pro`](skills/postgres-pro/SKILL.md)) |
+| [`threejs-for-the-web`](skills/threejs-for-the-web/SKILL.md) | Original ⭐ | Differentiated original — Three.js beyond games: heroes, product viewers, data viz, maps/globes, shaders, performance, accessibility |
+
+Install counts are skills.sh-derived snapshots checked 2026-12-27; they measure reach,
+not quality, and bundle installs inflate some figures.
+
+### New & community
+
+Newest additions and contributor highlights (December 2026), kept separate from the
+demand-led list above:
 
 | Skill | What it does |
 |---|---|
-| [`threejs-for-the-web`](skills/threejs-for-the-web/SKILL.md) ⭐ new | General-purpose Three.js beyond games — website heroes, product viewers/configurators, data visualization, maps and globes, education simulations, dashboards and scrollytelling. Scene architecture, glTF pipeline, lighting/materials, custom shaders, React Three Fiber + Next.js, performance budgets, mobile fallbacks and accessibility |
-| [`skill-first-router`](skills/skill-first-router/SKILL.md) | Routes every task to a matching skill before work starts — capability intake, local-first search, safety vetting, mid-task rerouting |
 | [`muse-memory`](skills/muse-memory/SKILL.md) | Search, cite, audit and lint Muse's native Markdown memories (`MEMORY.md`, daily notes, people pages) |
 | [`skill-catalog-health-check`](skills/skill-catalog-health-check/SKILL.md) | Audits a `SKILL.md` catalog and its indexes for drift, identity collisions, attribution gaps and safety-surface mismatches |
 | [`browser-game-prototype`](skills/browser-game-prototype/SKILL.md) | Turns a game idea into a playable single-file HTML5 prototype |
