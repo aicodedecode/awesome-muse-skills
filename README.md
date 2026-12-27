@@ -161,6 +161,17 @@ demand-led list above:
 | [`salon-no-show-deposit`](skills/salon-no-show-deposit/SKILL.md) | Calculates yearly no-show losses for salons/clinics and drafts a warm deposit policy |
 | [`study-planner`](skills/study-planner/SKILL.md) | Weekly study plans with spaced repetition, revision plans and exam timetables |
 
+### Bundle: Anti-Slop Design Stack
+
+Say goodbye to AI slop — one job, one pick instead of ten overlapping design
+skills: landing art direction (`design-taste-frontend`), self-review
+(`impeccable`), UX rules (`ui-ux-pro-max`), motion polish (`emil-design-eng`),
+always-on filter (`antislop`), official baseline (`frontend-design`), plus
+evaluated upstream picks for brand pages, dashboards and moodboard-first work,
+and one labelled vendor resource. Full map, honest labels and workflow:
+[`bundles/anti-slop-design-stack/`](bundles/anti-slop-design-stack/README.md) ·
+guide at [museaicodes.com](https://www.museaicodes.com/agent-skills/anti-slop-design-stack).
+
 Plus 42 community skills merged from 28 contributor PRs in December 2026 — thank you to every contributor. ♥ [Sponsor the project](https://github.com/sponsors/aicodedecode) to keep the catalog reviewed and growing.
 
 | Category | Skills | Scope |
