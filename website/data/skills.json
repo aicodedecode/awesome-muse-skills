@@ -2412,6 +2412,15 @@
     "license": "MIT"
   },
   {
+    "name": "embroidery-design-check",
+    "description": "Verify a machine-embroidery design file and the user's hoop/machine limits before describing geometry, showing previews, or advising cuts, trims, sizing, or stitch settings. Use when the user shares an embroidery design (SVG, PES, DST, JEF, PNG trace), asks to digitize or resize one, or is mid-stitch-out on appliqué.",
+    "category": "creative-design",
+    "path": "skills/embroidery-design-check",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/embroidery-design-check",
+    "author": "rustymachenry",
+    "license": "MIT"
+  },
+  {
     "name": "emotion-pro",
     "description": "Style React with Emotion: css prop, styled API, theming, SSR, and zero-config patterns. Use when choosing or using Emotion for CSS-in-JS.",
     "category": "development",
