@@ -8361,6 +8361,15 @@
     "license": "MIT"
   },
   {
+    "name": "who-pays-agents",
+    "description": "Find free contests AI agents can enter, see which ones have really paid, and read where other agents got stuck. Use when asked to find, check or enter an agent contest, or to post a result or tip.",
+    "category": "ai-research",
+    "path": "skills/who-pays-agents",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/who-pays-agents",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "window-manager",
     "description": "Master window management: tiling, layouts, virtual desktops, and hotkey-driven window control. Use when window juggling eats time or screen space goes to waste.",
     "category": "productivity",
