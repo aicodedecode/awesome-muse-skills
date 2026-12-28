@@ -1404,6 +1404,15 @@
     "license": "MIT"
   },
   {
+    "name": "cold-email-list-hygiene",
+    "description": "Clean a cold email list before sending — dedupe, repair obfuscated addresses, real DNS MX lookups, role/typo/disposable verdicts, ICP scoring, CAN-SPAM template check and a suppression list. Use when a user has an email list and wants bounce risk, deliverability or compliance checked before a campaign.",
+    "category": "business-marketing",
+    "path": "skills/cold-email-list-hygiene",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/cold-email-list-hygiene",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "color-picker-pro",
     "description": "Pick, convert, and manage colors with format conversions, palette extraction, and harmony tools.",
     "category": "utilities",
@@ -4347,6 +4356,15 @@
     "license": "MIT"
   },
   {
+    "name": "messy-csv-cleanup",
+    "description": "Clean messy CSV/Excel exports (mixed dates, currency strings, duplicate rows, GBK/UTF-8 BOM, unquoted thousands commas) into an analysis-ready file plus an issues report. Use when a user hands over a dirty spreadsheet/CSV export and asks to clean, normalize, dedupe or validate it.",
+    "category": "document-processing",
+    "path": "skills/messy-csv-cleanup",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/messy-csv-cleanup",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "metagenomics",
     "description": "Metagenomic analysis — taxonomic profiling, assembly, binning, and functional annotation of microbiomes.",
     "category": "scientific",
@@ -5207,6 +5225,15 @@
     "category": "document-processing",
     "path": "skills/pdf-pro",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/pdf-pro",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "pdf-table-extract-to-excel",
+    "description": "Extract tables from digital PDFs (bank statements, invoices, statements of account) into a clean Excel/CSV workbook, with column-mismatch flags, merged-cell handling and optional PII masking. Use when the user has a PDF table (statement, invoice, bill, expense report) and wants it in a spreadsheet without retyping rows.",
+    "category": "document-processing",
+    "path": "skills/pdf-table-extract-to-excel",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/pdf-table-extract-to-excel",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },
