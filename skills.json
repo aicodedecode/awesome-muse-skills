@@ -4572,6 +4572,15 @@
     "license": "MIT"
   },
   {
+    "name": "muse-android-development-skill",
+    "description": "Muse-native combo skill for native Android (Kotlin/Compose) apps with best-UX discipline. Use for ANY Android app, feature, bug fix, or UI/UX work. Interview, SPEC, one task at a time, test-first, then MANDATORY script tool-calls — ux_check.py (HARDCORE strict, score>=90, warnings=fail) and gate.py (build+test) — in a fix loop until both pass. Never skip the scripts, never claim done from a screenshot alone.",
+    "category": "general",
+    "path": "skills/muse-android-development-skill",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/muse-android-development-skill",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "muse-memory",
     "description": "Search, cite, audit, and lint Meta Muse native Markdown memories (`MEMORY.md`, `memory/YYYY-MM-DD.md`, `memory/bank/`, `memory/people/`) using the read-only local `mboost` CLI or MCP tools. Use when recalling multilingual/Japanese facts, expanding line-range citations, checking memory health (`mboost doctor`), or linting stale open items.",
     "category": "productivity",
