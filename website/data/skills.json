@@ -459,6 +459,15 @@
     "license": "MIT"
   },
   {
+    "name": "astradesk-inspect",
+    "description": "Check a running Windows app in an AstraDesk child session through MCP. Use for read-only questions about the connection, foreground window, or whether a named control is present, enabled, or focused.",
+    "category": "utilities",
+    "path": "skills/astradesk-inspect",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/astradesk-inspect",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "astro-pro",
     "description": "Idiomatic Astro: islands architecture, content collections, SSR/SSG choices, and performance-first builds. Use when writing, reviewing, or structuring Astro sites.",
     "category": "development",
