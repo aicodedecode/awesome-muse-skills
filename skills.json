@@ -3717,6 +3717,15 @@
     "license": "MIT"
   },
   {
+    "name": "kavel-storyboard-prompt-craft",
+    "description": "Structure single-photo and multi-shot AI video storyboards with camera framing, motion beats, lighting continuity, and synchronized audio cues. Use when a user wants to turn a still photo or scene idea into a video prompt, shot list, or audio-synced clip plan.",
+    "category": "video",
+    "path": "skills/kavel-storyboard-prompt-craft",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/kavel-storyboard-prompt-craft",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "keyboard-shortcuts-pro",
     "description": "Build a keyboard-first workflow: essential shortcuts per app and OS, custom bindings, and a learning system. Use when you want to cut mouse-dependence and speed up daily computer work.",
     "category": "productivity",
