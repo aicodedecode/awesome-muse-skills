@@ -1647,6 +1647,15 @@
     "license": "MIT"
   },
   {
+    "name": "creator-self-review",
+    "description": "Be your own toughest critic while creating video and visual design, with a before/during/after checklist for hierarchy, safe zones, hooks, audio, and final QC on the exported file. Use when the user asks to create, edit, review, or improve a story, reel, short video, thumbnail, or sales ad, and before delivering or publishing any visual work.",
+    "category": "creative-design",
+    "path": "skills/creator-self-review",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/creator-self-review",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "crewai-deep-dive",
     "description": "Design role-based agent teams with CrewAI — agents, tasks, crews, and collaboration patterns for complex workflows.",
     "category": "ai-research",
