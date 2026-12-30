@@ -8325,6 +8325,15 @@
     "license": "MIT"
   },
   {
+    "name": "wechat-personal-mcp",
+    "description": "Connect Muse and other MCP-compatible AI assistants to personal WeChat over remote OAuth 2.1 MCP (https://chatapi.site/mcp) across Windows, macOS, Linux, and mobile to triage unread group chats, summarize messages, inspect screenshots and PDFs, and draft confirmed replies. Use when the user asks to check WeChat messages, summarize a WeChat group, search WeChat contacts, or send a WeChat reply or file.",
+    "category": "general",
+    "path": "skills/wechat-personal-mcp",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/wechat-personal-mcp",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "weekly-review",
     "description": "Run a weekly review that keeps your whole system trusted: capture, clarify, calendar, and project check-ins. Use when tasks slip, the system goes stale, or weeks feel reactive.",
     "category": "productivity",
