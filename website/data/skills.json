@@ -7722,6 +7722,15 @@
     "license": "MIT"
   },
   {
+    "name": "trademark-knockout-check",
+    "description": "Screen a shortlist of business, product, app or shop names for trademark conflicts before the founder spends money on them. Picks the right Nice classes, runs a knockout search on the free official registers (USPTO, TMview, WIPO Brand Database) or, if the user agrees, a batch USPTO check, then sorts each name into conflict, review or no-live-match with the evidence. Use when someone asks \"is this name taken\", \"can I trademark this\", \"check these names\", \"is this name safe to use\", or reaches the trademark step of a naming skill.",
+    "category": "business-marketing",
+    "path": "skills/trademark-knockout-check",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/trademark-knockout-check",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "traefik-pro",
     "description": "Traefik guidance — dynamic routing, providers, middleware chains, Let's Encrypt, and production edge config.",
     "category": "development",
