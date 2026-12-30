@@ -7956,6 +7956,15 @@
     "license": "MIT"
   },
   {
+    "name": "vibe-team-kickoff",
+    "description": "Draft a <=240-character partner or team intro and a 60-minute pair or trio kickoff plan with disjoint file ownership and one observable acceptance check. Use when looking for a pet-project partner, study buddy, or hackathon teammate.",
+    "category": "general",
+    "path": "skills/vibe-team-kickoff",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/vibe-team-kickoff",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "video-conferencing",
     "description": "Run excellent video conferences — platform-agnostic best practices for facilitation, engagement, and hybrid setups.",
     "category": "enterprise-communication",
