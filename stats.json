@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-27",
+  "lastUpdated": "2026-12-30",
   "counts": {
-    "originals": 950,
+    "originals": 951,
     "imports": 2535,
-    "total": 3485,
+    "total": 3486,
     "originalCategories": 36,
     "importCategories": 30,
     "categories": 60
@@ -46,7 +46,7 @@
       "video": 7,
       "web-data": 5,
       "web-development": 30,
-      "workflow-automation": 22
+      "workflow-automation": 23
     },
     "imports": {
       "ai-agents": 251,
@@ -138,7 +138,7 @@
       "web-data": 5,
       "web-dev": 131,
       "web-development": 30,
-      "workflow-automation": 22,
+      "workflow-automation": 23,
       "workflow-bundle": 2,
       "writing": 137
     }

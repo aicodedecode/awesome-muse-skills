@@ -1782,6 +1782,15 @@
     "license": "MIT"
   },
   {
+    "name": "daily-news-radar",
+    "description": "Run a daily news sweep with editorial profiles: per-beat rubrics, 0-10 scoring with thresholds and quotas, dedupe against published coverage, source watermarks, leads verified against named sources, and a human approval gate before anything publishes. Use when building or operating a daily digest, timeline, or news watch for a site or channel.",
+    "category": "workflow-automation",
+    "path": "skills/daily-news-radar",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/daily-news-radar",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "dart-pro",
     "description": "Idiomatic Dart: null safety, async, Flutter-ready patterns, packages, and tooling. Use when writing, reviewing, or structuring Dart code (Flutter or server/CLI).",
     "category": "development",
