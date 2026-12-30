@@ -414,6 +414,15 @@
     "license": "MIT"
   },
   {
+    "name": "anti-degradation-audit",
+    "description": "Use when a long-lived personal agent (Muse) — same agent online for days, carrying memory, handing work across windows — starts degrading: forgotten instructions, repeated mistakes, \"done\" claims without evidence, handovers losing items. Audits by cross-checking, never by self-scoring. Not for per-task session agents.",
+    "category": "general",
+    "path": "skills/anti-degradation-audit",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/anti-degradation-audit",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "anyscale-guide",
     "description": "Scale Ray workloads and serve models on Anyscale — managed Ray clusters for training and inference.",
     "category": "ai-research",
