@@ -36,6 +36,16 @@ open any `SKILL.md`, copy it into chat — free. **v1.0.0** ·
 
 </div>
 
+## Star History
+
+<a href="https://gittrend.io/repo/aicodedecode/awesome-muse-skills">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://gittrend.io/api/badge/chart/aicodedecode/awesome-muse-skills.svg?theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://gittrend.io/api/badge/chart/aicodedecode/awesome-muse-skills.svg" />
+   <img alt="Star History Chart" src="https://gittrend.io/api/badge/chart/aicodedecode/awesome-muse-skills.svg" />
+ </picture>
+</a>
+
 ## Catalog stats
 
 <!-- STATS:START -->
@@ -423,16 +433,6 @@ Follow: [LinkedIn](https://www.linkedin.com/in/abhit-tomar-146a23290) ·
 [♥ Sponsor](https://github.com/sponsors/aicodedecode)
 
 *Keywords: awesome list, awesome-list, claude skills, agent skills, ai skills, ai agents, llm skills, meta muse, meta ai, personal ai assistant, prompt engineering, productivity, skill.md, agent skills format*
-
-## Star History
-
-<a href="https://gittrend.io/repo/aicodedecode/awesome-muse-skills">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://gittrend.io/api/badge/chart/aicodedecode/awesome-muse-skills.svg?theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://gittrend.io/api/badge/chart/aicodedecode/awesome-muse-skills.svg" />
-   <img alt="Star History Chart" src="https://gittrend.io/api/badge/chart/aicodedecode/awesome-muse-skills.svg" />
- </picture>
-</a>
 
 ## License
 
