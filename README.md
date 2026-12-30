@@ -233,7 +233,7 @@ guide at [museaicodes.com](https://www.museaicodes.com/agent-skills/anti-slop-de
 For people who publish video — one job, one pick across strategy
 (`video-marketer`), hook and script copy (`copywriter`), production
 (`remotion-best-practices` for code-driven video, `ai-video-prompts` for
-AI-generated footage), edit (`video-editor`), specs (`video-pro`,
+AI-generated footage), edit (`video-editor`, plus upstream executable [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) — not imported, runs the local FFmpeg edit), specs (`video-pro`,
 `short-form-video`), thumbnail (`thumbnail-maker`) and distribution
 (`social-media-manager`). Originals and curated imports are labelled as
 such, with the full workflow: [`bundles/creator-video-stack/`](bundles/creator-video-stack/README.md).

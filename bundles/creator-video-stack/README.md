@@ -5,7 +5,7 @@ production, edit, thumbnail, distribution. Instead of loading every
 video-adjacent skill in the catalog and hoping they agree, this bundle maps
 each stage of making a video to the single skill that does it best.
 
-Every pick below was verified against the catalog on 2026-12-27. There is no
+Every pick below was verified against the catalog on 2026-12-27; ffmpeg-skill added 2026-12-30. There is no
 dedicated "hooks" skill in the catalog yet (the `hook-*` skills are developer
 webhooks) — hooks are covered honestly by `copywriter`,
 `social-media-designer` and `short-form-video`, which is where the workflow
@@ -23,6 +23,7 @@ below puts them.
 | AI-generated video prompts | `ai-video-prompts` | [`skills/ai-video-prompts`](../../skills/ai-video-prompts/SKILL.md) | Original |
 | Your own footage → vertical Reel | `travel-reel-director` | [`skills/travel-reel-director`](../../skills/travel-reel-director/SKILL.md) | Original |
 | Edit: pacing, cuts, sound, colour | `video-editor` | [`skills/video-editor`](../../skills/video-editor/SKILL.md) | Original |
+| Execute the edit locally (captions, vertical, loudness) | `ffmpeg-skill` | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | **Upstream executable — not imported** |
 | Specs: codecs, ratios, delivery | `video-pro` | [`skills/video-pro`](../../skills/video-pro/SKILL.md) | Original |
 | Short-form specs & safe zones | `short-form-video` | [`skills-imported/short-form-video`](../../skills-imported/short-form-video/SKILL.md) | Curated import |
 | Thumbnail that earns the click | `thumbnail-maker` | [`skills/thumbnail-maker`](../../skills/thumbnail-maker/SKILL.md) | Original |
@@ -43,7 +44,11 @@ below puts them.
    Your own photos and clips: `travel-reel-director`. Loading all three for
    one video produces three half-videos.
 4. **Edit for retention, export for the platform.** `video-editor` owns
-   pacing, cuts and sound; `video-pro` owns the unglamorous specs (codec,
+   pacing, cuts and sound; [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
+   (upstream executable, 19,298 stars checked 2026-12-30 — install with
+   `npx ffmpeg-skill setup`, guide at https://www.museaicodes.com/guides/ffmpeg-skill-video-editing)
+   runs the actual local FFmpeg edit in one call — captions, vertical
+   framing, pause/ums removal, loudness — and verifies the output file; `video-pro` owns the unglamorous specs (codec,
    aspect ratio, loudness, delivery) and `short-form-video` the per-platform
    safe zones and caption placement for TikTok / Reels / Shorts.
 5. **Package before you publish.** `thumbnail-maker` for the click,
@@ -61,6 +66,10 @@ below puts them.
 - **Curated import** = pinned snapshot in this repo, attributed, not ours;
   it keeps its upstream licence — check the attribution in its folder and in
   [`skills-imported.json`](../../skills-imported.json) before reuse.
+- **Upstream executable — not imported** = external program (ffmpeg-skill
+  is a Rust/FFmpeg tool, not docs-only markdown), linked only, nothing
+  vendored into this catalog. Install it from its author, read its
+  SECURITY/PRIVACY notes, and isolate untrusted media before opening it.
 - No skill in this bundle was paid for or placed commercially. Picks are by
   job fit against the current catalog; when a better pick lands, the bundle
   changes and says so.
