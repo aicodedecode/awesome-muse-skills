@@ -327,6 +327,7 @@ Collections worth knowing that are **not** copied here (linked for reference):
 - **[openai/skills](https://github.com/openai/skills)** — OpenAI's skills catalog for Codex agents.
 - **[microsoft/skills](https://github.com/microsoft/skills)** — Microsoft's official skills (Azure, enterprise dev patterns).
 - **[huggingface/skills](https://github.com/huggingface/skills)** — Hugging Face's official skills for models, datasets, and inference.
+- **[HOOERLAB/muse-zh-hub](https://github.com/HOOERLAB/muse-zh-hub)** — the first Chinese-language Muse skill index: 41 listed skills, every one re-verified daily (41/41 alive today, dead links flagged), rated in Chinese, with one-click install prompts and a public blocklist of invite-code referral farms. Live catalog: https://hooerlab.github.io/muse-zh-hub/
 
 ## Roadmap
 
