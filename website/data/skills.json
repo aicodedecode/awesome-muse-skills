@@ -306,6 +306,15 @@
     "license": "MIT"
   },
   {
+    "name": "ai-search-readiness",
+    "description": "Audit and fix website readiness for AI search engines (ChatGPT Search, Perplexity, Claude, Google AI Overviews) covering robots.txt crawler rules, WAF/CDN blocks, server-rendered JSON-LD, /llms.txt, and /pricing.md. Use when the user asks about AI search visibility, GEO/AEO audits, OAI-SearchBot/PerplexityBot/Google-Extended robots.txt rules, or Product/Offer JSON-LD validation.",
+    "category": "general",
+    "path": "skills/ai-search-readiness",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/ai-search-readiness",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "ai-street-photography",
     "description": "Generate realistic AI street portraits and photos in Muse — iPhone raw-camera look, makeup-on-skin flaw texture, natural light and lived-in scenes, with an anti-AI-look checklist and a cosplay-preview variant that keeps face, features and pose unchanged. 触发词「帮我生成街拍」。Use when the user wants realistic street photography, portraits, 小红书-style photos, or cosplay outfit previews from a reference photo.",
     "category": "creative-design",
