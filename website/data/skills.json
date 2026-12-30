@@ -4563,6 +4563,15 @@
     "license": "MIT"
   },
   {
+    "name": "multi-agent-orchestration-for-muse",
+    "description": "Run several AI agents as one governed team from a long-lived personal agent (Muse): role ring, contract binding, minimal context packs, three-layer verification, event-driven progression, externalized memory and budget gates. Use when Muse dispatches work to task agents from multiple vendors and must verify — not trust — what comes back.",
+    "category": "general",
+    "path": "skills/multi-agent-orchestration-for-muse",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/multi-agent-orchestration-for-muse",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "multiple-sequence-alignment",
     "description": "Multiple sequence alignment — tool choice, alignment QC, trimming, and downstream-ready alignments.",
     "category": "scientific",
