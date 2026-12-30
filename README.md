@@ -372,7 +372,7 @@ Questions? Open an issue — every one gets an answer.
 
 ## Support & sponsorship
 
-hey, i'm **Abhit Tomar** — i build this catalog (951 original skills, 3,486 total, just crossed 965 stars) and its sister site [museaicodes.com](https://www.museaicodes.com), plus [ProfitAI.in](https://profitai.in), [EditPDF](https://editpdf.profitai.in), Dayfolio and FogClear. Everything here is free to use, maintained independently and in the open.
+hey, i'm **Abhit Tomar** — i build this catalog (951 original skills, 3,486 total, 1,100+ stars and growing) and its sister site [museaicodes.com](https://www.museaicodes.com), plus [ProfitAI.in](https://profitai.in), [EditPDF](https://editpdf.profitai.in), Dayfolio and FogClear. Everything here is free to use, maintained independently and in the open.
 
 **Why sponsor?** Keeping this catalog good is a lot of work: writing and reviewing skills, safety-auditing imports (25 attack-execution skills removed in the last audit — method in [SECURITY.md](SECURITY.md)), rechecking contributor PRs before merge, and testing every new Muse feature the day it drops. Hosting, domains and tokens add up too.
 
