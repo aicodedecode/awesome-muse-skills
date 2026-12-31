@@ -1,6 +1,6 @@
 ---
 name: multi-platform-video-spec-checker
-description: Validate video aspect ratios, duration/file-size thresholds, platform caption limits, first-comment eligibility, and pre-flight approval checklists before distributing a video across up to 14 social and video platforms. Use when a creator, marketing operator, or developer asks to prepare, adapt, or check a video release across YouTube, TikTok, Instagram Reels, Facebook Pages, LinkedIn, X, Threads, Bluesky, Mastodon, Pinterest, Snapchat, Vimeo, Telegram, or Telegraph.
+description: Validate video aspect ratios, duration/file-size thresholds, platform caption limits, first-comment eligibility, and pre-flight approval checklists before distributing a video across up to 14 social and video platforms. Use when a creator, marketing operator, or developer asks to prepare, adapt, or check a video release across YouTube, TikTok, Instagram Reels, Facebook Pages, LinkedIn, X, Threads, Bluesky, Mastodon, Pinterest, Tumblr, Vimeo, Telegram, or Telegraph.
 category: video
 ---
 
@@ -46,7 +46,7 @@ Return a compact, copy-ready **Pre-Flight Distribution Brief**:
 1. **Asset Readiness Pass/Fail**: Flag file size (>100 MB multipart needed?), duration (<=3 min YouTube Shorts auto-classification?), and safe-zone warnings.
 2. **Per-Platform Copy Variants**:
    - Full description (YouTube / LinkedIn / Vimeo / Facebook Pages)
-   - Tight vertical hook + hashtags (TikTok / Instagram Reels / YouTube Shorts / Snapchat)
+   - Tight vertical hook + hashtags (TikTok / Instagram Reels / YouTube Shorts)
    - Short-form & link-placement split (X / Bluesky / Mastodon with first-comment link text; Telegram media caption <= 1,024 chars; optional Telegraph written companion)
 3. **Human-Approval Gate Checklist**:
    - Confirm draft preview before any live schedule is committed (use the logged-in `reviewUrl` for internal reviewers, or a preview share link when requesting sign-off from external clients).

@@ -4573,7 +4573,7 @@
   },
   {
     "name": "multi-platform-video-spec-checker",
-    "description": "Validate video aspect ratios, duration/file-size thresholds, platform caption limits, first-comment eligibility, and pre-flight approval checklists before distributing a video across up to 14 social and video platforms. Use when a creator, marketing operator, or developer asks to prepare, adapt, or check a video release across YouTube, TikTok, Instagram Reels, Facebook Pages, LinkedIn, X, Threads, Bluesky, Mastodon, Pinterest, Snapchat, Vimeo, Telegram, or Telegraph.",
+    "description": "Validate video aspect ratios, duration/file-size thresholds, platform caption limits, first-comment eligibility, and pre-flight approval checklists before distributing a video across up to 14 social and video platforms. Use when a creator, marketing operator, or developer asks to prepare, adapt, or check a video release across YouTube, TikTok, Instagram Reels, Facebook Pages, LinkedIn, X, Threads, Bluesky, Mastodon, Pinterest, Tumblr, Vimeo, Telegram, or Telegraph.",
     "category": "video",
     "path": "skills/multi-platform-video-spec-checker",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/multi-platform-video-spec-checker",
