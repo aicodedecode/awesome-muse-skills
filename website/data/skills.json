@@ -8496,6 +8496,15 @@
     "license": "MIT"
   },
   {
+    "name": "youtube-transcript-search",
+    "description": "Search YouTube and podcast transcripts for exact timestamped quotes, speakers, sponsors, and video passages via the Arcmira MCP server. Use when the user asks what a YouTube video, channel, or podcast said about a topic, wants a timestamped quote, or wants a transcript window.",
+    "category": "research",
+    "path": "skills/youtube-transcript-search",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/youtube-transcript-search",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "zapier-make-patterns",
     "description": "Design reliable automations on Zapier and Make: trigger/action patterns, error handling, filters, and scaling. Use when building no-code integrations or choosing between the two platforms.",
     "category": "workflow-automation",
