@@ -4,7 +4,7 @@
 
 **Built for Muse. Useful anywhere skills are supported.**
 
-951 original agent skills + 2,535 curated imports = **3,486 skills**, Muse-first and
+952 original agent skills + 2,535 curated imports = **3,487 skills**, Muse-first and
 written in portable `SKILL.md` format for other compatible agents. Search the catalog,
 open any `SKILL.md`, copy it into chat — free. **v1.0.0** ·
 
@@ -32,7 +32,7 @@ open any `SKILL.md`, copy it into chat — free. **v1.0.0** ·
 
 ![Awesome Muse Skills catalog demo — search, open a skill, copy the SKILL.md](assets/catalog-demo.gif)
 
-*Search 3,486 skills → open a `SKILL.md` → copy with one tap → paste into Muse.*
+*Search 3,487 skills → open a `SKILL.md` → copy with one tap → paste into Muse.*
 
 </div>
 
@@ -57,13 +57,13 @@ spreadsheet: [`catalog.csv`](catalog.csv) (via `scripts/export-csv.py`)._
 
 | | Count |
 |---|---|
-| Original skills (`skills/`) | 951 |
+| Original skills (`skills/`) | 952 |
 | Curated imports (`skills-imported/`) | 2,535 |
-| **Total** | **3,486** |
+| **Total** | **3,487** |
 | Categories — originals | 36 |
 | Categories — combined | 60 |
 
-Top categories overall: general (487), design (293), data (252), ai-agents (251), development (214). Last updated: 2026-12-30.
+Top categories overall: general (487), design (293), data (252), ai-agents (251), development (214). Last updated: 2026-12-31.
 
 <!-- STATS:END -->
 
@@ -95,7 +95,7 @@ Follow: [LinkedIn](https://www.linkedin.com/in/abhit-tomar-146a23290) ·
 - [What are Muse skills?](#what-are-muse-skills) · [Compatibility](#compatibility--honest-labels)
 - [Contributors](#contributors) · [Changelog](CHANGELOG.md) · [Cite this project](CITATION.cff)
 - [Quickstart](#quickstart) · [Install with skills.sh](#install-with-skillssh)
-- [Catalog stats](#catalog-stats) · [Catalog — 951 originals, 36 categories](#catalog) · [Most used — start here](#most-used--start-here) · [Trending board](#trending-board) · [New & community](#new--community)
+- [Catalog stats](#catalog-stats) · [Catalog — 952 originals, 36 categories](#catalog) · [Most used — start here](#most-used--start-here) · [Trending board](#trending-board) · [New & community](#new--community)
 - [Curated imports — 2,535](#curated-imports--2535-skills-from-the-ecosystem)
 - [Safety](#safety--read-this-before-installing-anything)
 - [Support & sponsorship](#support--sponsorship)
@@ -150,7 +150,7 @@ Browse the curated directory with copy-ready install commands at [museaicodes.co
 
 ## Catalog
 
-**951 original skills across 36 categories.** Browse and search them all on the [website catalog](https://aicodedecode.github.io/awesome-muse-skills/) — the table below is a category-level summary.
+**952 original skills across 36 categories.** Browse and search them all on the [website catalog](https://aicodedecode.github.io/awesome-muse-skills/) — the table below is a category-level summary.
 
 ### Most used — start here
 
@@ -274,7 +274,7 @@ Plus 42 community skills merged from 28 contributor PRs in December 2026 — tha
 | everyday-assistant | 20 | Everyday life with a personal AI assistant — briefings, inbox, calendar, travel, meals, habits, reviews |
 | genealogy | 1 | Genealogy research methodology |
 | git | 3 | Git mastery — branching, commit messages, worktrees |
-| marketing | 1 | Ethical social-media scraping patterns |
+| marketing | 2 | Ecommerce seller operations, ethical social-media scraping patterns |
 | media | 9 | Media processing — image, video, audio, FFmpeg, Pillow |
 | muse | 5 | Muse-specific — getting started with skills on Meta's Muse assistant |
 | open-banking-io | 1 | Open-banking concepts — AIS/PIS flows, consent, PSD2 |
@@ -372,7 +372,7 @@ Questions? Open an issue — every one gets an answer.
 
 ## Support & sponsorship
 
-hey, i'm **Abhit Tomar** — i build this catalog (951 original skills, 3,486 total, 1,100+ stars and growing) and its sister site [museaicodes.com](https://www.museaicodes.com), plus [ProfitAI.in](https://profitai.in), [EditPDF](https://editpdf.profitai.in), Dayfolio and FogClear. Everything here is free to use, maintained independently and in the open.
+hey, i'm **Abhit Tomar** — i build this catalog (952 original skills, 3,487 total, 1,100+ stars and growing) and its sister site [museaicodes.com](https://www.museaicodes.com), plus [ProfitAI.in](https://profitai.in), [EditPDF](https://editpdf.profitai.in), Dayfolio and FogClear. Everything here is free to use, maintained independently and in the open.
 
 **Why sponsor?** Keeping this catalog good is a lot of work: writing and reviewing skills, safety-auditing imports (25 attack-execution skills removed in the last audit — method in [SECURITY.md](SECURITY.md)), rechecking contributor PRs before merge, and testing every new Muse feature the day it drops. Hosting, domains and tokens add up too.
 

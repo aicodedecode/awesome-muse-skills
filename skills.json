@@ -2286,6 +2286,15 @@
     "license": "MIT"
   },
   {
+    "name": "ecommerce-seller",
+    "description": "Run and grow an online store as a seller: product research, unit economics (margin, CAC, LTV, AOV), listing optimization, pricing, PPC and ads planning, email retention flows, competitor analysis, and platform playbooks for Amazon, Shopify, Etsy, TikTok Shop and Walmart, ending in a 90-day growth roadmap. Use when the user sells (or wants to sell) products online and asks about choosing products, margins, listings, ads, pricing, or growing sales. Not for building storefront code — that is ecommerce-pro.",
+    "category": "marketing",
+    "path": "skills/ecommerce-seller",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/ecommerce-seller",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "edr-pro",
     "description": "Deploy and operate endpoint detection and response — policy tuning, behavioral detections, threat hunting, and response actions.",
     "category": "security",
