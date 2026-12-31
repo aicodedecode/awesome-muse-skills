@@ -1206,6 +1206,15 @@
     "license": "MIT"
   },
   {
+    "name": "claude-code-breaking-changes",
+    "description": "Check official Claude Code breaking changes, removals, and changed defaults between your installed version and the latest release. Use before upgrading Claude Code or when something behaves differently after an upgrade.",
+    "category": "development",
+    "path": "skills/claude-code-breaking-changes",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/claude-code-breaking-changes",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "claude-code-guide",
     "description": "Get productive with agentic coding assistants — task framing, iterative prompting, file-scoped workflows, review loops, and multi-file refactors. Use when pairing with an AI coding agent on real codebases.",
     "category": "ai-research",
