@@ -1125,6 +1125,15 @@
     "license": "MIT"
   },
   {
+    "name": "check-google-ads-lead-cost",
+    "description": "Checks what a real Google Ads lead costs by counting only calls, forms and bookings, then compares it with the usual price for the trade and place. Use when the user gives Google Ads spend and conversions, pastes or uploads an export of conversions by action, asks whether a cost per lead or cost per conversion is good, or gets fewer leads than Google Ads reports.",
+    "category": "business-marketing",
+    "path": "skills/check-google-ads-lead-cost",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/check-google-ads-lead-cost",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "chemistry-pro",
     "description": "Practical computational and experimental chemistry workflows — cheminformatics, quantum chemistry, kinetics, and analytical methods.",
     "category": "scientific",
