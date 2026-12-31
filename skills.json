@@ -4086,6 +4086,15 @@
     "license": "MIT"
   },
   {
+    "name": "logbrew-debug-production",
+    "description": "Finds why production broke from the error, stack trace, logs, distributed traces, and metrics, reading from pasted evidence or optionally from LogBrew via MCP or CLI. Names the cause and affected release, proposes the smallest fix only after user approval, and checks whether the error returns after deploy. Use when someone asks why something broke in production, why checkout or login fails, why latency or a metric spiked, what a production error or stack trace means, or how to debug a production incident, outage, crash, exception, 500 error, or error spike.",
+    "category": "development",
+    "path": "skills/logbrew-debug-production",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/logbrew-debug-production",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "logo-designer",
     "description": "Design distinctive, versatile logos through research, concept exploration, and systematic refinement.",
     "category": "creative-design",
