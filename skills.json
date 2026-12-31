@@ -1998,6 +1998,15 @@
     "license": "MIT"
   },
   {
+    "name": "design-system-guard",
+    "description": "Use when the user wants a landing page or UI improved without replacing their existing build: first detect the project's design system (tokens, components, fonts, spacing), follow it if it exists, create a small one only if none exists, then improve copy and visuals inside those rules. Use when redesigning, polishing, or extending an existing site, page, or app screen.",
+    "category": "creative-design",
+    "path": "skills/design-system-guard",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/design-system-guard",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "design-systems",
     "description": "Build and govern scalable design systems with tokens, components, documentation, and adoption strategy.",
     "category": "creative-design",
