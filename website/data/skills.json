@@ -2637,6 +2637,15 @@
     "license": "MIT"
   },
   {
+    "name": "fieldgrid-web-data",
+    "description": "Query live public web data across Apple App Store, Google Play, Shopify stores, Shopify App Store, Chrome Web Store, Greenhouse/Lever/Ashby job boards, Y Combinator, Hacker News, and Bluesky via FieldGrid's key-free remote MCP server. Use when researching competitors, mining app or extension reviews, checking company hiring boards, analyzing Shopify stores, or pulling structured startup and social data.",
+    "category": "general",
+    "path": "skills/fieldgrid-web-data",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/fieldgrid-web-data",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "figma-expert",
     "description": "Master Figma workflows with auto layout, components, variables, prototyping, and team collaboration.",
     "category": "creative-design",
