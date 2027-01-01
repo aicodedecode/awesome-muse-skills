@@ -5724,6 +5724,15 @@
     "license": "MIT"
   },
   {
+    "name": "promo-video-producer",
+    "description": "Use when the user wants a promo, launch, demo or social video for a product, app, SaaS, repo or website: plan the story, script, scenes, voiceover, captions and render in landscape and portrait. Use when they ask to make, produce, script or storyboard a product video, reel, ad or launch film from a codebase, screenshots or a brief.",
+    "category": "video",
+    "path": "skills/promo-video-producer",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/promo-video-producer",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "promotion-case-builder",
     "description": "Assemble a promotion packet with scope evidence, stakeholder support, and level-criteria mapping.",
     "category": "career",
