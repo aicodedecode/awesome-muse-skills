@@ -873,6 +873,15 @@
     "license": "MIT"
   },
   {
+    "name": "business-data-answers",
+    "description": "Answer business questions (revenue, customers, traffic, ad spend, churn) that span several systems such as Stripe, QuickBooks, Shopify, GA4, or Google Ads through one read-only MCP connection, with every number cited back to its source. Use when a question needs data from two or more business tools, or when two dashboards give different answers.",
+    "category": "business-marketing",
+    "path": "skills/business-data-answers",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/business-data-answers",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "business-plan-writer",
     "description": "Write complete business plans — executive summary, market analysis, financials, and investor-ready narratives.",
     "category": "business-marketing",
