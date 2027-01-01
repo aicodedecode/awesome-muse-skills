@@ -738,6 +738,15 @@
     "license": "MIT"
   },
   {
+    "name": "blender-cloud-render",
+    "description": "Render Blender .blend scenes through BlenderAPI's remote MCP workflow with preflight, upfront quotes, cap-locked execution, status polling, and verified result downloads. Use when a user asks to render a Blender scene, frame range, cost estimate, or remote GPU output.",
+    "category": "creative-design",
+    "path": "skills/blender-cloud-render",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/blender-cloud-render",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "blue-teamer",
     "description": "Strengthen defensive security operations — detection engineering, hardening, monitoring, and continuous defense improvement.",
     "category": "security",
