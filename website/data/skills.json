@@ -7659,6 +7659,15 @@
     "license": "MIT"
   },
   {
+    "name": "tianji-ziwei-almanac",
+    "description": "Deterministic Zi Wei Dou Shu (Purple Star Astrology), 64-Hexagram Yangzhai Feng Shui, and 2027 Fire Goat (Ding-Wei) calendar rules for accurate birth-year zodiac, solar-term (Lichun vs Lunar New Year), DST, and annual Si Hua analysis. Use when a user asks about Chinese astrology, Zi Wei Dou Shu charts, 2027 Fire Goat zodiac timing, Tai Sui, or classical Feng Shui hexagrams.",
+    "category": "general",
+    "path": "skills/tianji-ziwei-almanac",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/tianji-ziwei-almanac",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "time-series-analysis",
     "description": "Analyze time-ordered data — decomposition, stationarity, forecasting models, changepoint detection, and proper temporal validation. Use when the order of observations matters.",
     "category": "ai-research",
