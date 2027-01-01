@@ -1485,6 +1485,15 @@
     "license": "MIT"
   },
   {
+    "name": "compose-migration-preflight",
+    "description": "Use when reviewing Docker Compose migration readiness before moving a service, renaming a project, or splitting a stack. Compare two sanitized, normalized configurations before cutover. Configuration comparison cannot verify restored data, and this skill does not deploy or migrate services.",
+    "category": "operations",
+    "path": "skills/compose-migration-preflight",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/compose-migration-preflight",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "constitutional-ai",
     "description": "Train safer, more steerable AI by having the model critique and revise itself against an explicit written constitution.",
     "category": "ai-research",
