@@ -7983,6 +7983,15 @@
     "license": "MIT"
   },
   {
+    "name": "vibe-game-publishing",
+    "description": "Plan multi-platform game launches, developer account entity selection, store review troubleshooting, and ad/tax monetization across 20 global and China game platforms using the open wiki at wiki.lumio.games (68 guides, 55 real rejection fixes, EN/ZH/JA/KO). Use when a developer asks where to publish an indie, HTML5, PC, or mobile game, how to avoid store rejections (Apple ITMS-91064, Google Play 12-tester rule, Steam LLC tax forms, China ICP/copyright), or how to sequence a multi-platform release.",
+    "category": "development",
+    "path": "skills/vibe-game-publishing",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/vibe-game-publishing",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "video-conferencing",
     "description": "Run excellent video conferences — platform-agnostic best practices for facilitation, engagement, and hybrid setups.",
     "category": "enterprise-communication",
