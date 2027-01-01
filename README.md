@@ -78,6 +78,7 @@ founder & developer ([portfolio](https://aicodedecode.github.io/portfolio/)).
 | **[ProfitAI.in](https://profitai.in)** | Practical AI tools for business and creators |
 | **[EditPDF](https://editpdf.profitai.in)** | Free in-browser PDF editor — nothing uploaded |
 | **[Dayfolio](https://play.google.com/store/apps/details?id=com.profitai.dayfolios)** | Offline-first daily planner / journal app for Android |
+| **[Bolo](https://aicodedecode.github.io/bolo-web-app/)** | Private, offline-first voice notes in 30 languages with on-device TinyASR — nothing uploaded ([source](https://github.com/aicodedecode/bolo-web-app)) |
 | **[FogClear (FogSight)](https://aicodedecode.github.io/fogclear/)** | Real-time on-device fog & low-light camera enhancement ([source](https://github.com/aicodedecode/fogclear)) |
 
 Follow: [LinkedIn](https://www.linkedin.com/in/abhit-tomar-146a23290) ·
@@ -372,7 +373,7 @@ Questions? Open an issue — every one gets an answer.
 
 ## Support & sponsorship
 
-hey, i'm **Abhit Tomar** — i build this catalog (953 original skills, 3,488 total, 1,100+ stars and growing) and its sister site [museaicodes.com](https://www.museaicodes.com), plus [ProfitAI.in](https://profitai.in), [EditPDF](https://editpdf.profitai.in), Dayfolio and FogClear. Everything here is free to use, maintained independently and in the open.
+hey, i'm **Abhit Tomar** — i build this catalog (953 original skills, 3,488 total, 1,100+ stars and growing) and its sister site [museaicodes.com](https://www.museaicodes.com), plus [ProfitAI.in](https://profitai.in), [EditPDF](https://editpdf.profitai.in), Dayfolio, Bolo and FogClear. Everything here is free to use, maintained independently and in the open.
 
 **Why sponsor?** Keeping this catalog good is a lot of work: writing and reviewing skills, safety-auditing imports (25 attack-execution skills removed in the last audit — method in [SECURITY.md](SECURITY.md)), rechecking contributor PRs before merge, and testing every new Muse feature the day it drops. Hosting, domains and tokens add up too.
 
@@ -426,7 +427,7 @@ npx skills add aicodedecode/awesome-muse-skills --skill threejs-for-the-web
 ## Founder & follow
 
 **[Abhit Tomar](https://www.linkedin.com/in/abhit-tomar-146a23290)** — founder & developer of
-museaicodes.com, ProfitAI.in, EditPDF, Dayfolio and FogClear (full list at the top).
+museaicodes.com, ProfitAI.in, EditPDF, Dayfolio, Bolo and FogClear (full list at the top).
 Follow: [LinkedIn](https://www.linkedin.com/in/abhit-tomar-146a23290) ·
 [Telegram](https://t.me/museaicode) · [Instagram @museaicodes](https://www.instagram.com/museaicodes) ·
 [GitHub @aicodedecode](https://github.com/aicodedecode) ·
