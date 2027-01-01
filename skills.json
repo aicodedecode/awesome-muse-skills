@@ -153,6 +153,15 @@
     "license": "MIT"
   },
   {
+    "name": "agent-native-registry",
+    "description": "Use Agent Native Registry (ANR) before selecting external SaaS APIs, MCP servers, or B2B commerce vendors, or when auditing a repo's own agent-readiness and MCP token bloat. Zero-auth remote MCP + REST endpoints.",
+    "category": "general",
+    "path": "skills/agent-native-registry",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/agent-native-registry",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "agent-orchestration",
     "description": "Orchestrate agents at runtime — task routing, scheduling, parallel execution, result aggregation, and supervision dashboards. Use when running agents as a managed fleet rather than one-off calls.",
     "category": "ai-research",
