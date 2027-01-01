@@ -2826,6 +2826,15 @@
     "license": "MIT"
   },
   {
+    "name": "freelancer-finance-ops",
+    "description": "Use when a freelancer or small studio wants the money side run properly: price a project, write a proposal with payment terms, invoice on time, chase late payment politely, track expenses and set aside tax money. Use when they ask what to charge, how to invoice, or how to get paid without awkwardness.",
+    "category": "business-marketing",
+    "path": "skills/freelancer-finance-ops",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/freelancer-finance-ops",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "friendli-ai",
     "description": "High-throughput inference on FriendliAI — optimized serving engine for low-latency, cost-efficient LLMs.",
     "category": "ai-research",
@@ -6165,6 +6174,24 @@
     "license": "MIT"
   },
   {
+    "name": "real-estate-agent-pack",
+    "description": "Use when a real estate agent wants listing copy, a comparative market analysis summary, open-house follow-up, buyer or seller updates, or a contract-to-close checklist drafted from real property facts. Use when they need marketing and client communication that stays accurate, compliant and fair-housing safe.",
+    "category": "business-marketing",
+    "path": "skills/real-estate-agent-pack",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/real-estate-agent-pack",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "real-footage-video-editor",
+    "description": "Use when the user wants to edit real recorded footage: cut a talking-head video by transcript, remove silences and filler words, turn a long recording into shorts, add captions, or hand a clean edit plan to CapCut, Premiere, DaVinci or ffmpeg. Use when they have raw clips and want a finished, watchable cut.",
+    "category": "video",
+    "path": "skills/real-footage-video-editor",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/real-footage-video-editor",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "rebuttal-writing",
     "description": "Writing effective rebuttals to peer review — point-by-point responses, tone, new analyses, and knowing when to concede.",
     "category": "scientific",
@@ -7016,6 +7043,15 @@
     "category": "security",
     "path": "skills/skill-lint",
     "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/skill-lint",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
+    "name": "skill-safety-checker",
+    "description": "Use when the user wants to check whether an agent skill, SKILL.md, plugin or prompt pack is safe to install or paste: vet it before use, score the risk, spot hidden instructions, bundled scripts, network calls and permission asks, and get a plain install, sandbox or reject verdict with evidence.",
+    "category": "security",
+    "path": "skills/skill-safety-checker",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/skill-safety-checker",
     "author": "awesome-muse-skills",
     "license": "MIT"
   },

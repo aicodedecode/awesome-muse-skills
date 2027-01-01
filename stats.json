@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "lastUpdated": "2027-01-01",
   "counts": {
-    "originals": 954,
+    "originals": 958,
     "imports": 2535,
-    "total": 3489,
+    "total": 3493,
     "originalCategories": 36,
     "importCategories": 30,
     "categories": 60
@@ -15,7 +15,7 @@
       "ai-research": 146,
       "analytics": 1,
       "audio": 1,
-      "business-marketing": 51,
+      "business-marketing": 53,
       "career": 21,
       "creative-design": 38,
       "curviate": 9,
@@ -39,11 +39,11 @@
       "railway": 12,
       "research": 1,
       "scientific": 135,
-      "security": 51,
+      "security": 52,
       "sentry": 6,
       "sports": 2,
       "utilities": 12,
-      "video": 8,
+      "video": 9,
       "web-data": 5,
       "web-development": 30,
       "workflow-automation": 23
@@ -89,7 +89,7 @@
       "backend": 1,
       "bdd-testing": 7,
       "business": 160,
-      "business-marketing": 51,
+      "business-marketing": 53,
       "career": 21,
       "cloud-testing": 1,
       "creative-design": 38,
@@ -125,7 +125,7 @@
       "railway": 12,
       "research": 1,
       "scientific": 135,
-      "security": 141,
+      "security": 142,
       "sentry": 6,
       "sports": 2,
       "tech": 1,
@@ -133,7 +133,7 @@
       "testing": 111,
       "unit-testing": 14,
       "utilities": 12,
-      "video": 8,
+      "video": 9,
       "visual-testing": 1,
       "web-data": 5,
       "web-dev": 131,
@@ -178,7 +178,7 @@
     },
     {
       "category": "security",
-      "count": 141
+      "count": 142
     },
     {
       "category": "writing",
