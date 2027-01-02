@@ -3330,6 +3330,15 @@
     "license": "MIT"
   },
   {
+    "name": "high-craft-transitions",
+    "description": "Use when the user wants polished UI transitions an AI agent will not add unless asked: edge glow, arc paths, squash and stretch, text morph, stagger, genie effect, icon swap, odometer numbers, icon to search bar, or ring to checkbox, with exact timing, easing, prompt wording and a reduced-motion fallback for each.",
+    "category": "creative-design",
+    "path": "skills/high-craft-transitions",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/high-craft-transitions",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "home-task-manager",
     "description": "Run your household like a calm system: capture every home task into a master list, pick a weekly room/zone focus, track maintenance schedules (filters, servicing, seasonal jobs), and split chores fairly with family or roommates. Use when the house feels chaotic, chores are unevenly split, or maintenance keeps getting forgotten.",
     "category": "everyday-assistant",

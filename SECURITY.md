@@ -15,7 +15,7 @@ crosses the line, and say plainly what was and was not checked.
 
 ## The two halves of this repo
 
-- **`skills/` — 958 originals, docs-only.** Every original is markdown
+- **`skills/` — 959 originals, docs-only.** Every original is markdown
   (plus 2 JSON index files). No scripts, no executables, no installers.
   Audited 2026-12-27: the only hits for injection/exfiltration patterns are
   defensive skills *describing* those attacks (e.g. `skill-curator`,
