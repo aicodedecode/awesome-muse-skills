@@ -8235,6 +8235,15 @@
     "license": "MIT"
   },
   {
+    "name": "web-intelligence-mcp",
+    "description": "Query live public web intelligence without launching a headless browser: run technical SEO and AI-visibility audits, fetch US SEC EDGAR Form D operating startup raises, search salary-disclosed ATS and remote tech jobs, extract YouTube transcripts, and analyze Google News or App Store reviews over zero-auth Streamable HTTP MCP or public JSON endpoints. Use when researching companies, auditing domains for AI crawler readiness, benchmarking tech salaries, or gathering public market signals.",
+    "category": "ai-research",
+    "path": "skills/web-intelligence-mcp",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/web-intelligence-mcp",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "web-performance",
     "description": "Make websites fast: Core Web Vitals, loading optimization, rendering performance, and measurement workflows. Use when pages are slow or targets must be met.",
     "category": "web-development",
