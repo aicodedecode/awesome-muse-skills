@@ -1152,6 +1152,15 @@
     "license": "MIT"
   },
   {
+    "name": "chronovm-swarm",
+    "description": "Orchestrate parallel AI coding, testing, and research agent swarms inside isolated KVM microVMs and Tier-0 WebAssembly sandboxes with sub-10 ms snapshot fork/restore, live CPU/RAM scaling up to 32 vCPU / 64 GiB, hard per-worker spend caps, and deterministic 3-way workspace merges. Use when the user asks to fan out parallel coding agents, run isolated sandboxes, compare competing implementations from one checkpoint, or estimate swarm compute costs.",
+    "category": "development",
+    "path": "skills/chronovm-swarm",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/chronovm-swarm",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "chunking-strategies",
     "description": "Split documents for retrieval effectively — fixed, semantic, structural, and hierarchical chunking with overlap tuning. Use when RAG retrieval quality depends on how documents are divided.",
     "category": "ai-research",
