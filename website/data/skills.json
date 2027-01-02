@@ -7182,6 +7182,15 @@
     "license": "MIT"
   },
   {
+    "name": "software-factory",
+    "description": "Use when the user wants to design or run a software factory: a coordinated system of agents with a foreman, specialist workers, blueprints, human approval gates, automations, and scoring loops that ships software or content on a schedule. Covers roles, workflow stages, gate placement, evals, and a factory definition template.",
+    "category": "workflow-automation",
+    "path": "skills/software-factory",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/software-factory",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "solana-pro",
     "description": "Build Solana programs with Anchor: accounts model, PDAs, CPIs, SPL tokens, testing on local validator, and devnet/mainnet deployment. Use when developing on Solana.",
     "category": "development",

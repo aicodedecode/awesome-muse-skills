@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this catalog in your work, please cite it as below."
 title: "Awesome Muse Skills"
-abstract: "A Muse-first catalog of 959 original agent skills plus 2,535 curated, attributed imports in portable SKILL.md format, safety-audited and free to use."
+abstract: "A Muse-first catalog of 960 original agent skills plus 2,535 curated, attributed imports in portable SKILL.md format, safety-audited and free to use."
 type: software
 authors:
   - family-names: "Tomar"

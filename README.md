@@ -4,7 +4,7 @@
 
 **Built for Muse. Useful anywhere skills are supported.**
 
-959 original agent skills + 2,535 curated imports = **3,494 skills**, Muse-first and
+960 original agent skills + 2,535 curated imports = **3,495 skills**, Muse-first and
 written in portable `SKILL.md` format for other compatible agents. Search the catalog,
 open any `SKILL.md`, copy it into chat — free. **v1.0.0** ·
 
@@ -32,7 +32,7 @@ open any `SKILL.md`, copy it into chat — free. **v1.0.0** ·
 
 ![Awesome Muse Skills catalog demo — search, open a skill, copy the SKILL.md](assets/catalog-demo.gif)
 
-*Search 3,494 skills → open a `SKILL.md` → copy with one tap → paste into Muse.*
+*Search 3,495 skills → open a `SKILL.md` → copy with one tap → paste into Muse.*
 
 </div>
 
@@ -57,9 +57,9 @@ spreadsheet: [`catalog.csv`](catalog.csv) (via `scripts/export-csv.py`)._
 
 | | Count |
 |---|---|
-| Original skills (`skills/`) | 959 |
+| Original skills (`skills/`) | 960 |
 | Curated imports (`skills-imported/`) | 2,535 |
-| **Total** | **3,494** |
+| **Total** | **3,495** |
 | Categories — originals | 36 |
 | Categories — combined | 60 |
 
@@ -96,7 +96,7 @@ Follow: [LinkedIn](https://www.linkedin.com/in/abhit-tomar-146a23290) ·
 - [What are Muse skills?](#what-are-muse-skills) · [Compatibility](#compatibility--honest-labels)
 - [Contributors](#contributors) · [Changelog](CHANGELOG.md) · [Cite this project](CITATION.cff)
 - [Quickstart](#quickstart) · [Install with skills.sh](#install-with-skillssh)
-- [Catalog stats](#catalog-stats) · [Catalog — 959 originals, 36 categories](#catalog) · [Most used — start here](#most-used--start-here) · [Trending board](#trending-board) · [New & community](#new--community)
+- [Catalog stats](#catalog-stats) · [Catalog — 960 originals, 36 categories](#catalog) · [Most used — start here](#most-used--start-here) · [Trending board](#trending-board) · [New & community](#new--community)
 - [Curated imports — 2,535](#curated-imports--2535-skills-from-the-ecosystem)
 - [Safety](#safety--read-this-before-installing-anything)
 - [Support & sponsorship](#support--sponsorship)
@@ -151,7 +151,7 @@ Browse the curated directory with copy-ready install commands at [museaicodes.co
 
 ## Catalog
 
-**959 original skills across 36 categories.** Browse and search them all on the [website catalog](https://aicodedecode.github.io/awesome-muse-skills/) — the table below is a category-level summary.
+**960 original skills across 36 categories.** Browse and search them all on the [website catalog](https://aicodedecode.github.io/awesome-muse-skills/) — the table below is a category-level summary.
 
 ### Most used — start here
 
@@ -210,6 +210,7 @@ demand-led list above:
 
 | Skill | What it does |
 |---|---|
+| [`software-factory`](skills/software-factory/SKILL.md) | Design and run an agent software factory: foreman, workers, blueprints, human gates, automations, scoring loops, factory definition template |
 | [`high-craft-transitions`](skills/high-craft-transitions/SKILL.md) | Ten transitions agents skip unless asked — edge glow, arc paths, squash and stretch, text morph, stagger, genie, icon swap, odometer, icon to search bar, ring to checkbox — exact specs, prompts, reduced-motion versions |
 | [`skill-safety-checker`](skills/skill-safety-checker/SKILL.md) | Vet any skill before installing: read-only review, permission mapping, install/sandbox/reject verdict with evidence |
 | [`real-footage-video-editor`](skills/real-footage-video-editor/SKILL.md) | Edit real recordings by transcript: hook-first cuts, shorts, proofread captions, CapCut/Premiere/DaVinci/ffmpeg handoff |
@@ -297,7 +298,7 @@ Plus 42 community skills merged from 28 contributor PRs in December 2026 — tha
 | video | 9 | Video workflows — editing, screen recording, subtitles, thumbnails |
 | web-data | 5 | Web data extraction — scraping, browser automation, SERP APIs |
 | web-development | 30 | Modern web development — frameworks, UI, auth, performance, accessibility |
-| workflow-automation | 23 | Automation — n8n, GitHub Actions, GitOps, platform APIs, skill curation |
+| workflow-automation | 24 | Automation — n8n, GitHub Actions, GitOps, platform APIs, skill curation |
 
 Every skill is an original work: `skills/<name>/SKILL.md` with `name`, `description`, and `category` frontmatter, validated by `scripts/validate.py`. The machine-readable index is [`skills.json`](skills.json).
 
@@ -378,7 +379,7 @@ Questions? Open an issue — every one gets an answer.
 
 ## Support & sponsorship
 
-hey, i'm **Abhit Tomar** — i build this catalog (959 original skills, 3,494 total, 1,100+ stars and growing) and its sister site [museaicodes.com](https://www.museaicodes.com), plus [ProfitAI.in](https://profitai.in), [EditPDF](https://editpdf.profitai.in), Dayfolio, Bolo and FogClear. Everything here is free to use, maintained independently and in the open.
+hey, i'm **Abhit Tomar** — i build this catalog (960 original skills, 3,495 total, 1,100+ stars and growing) and its sister site [museaicodes.com](https://www.museaicodes.com), plus [ProfitAI.in](https://profitai.in), [EditPDF](https://editpdf.profitai.in), Dayfolio, Bolo and FogClear. Everything here is free to use, maintained independently and in the open.
 
 **Why sponsor?** Keeping this catalog good is a lot of work: writing and reviewing skills, safety-auditing imports (25 attack-execution skills removed in the last audit — method in [SECURITY.md](SECURITY.md)), rechecking contributor PRs before merge, and testing every new Muse feature the day it drops. Hosting, domains and tokens add up too.
 
