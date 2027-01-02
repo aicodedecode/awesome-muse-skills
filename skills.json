@@ -1215,6 +1215,15 @@
     "license": "MIT"
   },
   {
+    "name": "claude-mem-recall",
+    "description": "Recall past project decisions, debugging investigations, and verified fixes from cross-session memory using progressive disclosure (search index -> timeline context -> full observations). Use whenever the user asks \"what did we decide earlier?\", \"how did we fix this before?\", or resumes prior work across sessions.",
+    "category": "development",
+    "path": "skills/claude-mem-recall",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/claude-mem-recall",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "clean-architecture",
     "description": "Clean/hexagonal architecture: dependency rules, ports and adapters, layering, and testable boundaries. Use when structuring applications for maintainability and testability.",
     "category": "development",
