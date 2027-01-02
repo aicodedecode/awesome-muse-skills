@@ -6750,6 +6750,15 @@
     "license": "MIT"
   },
   {
+    "name": "seal-gxp-regulatory",
+    "description": "Query 40 free zero-auth FDA, openFDA, EU EudraGMDP, UK MHRA GMP, QMSR (ISO 13485:2016), 510(k)/PMA, CRL, CDMO audit dossier, and bioprocess/validation tools via Seal's public Remote MCP server. Use when performing life-sciences QA/RA research, CDMO due diligence, Form 483 response planning, QMSR clause crosswalks, or CPV/ELISA/bioreactor calculations.",
+    "category": "general",
+    "path": "skills/seal-gxp-regulatory",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/seal-gxp-regulatory",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "second-brain",
     "description": "Build a second brain: a trusted external system for capturing, organizing, and retrieving everything you learn and need. Use when knowledge is scattered or you want ideas to compound over time.",
     "category": "productivity",
