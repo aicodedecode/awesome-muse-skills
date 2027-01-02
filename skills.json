@@ -783,6 +783,15 @@
     "license": "MIT"
   },
   {
+    "name": "brand-guideline",
+    "description": "Turn a moodboard (images, a folder, a PDF or a website) into a complete brand guideline - strategy, voice, visual cues, logo rules, measured colour palette with contrast checks, type, graphics, layout, do/don't - delivered as a finished HTML and PDF document. Use when the user says \"brand guideline\", \"brand identity\", \"brand book\", \"style guide\", \"visual identity\", \"turn this moodboard into a brand\", or shares reference images and wants a consistent look for a business. Not for designing a single post, page or logo on its own.",
+    "category": "general",
+    "path": "skills/brand-guideline",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/brand-guideline",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "brand-guidelines",
     "description": "Build and apply brand guidelines — voice, visual identity, and usage rules that keep every touchpoint consistent.",
     "category": "business-marketing",
