@@ -5013,6 +5013,15 @@
     "license": "MIT"
   },
   {
+    "name": "openrouter-bill-diff",
+    "description": "Audit OpenRouter API bills and compare live model spreads, 5.5% top-up fees, prompt-cache break-even points, and Zero Data Retention routing splits against Jarbird using keyless read-only endpoints. Use when a user wants to estimate LLM API cost savings, inspect OpenRouter vs Jarbird rates, check prompt-cache crossover math, or separate private ZDR requests from discounted relay traffic.",
+    "category": "general",
+    "path": "skills/openrouter-bill-diff",
+    "github_url": "https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/openrouter-bill-diff",
+    "author": "awesome-muse-skills",
+    "license": "MIT"
+  },
+  {
     "name": "openrouter-guide",
     "description": "Access hundreds of models through one API with OpenRouter — routing, fallbacks, and unified billing for LLM apps.",
     "category": "ai-research",
